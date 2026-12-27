@@ -28,7 +28,7 @@ download instantly.
 
 ## Licensing
 
-- **Royalty-free, pay once, use forever** — no subscriptions, no recurring fees, no per-use royalties, no attribution required.
+- **Royalty-free. Pay once, use forever in one project.** No subscriptions, no recurring fees, no per-use royalties, no attribution required.
 - Use across **commercial and personal projects, worldwide, with no expiry**.
 - Full terms on the [Content License](license.md) page.
 

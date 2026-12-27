@@ -37,7 +37,7 @@ right there on the page — no redirect, you stay where you are.
 ## 5. Download instantly
 
 Confirm the purchase and the **full-resolution, watermark-free original**
-downloads immediately. It's yours to use across all your projects, forever, under
+downloads immediately. It's yours to use forever in one project, under
 our [royalty-free license](license.md).
 
 Your purchases stay in your account — revisit **My Purchases** anytime to
@@ -49,7 +49,7 @@ re-download.
 
 - **Previews are watermarked** and free to use for drafts and mockups. Production
   use requires a license.
-- **Pay once, use forever** — no subscriptions, no recurring fees, no per-use
+- **Pay once, use forever in one project.** No subscriptions, no recurring fees, no per-use
   royalties, no attribution required. See the [Content License](license.md).
 - Want to search and preview assets from inside an AI assistant? See
   [Platform Features → For AI Assistants & Developers](features.md).

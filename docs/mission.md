@@ -38,6 +38,6 @@ Every asset in our library is:
 
 - Produced by our in-house production team to a consistent standard
 - Available in multiple resolutions and aspect ratios for every use case
-- Licensed royalty-free — you pay once and use it across all your projects
+- Licensed royalty-free — you pay once and use it forever in one project
 
 Visit [Stockflow.media](https://stockflow.media) to explore the full collection.

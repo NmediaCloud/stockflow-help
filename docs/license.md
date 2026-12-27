@@ -2,23 +2,26 @@
 
 All media on **Stockflow.media** — video footage, photography, audio, and vector graphics — is licensed under the Stockflow.media Royalty-Free License described on this page.
 
+Last updated: December 27, 2026
+
 **Copyright © NMedia Services & Stockflow.media — All rights reserved.**
 
 ---
 
 ## The Royalty-Free License
 
-You pay once and use the asset across all your projects, forever. No recurring fees, no per-use royalties, no attribution required.
+You pay once and use the asset in one project, forever. To use it in another project or for another client, buy it again. No recurring fees, no per-use royalties, no attribution required.
 
 ### What you CAN do
 
 - Use assets in **commercial and personal projects** — films, documentaries, ads, social media, presentations, websites, apps, and print
 - Use assets **worldwide, with no expiry** — a license never lapses
 - **Edit, crop, color-grade, and composite** assets into your own work
-- Use assets across **multiple projects and clients** under the same license
+- Use an asset in **client work**. Each project or client needs its own purchase
 
 ### What you CANNOT do
 
+- Use one purchase for **more than one project or client**
 - **Resell, redistribute, or sub-license** an asset as-is, or in a way that lets others extract and reuse it (e.g., in a template, stock library, or asset pack)
 - Claim **authorship or exclusive ownership** of the original asset
 - Use assets in **trademarks or logos** as the primary distinguishing element
