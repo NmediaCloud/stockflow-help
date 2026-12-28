@@ -231,6 +231,19 @@ nav:
               - Seafood Curry Options: collections/seafood-curry-options.md
               - Soups Halal Savories: collections/soups-halal-savories.md
               - Traditional Buffet: collections/traditional-buffet.md
+          - Wedding Indian:
+              - Wedding Indian Overview: subcategories/wedding-indian.md
+              - Biryani Curry Dishes: collections/biryani-curry-dishes.md
+              - Chaat Street Snacks: collections/chaat-street-snacks.md
+              - Gulab Jamun Rasgulla: collections/gulab-jamun-rasgulla.md
+              - Halwa Ice Cream: collections/halwa-ice-cream.md
+              - Indian Cocktails: collections/indian-cocktails.md
+              - Lassi Jal Jeera: collections/lassi-jal-jeera.md
+              - Live Tandoor Buffet: collections/live-tandoor-buffet.md
+              - Paneer Dal Dishes: collections/paneer-dal-dishes.md
+              - Samosas Kebabs: collections/samosas-kebabs.md
+              - Thali Banquet Tables: collections/thali-banquet-tables.md
+              - Wedding Indian Overview: collections/wedding-indian-overview.md
           - Wedding Italian:
               - Wedding Italian Overview: subcategories/wedding-italian.md
               - Antipasto Plates: collections/antipasto-plates.md
@@ -285,6 +298,10 @@ nav:
               - Themed Dessert Table: collections/themed-dessert-table.md
               - Themed Wedding Cake: collections/themed-wedding-cake.md
               - Wedding Themed Overview: collections/wedding-themed-overview.md
+          - Wedding Vegan:
+              - Wedding Vegan Overview: subcategories/wedding-vegan.md
+              - Smoothie Fruit Juice: collections/smoothie-fruit-juice.md
+              - Wedding Vegan Overview: collections/wedding-vegan-overview.md
       - Food & Beverage:
           - Food & Beverage Overview: categories/food-beverage.md
           - Baking:
