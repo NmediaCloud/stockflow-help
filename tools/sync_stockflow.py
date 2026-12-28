@@ -46,6 +46,10 @@ REDDIT_FEED_FILE = SCRIPT_DIR / "reddit_feed.md"
 MONTAGES_FILE = SCRIPT_DIR / "category_montages.json"
 YOUTUBE_TEMPLATE_FILE = (SCRIPT_DIR / "../templates/youtube_embed.md").resolve()
 
+def public_url(url):
+    """storage.cloud.google.com asks visitors for a Google login; storage.googleapis.com is public."""
+    return (url or "").strip().replace("https://storage.cloud.google.com/", "https://storage.googleapis.com/").replace(" ", "%20")
+
 def sanitize_slug(text):
     slug = text.lower()
     slug = re.sub(r'[^a-z0-9]+', '-', slug)
@@ -395,7 +399,7 @@ def main():
             desc = item.get("Description", "")
             res = item.get("Resolution", "")
             fmt = item.get("Format", "")
-            preview_url = (item.get("Preview_URL") or "").strip()
+            preview_url = public_url(item.get("Preview_URL"))
             file_id = (item.get("File_ID") or "").strip()
             # Per-asset purchase / click-to-buy deep link on Stockflow.media.
             purchase_url = f"{STOCKFLOW_BASE}?v={file_id}" if file_id else website_url
@@ -497,7 +501,7 @@ def main():
             blog_md += f"## Visual Highlights\n\n"
             for item in preview_items:
                 title = item.get("Title", "Untitled")
-                preview_url = item.get("Preview_URL", "").strip()
+                preview_url = public_url(item.get("Preview_URL"))
                 desc = item.get("Description", "")
                 blog_md += f"### {title}\n"
                 blog_md += f"![{title}]({preview_url})\n\n"
