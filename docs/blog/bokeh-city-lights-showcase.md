@@ -15,32 +15,32 @@ description: "**Bokeh City Lights** assets are versatile visual tools for conten
 
 **Bokeh City Lights** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Bokeh City Lights** collection — 27 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Bokeh City Lights** collection, 54 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 01 Bokeh City lights 01
-![01 Bokeh City lights 01](https://storage.googleapis.com/stockflow-previews/02_BG_Background/01_Abstract_Creative/Jpeg/20260621_00001_01_Bokeh_City_lights_S_01_8192x8192_jpeg__preview.webp)
+### Abstract Blurred City Lights at Night with Bokeh Effect, Square Stock Image 8192x8192
+![Abstract Blurred City Lights at Night with Bokeh Effect, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/02_BG_Background/01_Abstract_Creative/Jpeg/20260621_00001_01_Bokeh_City_lights_S_01_8192x8192_jpeg__preview.webp)
 
 abstract blurred city lights at night with bokeh effect
 
-### 01 Bokeh City lights 02
-![01 Bokeh City lights 02](https://storage.googleapis.com/stockflow-previews/02_BG_Background/01_Abstract_Creative/Jpeg/20260621_00002_01_Bokeh_City_lights_S_02_8192x8192_jpeg__preview.webp)
+### Abstract Blurred City Lights at Night Creating a Bokeh Effect, Square Stock Image 8192x8192
+![Abstract Blurred City Lights at Night Creating a Bokeh Effect, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/02_BG_Background/01_Abstract_Creative/Jpeg/20260621_00002_01_Bokeh_City_lights_S_02_8192x8192_jpeg__preview.webp)
 
 abstract blurred city lights at night creating a bokeh effect
 
-### 01 Bokeh City lights 03
-![01 Bokeh City lights 03](https://storage.googleapis.com/stockflow-previews/02_BG_Background/01_Abstract_Creative/Jpeg/20260621_00003_01_Bokeh_City_lights_S_03_8192x8192_jpeg__preview.webp)
+### Abstract Blurred City Lights at Night with Colorful Bokeh Effect, Square Stock Image 8192x8192
+![Abstract Blurred City Lights at Night with Colorful Bokeh Effect, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/02_BG_Background/01_Abstract_Creative/Jpeg/20260621_00003_01_Bokeh_City_lights_S_03_8192x8192_jpeg__preview.webp)
 
 abstract blurred city lights at night with colorful bokeh effect
 
 ## Why Bokeh City Lights Visuals Are in Demand
 
-High-quality bokeh city lights footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality bokeh city lights footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **27 assets** in this collection are:
+All **54 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

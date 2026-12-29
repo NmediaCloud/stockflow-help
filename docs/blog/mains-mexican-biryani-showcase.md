@@ -15,32 +15,32 @@ description: "**Mains Mexican Biryani** assets are versatile visual tools for co
 
 **Mains Mexican Biryani** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Mains Mexican Biryani** collection — 24 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Mains Mexican Biryani** collection, 48 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 06 Mains mexican biryani 01
-![06 Mains mexican biryani 01](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/05_Wedding-fusion/Jpeg/20260515_00145_06_Mains-mexican-biryani_S_01_5760x5760_jpeg__preview.webp)
+### Mains Mexican Biryani: Close-up of a Colorful Rice Bowl Topped with Green Sauce, Square Stock Image 5760x5760
+![Mains Mexican Biryani: Close-up of a Colorful Rice Bowl Topped with Green Sauce, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/05_Wedding-fusion/Jpeg/20260515_00145_06_Mains-mexican-biryani_S_01_5760x5760_jpeg__preview.webp)
 
 a close-up of a colorful rice bowl topped with green sauce and herbs
 
-### 06 Mains mexican biryani 02
-![06 Mains mexican biryani 02](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/05_Wedding-fusion/Jpeg/20260515_00146_06_Mains-mexican-biryani_S_02_5760x5760_jpeg__preview.webp)
+### Mains Mexican Biryani: Bowl of Biryani Topped with Herbs and Green Sauce, Square Stock Image 5760x5760
+![Mains Mexican Biryani: Bowl of Biryani Topped with Herbs and Green Sauce, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/05_Wedding-fusion/Jpeg/20260515_00146_06_Mains-mexican-biryani_S_02_5760x5760_jpeg__preview.webp)
 
 a bowl of biryani topped with herbs and green sauce
 
-### 06 Mains mexican biryani 03
-![06 Mains mexican biryani 03](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/05_Wedding-fusion/Jpeg/20260515_00147_06_Mains-mexican-biryani_S_03_5760x5760_jpeg__preview.webp)
+### Mains Mexican Biryani: Bowl of Rice Topped with Grilled Chicken and Fresh Herbs, Square Stock Image 5760x5760
+![Mains Mexican Biryani: Bowl of Rice Topped with Grilled Chicken and Fresh Herbs, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/05_Wedding-fusion/Jpeg/20260515_00147_06_Mains-mexican-biryani_S_03_5760x5760_jpeg__preview.webp)
 
 bowl of rice topped with grilled chicken and fresh herbs
 
 ## Why Mains Mexican Biryani Visuals Are in Demand
 
-High-quality mains mexican biryani footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality mains mexican biryani footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **24 assets** in this collection are:
+All **48 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

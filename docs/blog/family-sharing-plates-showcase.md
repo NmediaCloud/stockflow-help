@@ -15,32 +15,32 @@ description: "**Family Sharing Plates** assets are versatile visual tools for co
 
 **Family Sharing Plates** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Family Sharing Plates** collection — 48 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Family Sharing Plates** collection, 96 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 09 Family sharing plates 01
-![09 Family sharing plates 01](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/09_Wedding-kosher/Jpeg/20260516_00445_09_Family-sharing-plates_S_01_5760x5760_jpeg__preview.webp)
+### Family Sharing Plates: Elegantly Arranged Dining Table with Gourmet Dishes, Square Stock Image 5760x5760
+![Family Sharing Plates: Elegantly Arranged Dining Table with Gourmet Dishes, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/09_Wedding-kosher/Jpeg/20260516_00445_09_Family-sharing-plates_S_01_5760x5760_jpeg__preview.webp)
 
 elegantly arranged dining table with gourmet dishes and floral centerpieces
 
-### 09 Family sharing plates 02
-![09 Family sharing plates 02](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/09_Wedding-kosher/Jpeg/20260516_00446_09_Family-sharing-plates_S_02_5760x5760_jpeg__preview.webp)
+### Family Sharing Plates: Beautifully Arranged Table with Various Gourmet Dishes, Square Stock Image 5760x5760
+![Family Sharing Plates: Beautifully Arranged Table with Various Gourmet Dishes, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/09_Wedding-kosher/Jpeg/20260516_00446_09_Family-sharing-plates_S_02_5760x5760_jpeg__preview.webp)
 
 a beautifully arranged table with various gourmet dishes and floral centerpiece
 
-### 09 Family sharing plates 03
-![09 Family sharing plates 03](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/09_Wedding-kosher/Jpeg/20260516_00447_09_Family-sharing-plates_S_03_5760x5760_jpeg__preview.webp)
+### Family Sharing Plates: Beautifully Arranged Table with Various Gourmet Dishes and Floral Centerpieces, Square Stock Image 5760x5760
+![Family Sharing Plates: Beautifully Arranged Table with Various Gourmet Dishes and Floral Centerpieces, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/09_Wedding-kosher/Jpeg/20260516_00447_09_Family-sharing-plates_S_03_5760x5760_jpeg__preview.webp)
 
 a beautifully arranged table with various gourmet dishes and floral centerpieces
 
 ## Why Family Sharing Plates Visuals Are in Demand
 
-High-quality family sharing plates footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality family sharing plates footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **48 assets** in this collection are:
+All **96 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

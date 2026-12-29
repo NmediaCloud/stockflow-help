@@ -1,6 +1,6 @@
 ---
 title: "How to Use Long Island Footage in Creative Projects | Stockflow.media"
-description: "**Long Island** footage captures food at its most cinematic — ideal for restaurant brands, food bloggers, delivery apps, and culinary content creators."
+description: "**Long Island** footage captures food at its most cinematic, ideal for restaurant brands, food bloggers, delivery apps, and culinary content creators."
 ---
 
 # How to Use Long Island Visuals in Your Creative Projects
@@ -13,34 +13,34 @@ description: "**Long Island** footage captures food at its most cinematic — id
 
 ## Introduction
 
-**Long Island** footage captures food at its most cinematic — ideal for restaurant brands, food bloggers, delivery apps, and culinary content creators.
+**Long Island** footage captures food at its most cinematic, ideal for restaurant brands, food bloggers, delivery apps, and culinary content creators.
 
-This guide explores how to use the **Long Island** collection — 33 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Long Island** collection, 64 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 13 Long island 01
-![13 Long island 01](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/03_Beverages_Alc_Cocktails/Jpeg/20260512_00355_13_Long-island_S_01_5760x5760_jpeg__preview.webp)
+### Long Island: Refreshing Glass of Iced Cola with a Lemon Slice, Square Stock Image 5760x5760
+![Long Island: Refreshing Glass of Iced Cola with a Lemon Slice, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/03_Beverages_Alc_Cocktails/Jpeg/20260512_00355_13_Long-island_S_01_5760x5760_jpeg__preview.webp)
 
 a refreshing glass of iced cola with a lemon slice on a wooden table
 
-### 13 Long island 02
-![13 Long island 02](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/03_Beverages_Alc_Cocktails/Jpeg/20260512_00356_13_Long-island_S_02_5760x5760_jpeg__preview.webp)
+### Long Island: Refreshing Iced Tea with Lemon Slice in a Bar Setting, Square Stock Image 5760x5760
+![Long Island: Refreshing Iced Tea with Lemon Slice in a Bar Setting, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/03_Beverages_Alc_Cocktails/Jpeg/20260512_00356_13_Long-island_S_02_5760x5760_jpeg__preview.webp)
 
 a refreshing iced tea with lemon slice in a bar setting
 
-### 13 Long island 03
-![13 Long island 03](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/03_Beverages_Alc_Cocktails/Jpeg/20260512_00357_13_Long-island_S_03_5760x5760_jpeg__preview.webp)
+### Long Island: Refreshing Glass of Iced Tea with Lemon Slice on a Bar Table, Square Stock Image 5760x5760
+![Long Island: Refreshing Glass of Iced Tea with Lemon Slice on a Bar Table, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/03_Beverages_Alc_Cocktails/Jpeg/20260512_00357_13_Long-island_S_03_5760x5760_jpeg__preview.webp)
 
 a refreshing glass of iced tea with lemon slice on a bar table
 
 ## Why Long Island Visuals Are in Demand
 
-High-quality long island footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality long island footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **33 assets** in this collection are:
+All **64 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

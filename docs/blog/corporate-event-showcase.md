@@ -15,32 +15,32 @@ description: "**Corporate Event** assets are versatile visual tools for content 
 
 **Corporate Event** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Corporate Event** collection — 36 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Corporate Event** collection, 72 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 04 Corporate Event 01
-![04 Corporate Event 01](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/00_Event_types/Jpeg/20260515_00114_04_Corporate-Event_S_01_5760x5760_jpeg__preview.webp)
+### Corporate Event: Buffet Setup in an Elegant Restaurant with Various Dishes, Square Stock Image 5760x5760
+![Corporate Event: Buffet Setup in an Elegant Restaurant with Various Dishes, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/00_Event_types/Jpeg/20260515_00114_04_Corporate-Event_S_01_5760x5760_jpeg__preview.webp)
 
 buffet setup in an elegant restaurant with various dishes and a waiter
 
-### 04 Corporate Event 02
-![04 Corporate Event 02](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/00_Event_types/Jpeg/20260515_00115_04_Corporate-Event_S_02_5760x5760_jpeg__preview.webp)
+### Corporate Event: Buffet Setup with Chefs Serving a Variety of Dishes, Square Stock Image 5760x5760
+![Corporate Event: Buffet Setup with Chefs Serving a Variety of Dishes, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/00_Event_types/Jpeg/20260515_00115_04_Corporate-Event_S_02_5760x5760_jpeg__preview.webp)
 
 buffet setup with chefs serving a variety of dishes in a modern restaurant
 
-### 04 Corporate Event 03
-![04 Corporate Event 03](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/00_Event_types/Jpeg/20260515_00116_04_Corporate-Event_S_03_5760x5760_jpeg__preview.webp)
+### Corporate Event: Buffet Table Filled with Various Dishes, Square Stock Image 5760x5760
+![Corporate Event: Buffet Table Filled with Various Dishes, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/00_Event_types/Jpeg/20260515_00116_04_Corporate-Event_S_03_5760x5760_jpeg__preview.webp)
 
 buffet table filled with various dishes in a modern dining setting
 
 ## Why Corporate Event Visuals Are in Demand
 
-High-quality corporate event footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality corporate event footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **36 assets** in this collection are:
+All **72 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

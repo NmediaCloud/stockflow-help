@@ -15,32 +15,32 @@ description: "**Birthday Party** assets are versatile visual tools for content c
 
 **Birthday Party** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Birthday Party** collection — 41 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Birthday Party** collection, 81 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 02 Birthday Party 01
-![02 Birthday Party 01](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/00_Event_types/Jpeg/20260515_00037_02_Birthday-Party_S_01_5760x5760_jpeg__preview.webp)
+### Birthday Party: Festive Table Spread with Colorful Cakes, Pizzas, Square Stock Image 5760x5760
+![Birthday Party: Festive Table Spread with Colorful Cakes, Pizzas, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/00_Event_types/Jpeg/20260515_00037_02_Birthday-Party_S_01_5760x5760_jpeg__preview.webp)
 
 a festive table spread with colorful cakes, pizzas, and burgers under twinkling lights
 
-### 02 Birthday Party 02
-![02 Birthday Party 02](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/00_Event_types/Jpeg/20260515_00038_02_Birthday-Party_S_02_5760x5760_jpeg__preview.webp)
+### Birthday Party: Colorful Spread of Party Food Including Cake, Pizza, Square Stock Image 5760x5760
+![Birthday Party: Colorful Spread of Party Food Including Cake, Pizza, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/00_Event_types/Jpeg/20260515_00038_02_Birthday-Party_S_02_5760x5760_jpeg__preview.webp)
 
 a colorful spread of party food including cake, pizza, and snacks
 
-### 02 Birthday Party 03
-![02 Birthday Party 03](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/00_Event_types/Jpeg/20260515_00039_02_Birthday-Party_S_03_5760x5760_jpeg__preview.webp)
+### Colorful Party Table Filled with Various Foods and a Birthday Cake, Square Stock Image 5760x5760
+![Colorful Party Table Filled with Various Foods and a Birthday Cake, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/00_Event_types/Jpeg/20260515_00039_02_Birthday-Party_S_03_5760x5760_jpeg__preview.webp)
 
 colorful party table filled with various foods and a birthday cake
 
 ## Why Birthday Party Visuals Are in Demand
 
-High-quality birthday party footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality birthday party footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **41 assets** in this collection are:
+All **81 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

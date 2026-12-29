@@ -1,6 +1,6 @@
 ---
 title: "How to Use Fungal Footage in Creative Projects | Stockflow.media"
-description: "**Fungal** visuals bring the invisible world to life — ideal for science communicators, educators, documentary makers, and digital designers."
+description: "**Fungal** visuals bring the invisible world to life, ideal for science communicators, educators, documentary makers, and digital designers."
 ---
 
 # How to Use Fungal Visuals in Your Creative Projects
@@ -13,34 +13,34 @@ description: "**Fungal** visuals bring the invisible world to life — ideal for
 
 ## Introduction
 
-**Fungal** visuals bring the invisible world to life — ideal for science communicators, educators, documentary makers, and digital designers.
+**Fungal** visuals bring the invisible world to life, ideal for science communicators, educators, documentary makers, and digital designers.
 
-This guide explores how to use the **Fungal** collection — 11 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Fungal** collection, 11 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 1 Micro 12 Pathology 22 Infectious Fungal
-![1 Micro 12 Pathology 22 Infectious Fungal](https://storage.googleapis.com/stockflow-previews/01_Micro/Jpeg/20260310_1330_01_Micro_12_Pathology_22_Infectious_Fungal_W_01__Previews.webp)
+### Microscopic View of Fungal Filaments Invading Tissue, Wide 8K Stock Image
+![Microscopic View of Fungal Filaments Invading Tissue, Wide 8K Stock Image](https://storage.googleapis.com/stockflow-previews/01_Micro/Jpeg/20260310_1330_01_Micro_12_Pathology_22_Infectious_Fungal_W_01__Previews.webp)
 
 Microscopic view of fungal filaments invading tissue with attached yeast-like cells.
 
-### 2 Micro 12 Pathology 22 Infectious Fungal
-![2 Micro 12 Pathology 22 Infectious Fungal](https://storage.googleapis.com/stockflow-previews/01_Micro/Jpeg/20260310_1331_01_Micro_12_Pathology_22_Infectious_Fungal_W_01_Previews.webp)
+### Infected Tissue Showing Branching Fungal Hyphae, Square Stock Image 8192x8192
+![Infected Tissue Showing Branching Fungal Hyphae, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/01_Micro/Jpeg/20260310_1331_01_Micro_12_Pathology_22_Infectious_Fungal_W_01_Previews.webp)
 
 Infected tissue showing branching fungal hyphae and budding yeast cells.
 
-### 3 Micro 12 Pathology 22 Infectious Fungal
-![3 Micro 12 Pathology 22 Infectious Fungal](https://storage.googleapis.com/stockflow-previews/01_Micro/Jpeg/20260310_1332_01_Micro_12_Pathology_22_Infectious_Fungal_W_02__Previews.webp)
+### Color-enhanced Micrograph Showing Infectious Fungal Elements, Wide 8K Stock Image
+![Color-enhanced Micrograph Showing Infectious Fungal Elements, Wide 8K Stock Image](https://storage.googleapis.com/stockflow-previews/01_Micro/Jpeg/20260310_1332_01_Micro_12_Pathology_22_Infectious_Fungal_W_02__Previews.webp)
 
 Color-enhanced micrograph showing infectious fungal elements (hyphae and spores) within tissue.
 
 ## Why Fungal Visuals Are in Demand
 
-High-quality fungal footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality fungal footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
 All **11 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

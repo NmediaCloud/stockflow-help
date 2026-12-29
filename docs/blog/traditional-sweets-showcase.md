@@ -15,32 +15,32 @@ description: "**Traditional Sweets** assets are versatile visual tools for conte
 
 **Traditional Sweets** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Traditional Sweets** collection — 24 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Traditional Sweets** collection, 48 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 08 Traditional sweets S 01 a 00
-![08 Traditional sweets S 01 a 00](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00202_08_Traditional-sweets_S_01_a_5760x5760_jpeg__preview.webp)
+### Traditional Sweets: Elegant Display of Assorted Gourmet Desserts on Golden Trays, Square Stock Image 5760x5760
+![Traditional Sweets: Elegant Display of Assorted Gourmet Desserts on Golden Trays, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00202_08_Traditional-sweets_S_01_a_5760x5760_jpeg__preview.webp)
 
 an elegant display of assorted gourmet desserts on golden trays
 
-### 08 Traditional sweets S 01 d 00
-![08 Traditional sweets S 01 d 00](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00203_08_Traditional-sweets_S_01_d_5760x5760_jpeg__preview.webp)
+### Traditional Sweets: Assortment of Colorful Desserts Displayed on Elegant Stands, Square Stock Image 5760x5760
+![Traditional Sweets: Assortment of Colorful Desserts Displayed on Elegant Stands, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00203_08_Traditional-sweets_S_01_d_5760x5760_jpeg__preview.webp)
 
 an assortment of colorful desserts displayed on elegant stands
 
-### 08 Traditional sweets 02
-![08 Traditional sweets 02](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00204_08_Traditional-sweets_S_02_5760x5760_jpeg__preview.webp)
+### Traditional Sweets: Lavish Display of Assorted Desserts, Square Stock Image 5760x5760
+![Traditional Sweets: Lavish Display of Assorted Desserts, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00204_08_Traditional-sweets_S_02_5760x5760_jpeg__preview.webp)
 
 a lavish display of assorted desserts on a beautifully decorated table
 
 ## Why Traditional Sweets Visuals Are in Demand
 
-High-quality traditional sweets footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality traditional sweets footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **24 assets** in this collection are:
+All **48 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

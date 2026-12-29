@@ -15,32 +15,32 @@ description: "**Plated Service** assets are versatile visual tools for content c
 
 **Plated Service** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Plated Service** collection — 40 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Plated Service** collection, 80 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 05 Plated service 01
-![05 Plated service 01](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/01_Catering_Style/Jpeg/20260515_00143_05_Plated-service_S_01_5760x5760_jpeg__preview.webp)
+### Plated Service: Beautifully Plated Steak with Herbs and Sauce, Square Stock Image 5760x5760
+![Plated Service: Beautifully Plated Steak with Herbs and Sauce, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/01_Catering_Style/Jpeg/20260515_00143_05_Plated-service_S_01_5760x5760_jpeg__preview.webp)
 
 a beautifully plated steak with herbs and sauce on a rustic table
 
-### 05 Plated service 02
-![05 Plated service 02](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/01_Catering_Style/Jpeg/20260515_00144_05_Plated-service_S_02_5760x5760_jpeg__preview.webp)
+### Plated Service: Beautifully Plated Steak with Red Wine, Square Stock Image 5760x5760
+![Plated Service: Beautifully Plated Steak with Red Wine, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/01_Catering_Style/Jpeg/20260515_00144_05_Plated-service_S_02_5760x5760_jpeg__preview.webp)
 
 a beautifully plated steak with red wine and elegant glassware in a fine dining setting
 
-### 05 Plated service 03
-![05 Plated service 03](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/01_Catering_Style/Jpeg/20260515_00145_05_Plated-service_S_03_5760x5760_jpeg__preview.webp)
+### Plated Service: Beautifully Plated Steak with Microgreens, Square Stock Image 5760x5760
+![Plated Service: Beautifully Plated Steak with Microgreens, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/01_Catering_Style/Jpeg/20260515_00145_05_Plated-service_S_03_5760x5760_jpeg__preview.webp)
 
 a beautifully plated steak with microgreens on a fine dining table
 
 ## Why Plated Service Visuals Are in Demand
 
-High-quality plated service footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality plated service footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **40 assets** in this collection are:
+All **80 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

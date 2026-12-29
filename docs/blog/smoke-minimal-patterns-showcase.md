@@ -15,32 +15,32 @@ description: "**Smoke Minimal Patterns** assets are versatile visual tools for c
 
 **Smoke Minimal Patterns** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Smoke Minimal Patterns** collection — 21 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Smoke Minimal Patterns** collection, 42 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 20 Smoke Minimal patterns 01
-![20 Smoke Minimal patterns 01](https://storage.googleapis.com/stockflow-previews/02_BG_Background/02_Abstract_Industrial/Jpeg/20260621_00903_20_Smoke_Minimal_patterns_S_01_8192x8192_jpeg__preview.webp)
+### Smoke Minimal Patterns: White Smoke Billowing from a Black Cylindrical Object, Square Stock Image 8192x8192
+![Smoke Minimal Patterns: White Smoke Billowing from a Black Cylindrical Object, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/02_BG_Background/02_Abstract_Industrial/Jpeg/20260621_00903_20_Smoke_Minimal_patterns_S_01_8192x8192_jpeg__preview.webp)
 
 white smoke billowing from a black cylindrical object against a dark background
 
-### 20 Smoke Minimal patterns 02
-![20 Smoke Minimal patterns 02](https://storage.googleapis.com/stockflow-previews/02_BG_Background/02_Abstract_Industrial/Jpeg/20260621_00904_20_Smoke_Minimal_patterns_S_02_8192x8192_jpeg__preview.webp)
+### Smoke Minimal Patterns: Steam Rising from Industrial Pipes in a Monochrome Setting, Square Stock Image 8192x8192
+![Smoke Minimal Patterns: Steam Rising from Industrial Pipes in a Monochrome Setting, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/02_BG_Background/02_Abstract_Industrial/Jpeg/20260621_00904_20_Smoke_Minimal_patterns_S_02_8192x8192_jpeg__preview.webp)
 
 steam rising from industrial pipes in a monochrome setting
 
-### 20 Smoke Minimal patterns 03
-![20 Smoke Minimal patterns 03](https://storage.googleapis.com/stockflow-previews/02_BG_Background/02_Abstract_Industrial/Jpeg/20260621_00905_20_Smoke_Minimal_patterns_S_03_8192x8192_jpeg__preview.webp)
+### Smoke Minimal Patterns: Steam Rising from Industrial Pipes in a Factory Setting, Square Stock Image 8192x8192
+![Smoke Minimal Patterns: Steam Rising from Industrial Pipes in a Factory Setting, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/02_BG_Background/02_Abstract_Industrial/Jpeg/20260621_00905_20_Smoke_Minimal_patterns_S_03_8192x8192_jpeg__preview.webp)
 
 steam rising from industrial pipes in a factory setting
 
 ## Why Smoke Minimal Patterns Visuals Are in Demand
 
-High-quality smoke minimal patterns footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality smoke minimal patterns footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **21 assets** in this collection are:
+All **42 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

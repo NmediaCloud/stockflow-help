@@ -1,6 +1,6 @@
 ---
 title: "How to Use Amaretto Sour Footage in Creative Projects | Stockflow.media"
-description: "**Amaretto Sour** footage captures food at its most cinematic — ideal for restaurant brands, food bloggers, delivery apps, and culinary content creators."
+description: "**Amaretto Sour** footage captures food at its most cinematic, ideal for restaurant brands, food bloggers, delivery apps, and culinary content creators."
 ---
 
 # How to Use Amaretto Sour Visuals in Your Creative Projects
@@ -13,34 +13,34 @@ description: "**Amaretto Sour** footage captures food at its most cinematic — 
 
 ## Introduction
 
-**Amaretto Sour** footage captures food at its most cinematic — ideal for restaurant brands, food bloggers, delivery apps, and culinary content creators.
+**Amaretto Sour** footage captures food at its most cinematic, ideal for restaurant brands, food bloggers, delivery apps, and culinary content creators.
 
-This guide explores how to use the **Amaretto Sour** collection — 32 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Amaretto Sour** collection, 64 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 01 Amaretto sour 01
-![01 Amaretto sour 01](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/03_Beverages_Alc_Cocktails/Jpeg/20260512_00001_01_Amaretto-sour_S_01_5760x5760_jpeg__preview.webp)
+### Amaretto Sour: Cocktail Glass with Orange Slice and Cherry on a Wooden Table, Square Stock Image 5760x5760
+![Amaretto Sour: Cocktail Glass with Orange Slice and Cherry on a Wooden Table, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/03_Beverages_Alc_Cocktails/Jpeg/20260512_00001_01_Amaretto-sour_S_01_5760x5760_jpeg__preview.webp)
 
 a cocktail glass with orange slice and cherry on a wooden table
 
-### 01 Amaretto sour 02
-![01 Amaretto sour 02](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/03_Beverages_Alc_Cocktails/Jpeg/20260512_00002_01_Amaretto-sour_S_02_5760x5760_jpeg__preview.webp)
+### Amaretto Sour: Refreshing Cocktail with Orange Slice and Cherry, Square Stock Image 5760x5760
+![Amaretto Sour: Refreshing Cocktail with Orange Slice and Cherry, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/03_Beverages_Alc_Cocktails/Jpeg/20260512_00002_01_Amaretto-sour_S_02_5760x5760_jpeg__preview.webp)
 
 a refreshing cocktail with orange slice and cherry on a wooden bar
 
-### 01 Amaretto sour 03
-![01 Amaretto sour 03](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/03_Beverages_Alc_Cocktails/Jpeg/20260512_00003_01_Amaretto-sour_S_03_5760x5760_jpeg__preview.webp)
+### Amaretto Sour: Close-up of a Cocktail with Orange Slice and Cherry, Square Stock Image 5760x5760
+![Amaretto Sour: Close-up of a Cocktail with Orange Slice and Cherry, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/03_Beverages_Alc_Cocktails/Jpeg/20260512_00003_01_Amaretto-sour_S_03_5760x5760_jpeg__preview.webp)
 
 a close-up of a cocktail with orange slice and cherry on a wooden bar
 
 ## Why Amaretto Sour Visuals Are in Demand
 
-High-quality amaretto sour footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality amaretto sour footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **32 assets** in this collection are:
+All **64 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

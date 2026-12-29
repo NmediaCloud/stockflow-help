@@ -15,32 +15,32 @@ description: "**Kebabs And Samosas** assets are versatile visual tools for conte
 
 **Kebabs And Samosas** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Kebabs And Samosas** collection — 24 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Kebabs And Samosas** collection, 48 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 10 Kebabs and samosas 01
-![10 Kebabs and samosas 01](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/06_Wedding-halal/Jpeg/20260515_00240_10_Kebabs-and-samosas_S_01_5760x5760_jpeg__preview.webp)
+### Kebabs and Samosas: Beautifully Arranged Platter of Grilled Meat Skewers, Square Stock Image 5760x5760
+![Kebabs and Samosas: Beautifully Arranged Platter of Grilled Meat Skewers, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/06_Wedding-halal/Jpeg/20260515_00240_10_Kebabs-and-samosas_S_01_5760x5760_jpeg__preview.webp)
 
 a beautifully arranged platter of grilled meat skewers and pastries
 
-### 10 Kebabs and samosas 02
-![10 Kebabs and samosas 02](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/06_Wedding-halal/Jpeg/20260515_00241_10_Kebabs-and-samosas_S_02_5760x5760_jpeg__preview.webp)
+### Kebabs and Samosas: Beautifully Arranged Platter of Grilled Meats and Pastries, Square Stock Image 5760x5760
+![Kebabs and Samosas: Beautifully Arranged Platter of Grilled Meats and Pastries, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/06_Wedding-halal/Jpeg/20260515_00241_10_Kebabs-and-samosas_S_02_5760x5760_jpeg__preview.webp)
 
 a beautifully arranged platter of grilled meats and pastries
 
-### 10 Kebabs and samosas 03
-![10 Kebabs and samosas 03](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/06_Wedding-halal/Jpeg/20260515_00242_10_Kebabs-and-samosas_S_03_5760x5760_jpeg__preview.webp)
+### Platter of Grilled Chicken Skewers and Samosas, Square Stock Image 5760x5760
+![Platter of Grilled Chicken Skewers and Samosas, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/06_Wedding-halal/Jpeg/20260515_00242_10_Kebabs-and-samosas_S_03_5760x5760_jpeg__preview.webp)
 
 a platter of grilled chicken skewers and samosas garnished with herbs
 
 ## Why Kebabs And Samosas Visuals Are in Demand
 
-High-quality kebabs and samosas footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality kebabs and samosas footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **24 assets** in this collection are:
+All **48 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

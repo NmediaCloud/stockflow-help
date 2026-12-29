@@ -1,6 +1,6 @@
 ---
 title: "Actin Stock Footage and Images | Stockflow.media"
-description: "Browse 9 professional 4K/8K Actin assets from the Microscopic library — royalty-free footage and images for creators, educators, and designers."
+description: "Browse 9 professional Actin assets from the Microscopic library: royalty-free footage and images for creators, educators, and designers."
 ---
 
 # Actin
@@ -11,4 +11,4 @@ description: "Browse 9 professional 4K/8K Actin assets from the Microscopic libr
 
 Explore the **1 collections** in this subcategory:
 
-* **[Filaments](../collections/filaments.md)** — 9 assets
+* **[Filaments](../collections/filaments.md)**: 9 assets

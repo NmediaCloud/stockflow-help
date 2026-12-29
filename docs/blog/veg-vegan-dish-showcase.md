@@ -15,32 +15,32 @@ description: "**Veg Vegan Dish** assets are versatile visual tools for content c
 
 **Veg Vegan Dish** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Veg Vegan Dish** collection — 24 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Veg Vegan Dish** collection, 48 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 14 Veg vegan dish 01
-![14 Veg vegan dish 01](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00346_14_Veg-vegan-dish_S_01_5760x5760_jpeg__preview.webp)
+### Veg Vegan Dish: Variety of Colorful Salads Arranged on Plates, Square Stock Image 5760x5760
+![Veg Vegan Dish: Variety of Colorful Salads Arranged on Plates, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00346_14_Veg-vegan-dish_S_01_5760x5760_jpeg__preview.webp)
 
 variety of colorful salads arranged on plates in a restaurant setting
 
-### 14 Veg vegan dish S 01 a 00
-![14 Veg vegan dish S 01 a 00](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00347_14_Veg-vegan-dish_S_01_a_5760x5760_jpeg__preview.webp)
+### Veg Vegan Dish: Variety of Colorful Salads Arranged on Black Table, Square Stock Image 5760x5760
+![Veg Vegan Dish: Variety of Colorful Salads Arranged on Black Table, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00347_14_Veg-vegan-dish_S_01_a_5760x5760_jpeg__preview.webp)
 
 variety of colorful salads arranged on black table
 
-### 14 Veg vegan dish S 01 c 00
-![14 Veg vegan dish S 01 c 00](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00348_14_Veg-vegan-dish_S_01_c_5760x5760_jpeg__preview.webp)
+### Veg Vegan Dish: Beautifully Arranged Buffet Table Featuring Various Salads, Square Stock Image 5760x5760
+![Veg Vegan Dish: Beautifully Arranged Buffet Table Featuring Various Salads, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00348_14_Veg-vegan-dish_S_01_c_5760x5760_jpeg__preview.webp)
 
 a beautifully arranged buffet table featuring various salads and grilled vegetables
 
 ## Why Veg Vegan Dish Visuals Are in Demand
 
-High-quality veg vegan dish footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality veg vegan dish footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **24 assets** in this collection are:
+All **48 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

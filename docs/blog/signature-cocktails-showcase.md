@@ -15,32 +15,32 @@ description: "**Signature Cocktails** assets are versatile visual tools for cont
 
 **Signature Cocktails** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Signature Cocktails** collection — 32 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Signature Cocktails** collection, 64 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 01 Signature cocktails 01
-![01 Signature cocktails 01](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00025_01_Signature-cocktails_S_01_5760x5760_jpeg__preview.webp)
+### Signature Cocktails: Four Colorful Cocktails on a Wooden Bar Counter, Square Stock Image 5760x5760
+![Signature Cocktails: Four Colorful Cocktails on a Wooden Bar Counter, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00025_01_Signature-cocktails_S_01_5760x5760_jpeg__preview.webp)
 
 four colorful cocktails on a wooden bar counter with blurred background
 
-### 01 Signature cocktails 02
-![01 Signature cocktails 02](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00026_01_Signature-cocktails_S_02_5760x5760_jpeg__preview.webp)
+### Signature Cocktails: Four Colorful Cocktails on a Wooden Bar, Square Stock Image 5760x5760
+![Signature Cocktails: Four Colorful Cocktails on a Wooden Bar, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00026_01_Signature-cocktails_S_02_5760x5760_jpeg__preview.webp)
 
 four colorful cocktails on a wooden bar with blurred background
 
-### 01 Signature cocktails 03
-![01 Signature cocktails 03](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00027_01_Signature-cocktails_S_03_5760x5760_jpeg__preview.webp)
+### Signature Cocktails: Variety of Colorful Cocktails Arranged on a Wooden Bar, Square Stock Image 5760x5760
+![Signature Cocktails: Variety of Colorful Cocktails Arranged on a Wooden Bar, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00027_01_Signature-cocktails_S_03_5760x5760_jpeg__preview.webp)
 
 variety of colorful cocktails arranged on a wooden bar
 
 ## Why Signature Cocktails Visuals Are in Demand
 
-High-quality signature cocktails footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality signature cocktails footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **32 assets** in this collection are:
+All **64 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

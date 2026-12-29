@@ -15,32 +15,32 @@ description: "**Color Pastel Gradient** assets are versatile visual tools for co
 
 **Color Pastel Gradient** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Color Pastel Gradient** collection — 24 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Color Pastel Gradient** collection, 48 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 06 Color Pastel gradient 01
-![06 Color Pastel gradient 01](https://storage.googleapis.com/stockflow-previews/02_BG_Background/01_Abstract_Creative/Jpeg/20260621_00133_06_Color_Pastel_gradient_S_01_8192x8192_jpeg__preview.webp)
+### Color Pastel Gradient: Abstract Gradient Background with Warm Orange and Pink Hues, Square Stock Image 8192x8192
+![Color Pastel Gradient: Abstract Gradient Background with Warm Orange and Pink Hues, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/02_BG_Background/01_Abstract_Creative/Jpeg/20260621_00133_06_Color_Pastel_gradient_S_01_8192x8192_jpeg__preview.webp)
 
 abstract gradient background with warm orange and pink hues
 
-### 06 Color Pastel gradient 02
-![06 Color Pastel gradient 02](https://storage.googleapis.com/stockflow-previews/02_BG_Background/01_Abstract_Creative/Jpeg/20260621_00134_06_Color_Pastel_gradient_S_02_8192x8192_jpeg__preview.webp)
+### Soft Gradient Background with Pastel Colors Transitioning, Square Stock Image 8192x8192
+![Soft Gradient Background with Pastel Colors Transitioning, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/02_BG_Background/01_Abstract_Creative/Jpeg/20260621_00134_06_Color_Pastel_gradient_S_02_8192x8192_jpeg__preview.webp)
 
 soft gradient background with pastel colors transitioning from pink to purple
 
-### 06 Color Pastel gradient 03
-![06 Color Pastel gradient 03](https://storage.googleapis.com/stockflow-previews/02_BG_Background/01_Abstract_Creative/Jpeg/20260621_00135_06_Color_Pastel_gradient_S_03_8192x8192_jpeg__preview.webp)
+### Color Pastel Gradient: Soft Gradient Background in Pink and Blue Hues, Square Stock Image 8192x8192
+![Color Pastel Gradient: Soft Gradient Background in Pink and Blue Hues, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/02_BG_Background/01_Abstract_Creative/Jpeg/20260621_00135_06_Color_Pastel_gradient_S_03_8192x8192_jpeg__preview.webp)
 
 soft gradient background in pink and blue hues
 
 ## Why Color Pastel Gradient Visuals Are in Demand
 
-High-quality color pastel gradient footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality color pastel gradient footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **24 assets** in this collection are:
+All **48 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

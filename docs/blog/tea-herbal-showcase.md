@@ -1,6 +1,6 @@
 ---
 title: "How to Use Tea Herbal Footage in Creative Projects | Stockflow.media"
-description: "**Tea Herbal** footage captures food at its most cinematic — ideal for restaurant brands, food bloggers, delivery apps, and culinary content creators."
+description: "**Tea Herbal** footage captures food at its most cinematic, ideal for restaurant brands, food bloggers, delivery apps, and culinary content creators."
 ---
 
 # How to Use Tea Herbal Visuals in Your Creative Projects
@@ -13,34 +13,34 @@ description: "**Tea Herbal** footage captures food at its most cinematic — ide
 
 ## Introduction
 
-**Tea Herbal** footage captures food at its most cinematic — ideal for restaurant brands, food bloggers, delivery apps, and culinary content creators.
+**Tea Herbal** footage captures food at its most cinematic, ideal for restaurant brands, food bloggers, delivery apps, and culinary content creators.
 
-This guide explores how to use the **Tea Herbal** collection — 40 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Tea Herbal** collection, 79 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 33 Tea herbal 01
-![33 Tea herbal 01](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/06_Beverages_Regular/Jpeg/20260514_00817_33_Tea-herbal_S_01_5760x5760_jpeg__preview.webp)
+### Glass Cup of Steaming Herbal Tea with Loose Leaves, Square Stock Image 5760x5760
+![Glass Cup of Steaming Herbal Tea with Loose Leaves, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/06_Beverages_Regular/Jpeg/20260514_00817_33_Tea-herbal_S_01_5760x5760_jpeg__preview.webp)
 
 a glass cup of steaming herbal tea with loose leaves inside
 
-### 33 Tea herbal 02
-![33 Tea herbal 02](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/06_Beverages_Regular/Jpeg/20260514_00818_33_Tea-herbal_S_02_5760x5760_jpeg__preview.webp)
+### Tea Herbal: Steaming Cup of Green Tea with Loose Leaves in a Glass Mug, Square Stock Image 5760x5760
+![Tea Herbal: Steaming Cup of Green Tea with Loose Leaves in a Glass Mug, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/06_Beverages_Regular/Jpeg/20260514_00818_33_Tea-herbal_S_02_5760x5760_jpeg__preview.webp)
 
 a steaming cup of green tea with loose leaves in a glass mug
 
-### 33 Tea herbal 03
-![33 Tea herbal 03](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/06_Beverages_Regular/Jpeg/20260514_00819_33_Tea-herbal_S_03_5760x5760_jpeg__preview.webp)
+### Tea Herbal: Steaming Cup of Green Tea with Herbs in a Glass Mug, Square Stock Image 5760x5760
+![Tea Herbal: Steaming Cup of Green Tea with Herbs in a Glass Mug, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/06_Beverages_Regular/Jpeg/20260514_00819_33_Tea-herbal_S_03_5760x5760_jpeg__preview.webp)
 
 steaming cup of green tea with herbs in a glass mug
 
 ## Why Tea Herbal Visuals Are in Demand
 
-High-quality tea herbal footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality tea herbal footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **40 assets** in this collection are:
+All **79 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

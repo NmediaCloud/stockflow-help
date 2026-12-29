@@ -15,32 +15,32 @@ description: "**Mains Duck Seafood** assets are versatile visual tools for conte
 
 **Mains Duck Seafood** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Mains Duck Seafood** collection — 64 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Mains Duck Seafood** collection, 128 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 06 Mains duck seafood 01
-![06 Mains duck seafood 01](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/04_Wedding-chinese/Jpeg/20260515_00281_06_Mains-duck-seafood_S_01_5760x5760_jpeg__preview.webp)
+### Mains Duck Seafood: Elegantly Arranged Gourmet Dinner Table with Seafood, Square Stock Image 5760x5760
+![Mains Duck Seafood: Elegantly Arranged Gourmet Dinner Table with Seafood, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/04_Wedding-chinese/Jpeg/20260515_00281_06_Mains-duck-seafood_S_01_5760x5760_jpeg__preview.webp)
 
 elegantly arranged gourmet dinner table with seafood and roasted duck
 
-### 06 Mains duck seafood 02
-![06 Mains duck seafood 02](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/04_Wedding-chinese/Jpeg/20260515_00282_06_Mains-duck-seafood_S_02_5760x5760_jpeg__preview.webp)
+### Mains Duck Seafood: Roasted Chicken Served on a Festive Dining Table, Square Stock Image 5760x5760
+![Mains Duck Seafood: Roasted Chicken Served on a Festive Dining Table, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/04_Wedding-chinese/Jpeg/20260515_00282_06_Mains-duck-seafood_S_02_5760x5760_jpeg__preview.webp)
 
 roasted chicken served on a festive dining table with side dishes
 
-### 06 Mains duck seafood 03
-![06 Mains duck seafood 03](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/04_Wedding-chinese/Jpeg/20260515_00283_06_Mains-duck-seafood_S_03_5760x5760_jpeg__preview.webp)
+### Mains Duck Seafood: Beautifully Arranged Dining Table, Square Stock Image 5760x5760
+![Mains Duck Seafood: Beautifully Arranged Dining Table, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/04_Wedding-chinese/Jpeg/20260515_00283_06_Mains-duck-seafood_S_03_5760x5760_jpeg__preview.webp)
 
 a beautifully arranged dining table with various gourmet dishes and floral centerpieces
 
 ## Why Mains Duck Seafood Visuals Are in Demand
 
-High-quality mains duck seafood footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality mains duck seafood footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **64 assets** in this collection are:
+All **128 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

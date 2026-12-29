@@ -15,32 +15,32 @@ description: "**Large Event** assets are versatile visual tools for content crea
 
 **Large Event** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Large Event** collection — 38 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Large Event** collection, 76 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 06 Large Event 01
-![06 Large Event 01](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/00_Event_types/Jpeg/20260515_00186_06_Large-Event_S_01_5760x5760_jpeg__preview.webp)
+### Large Event: Luxurious Buffet Spread in an Elegant Restaurant Setting, Square Stock Image 5760x5760
+![Large Event: Luxurious Buffet Spread in an Elegant Restaurant Setting, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/00_Event_types/Jpeg/20260515_00186_06_Large-Event_S_01_5760x5760_jpeg__preview.webp)
 
 luxurious buffet spread in an elegant restaurant setting
 
-### 06 Large Event 02
-![06 Large Event 02](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/00_Event_types/Jpeg/20260515_00187_06_Large-Event_S_02_5760x5760_jpeg__preview.webp)
+### Large Event: Buffet Restaurant with a Variety of Food Displays, Square Stock Image 5760x5760
+![Large Event: Buffet Restaurant with a Variety of Food Displays, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/00_Event_types/Jpeg/20260515_00187_06_Large-Event_S_02_5760x5760_jpeg__preview.webp)
 
 buffet restaurant with a variety of food displays and elegant decor
 
-### 06 Large Event 03
-![06 Large Event 03](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/00_Event_types/Jpeg/20260515_00188_06_Large-Event_S_03_5760x5760_jpeg__preview.webp)
+### Large Event: Buffet Table Filled with Various Dishes, Square Stock Image 5760x5760
+![Large Event: Buffet Table Filled with Various Dishes, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/00_Event_types/Jpeg/20260515_00188_06_Large-Event_S_03_5760x5760_jpeg__preview.webp)
 
 buffet table filled with various dishes in an elegant restaurant setting
 
 ## Why Large Event Visuals Are in Demand
 
-High-quality large event footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality large event footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **38 assets** in this collection are:
+All **76 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

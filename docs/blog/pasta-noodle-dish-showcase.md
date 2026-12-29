@@ -15,32 +15,32 @@ description: "**Pasta Noodle Dish** assets are versatile visual tools for conten
 
 **Pasta Noodle Dish** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Pasta Noodle Dish** collection — 24 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Pasta Noodle Dish** collection, 48 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 12 Pasta noodle dish 01
-![12 Pasta noodle dish 01](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00298_12_Pasta-noodle-dish_S_01_5760x5760_jpeg__preview.webp)
+### Pasta Noodle Dish: Plate of Pasta with Herbs and Garnishes, Square Stock Image 5760x5760
+![Pasta Noodle Dish: Plate of Pasta with Herbs and Garnishes, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00298_12_Pasta-noodle-dish_S_01_5760x5760_jpeg__preview.webp)
 
 plate of pasta with herbs and garnishes on a dark table setting
 
-### 12 Pasta noodle dish 02
-![12 Pasta noodle dish 02](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00299_12_Pasta-noodle-dish_S_02_5760x5760_jpeg__preview.webp)
+### Pasta Noodle Dish: Plate of Pasta Garnished with Herbs and Served with Wine, Square Stock Image 5760x5760
+![Pasta Noodle Dish: Plate of Pasta Garnished with Herbs and Served with Wine, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00299_12_Pasta-noodle-dish_S_02_5760x5760_jpeg__preview.webp)
 
 a plate of pasta garnished with herbs and served with wine
 
-### 12 Pasta noodle dish 03
-![12 Pasta noodle dish 03](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00300_12_Pasta-noodle-dish_S_03_5760x5760_jpeg__preview.webp)
+### Pasta Noodle Dish: Plate of Spaghetti Garnished with Herbs and Vegetables, Square Stock Image 5760x5760
+![Pasta Noodle Dish: Plate of Spaghetti Garnished with Herbs and Vegetables, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00300_12_Pasta-noodle-dish_S_03_5760x5760_jpeg__preview.webp)
 
 a plate of spaghetti garnished with herbs and vegetables on a dining table
 
 ## Why Pasta Noodle Dish Visuals Are in Demand
 
-High-quality pasta noodle dish footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality pasta noodle dish footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **24 assets** in this collection are:
+All **48 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

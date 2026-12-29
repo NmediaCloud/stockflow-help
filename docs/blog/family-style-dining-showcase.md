@@ -15,32 +15,32 @@ description: "**Family Style Dining** assets are versatile visual tools for cont
 
 **Family Style Dining** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Family Style Dining** collection — 84 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Family Style Dining** collection, 168 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 09 Family style dining 01
-![09 Family style dining 01](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/06_Wedding-halal/Jpeg/20260515_00216_09_Family-style-dining_S_01_5760x5760_jpeg__preview.webp)
+### Family Style Dining: Elegantly Set Dining Table with a Variety of Dishes, Square Stock Image 5760x5760
+![Family Style Dining: Elegantly Set Dining Table with a Variety of Dishes, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/06_Wedding-halal/Jpeg/20260515_00216_09_Family-style-dining_S_01_5760x5760_jpeg__preview.webp)
 
 elegantly set dining table with a variety of dishes and floral centerpiece
 
-### 09 Family style dining 02
-![09 Family style dining 02](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/06_Wedding-halal/Jpeg/20260515_00217_09_Family-style-dining_S_02_5760x5760_jpeg__preview.webp)
+### Family Style Dining: Elegantly Set Dining Table with Various Dishes, Square Stock Image 5760x5760
+![Family Style Dining: Elegantly Set Dining Table with Various Dishes, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/06_Wedding-halal/Jpeg/20260515_00217_09_Family-style-dining_S_02_5760x5760_jpeg__preview.webp)
 
 elegantly set dining table with various dishes and floral arrangements
 
-### 09 Family style dining 03
-![09 Family style dining 03](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/06_Wedding-halal/Jpeg/20260515_00218_09_Family-style-dining_S_03_5760x5760_jpeg__preview.webp)
+### Family Style Dining: Beautifully Arranged Table with Various Dishes, Square Stock Image 5760x5760
+![Family Style Dining: Beautifully Arranged Table with Various Dishes, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/06_Wedding-halal/Jpeg/20260515_00218_09_Family-style-dining_S_03_5760x5760_jpeg__preview.webp)
 
 a beautifully arranged table with various dishes and floral decorations
 
 ## Why Family Style Dining Visuals Are in Demand
 
-High-quality family style dining footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality family style dining footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **84 assets** in this collection are:
+All **168 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

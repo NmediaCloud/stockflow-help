@@ -15,32 +15,32 @@ description: "**Mains Pasta Rice** assets are versatile visual tools for content
 
 **Mains Pasta Rice** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Mains Pasta Rice** collection — 28 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Mains Pasta Rice** collection, 55 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 04 Mains pasta rice 01
-![04 Mains pasta rice 01](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/03_Wedding-budget/Jpeg/20260515_00108_04_Mains-pasta-rice_S_01_5760x5760_jpeg__preview.webp)
+### Mains Pasta Rice: Steaming Pasta Dishes Served in White Bowls at a Buffet, Square Stock Image 5760x5760
+![Mains Pasta Rice: Steaming Pasta Dishes Served in White Bowls at a Buffet, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/03_Wedding-budget/Jpeg/20260515_00108_04_Mains-pasta-rice_S_01_5760x5760_jpeg__preview.webp)
 
 steaming pasta dishes served in white bowls at a buffet
 
-### 04 Mains pasta rice 02
-![04 Mains pasta rice 02](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/03_Wedding-budget/Jpeg/20260515_00109_04_Mains-pasta-rice_S_02_5760x5760_jpeg__preview.webp)
+### Mains Pasta Rice: Variety of Pasta Dishes Served in White Bowls with Herbs, Square Stock Image 5760x5760
+![Mains Pasta Rice: Variety of Pasta Dishes Served in White Bowls with Herbs, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/03_Wedding-budget/Jpeg/20260515_00109_04_Mains-pasta-rice_S_02_5760x5760_jpeg__preview.webp)
 
 a variety of pasta dishes served in white bowls with herbs
 
-### 04 Mains pasta rice 03
-![04 Mains pasta rice 03](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/03_Wedding-budget/Jpeg/20260515_00110_04_Mains-pasta-rice_S_03_5760x5760_jpeg__preview.webp)
+### Mains Pasta Rice: Steaming Pasta Dish with Fresh Herbs and Vegetables, Square Stock Image 5760x5760
+![Mains Pasta Rice: Steaming Pasta Dish with Fresh Herbs and Vegetables, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/03_Wedding-budget/Jpeg/20260515_00110_04_Mains-pasta-rice_S_03_5760x5760_jpeg__preview.webp)
 
 steaming pasta dish with fresh herbs and vegetables in a restaurant setting
 
 ## Why Mains Pasta Rice Visuals Are in Demand
 
-High-quality mains pasta rice footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality mains pasta rice footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **28 assets** in this collection are:
+All **55 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

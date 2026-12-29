@@ -15,32 +15,32 @@ description: "**Wedding Party** assets are versatile visual tools for content cr
 
 **Wedding Party** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Wedding Party** collection — 48 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Wedding Party** collection, 96 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 10 Wedding Party 01
-![10 Wedding Party 01](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/00_Event_types/Jpeg/20260515_00332_10_Wedding-Party_S_01_5760x5760_jpeg__preview.webp)
+### Wedding Party: Beautifully Arranged Buffet Table with Various Dishes, Square Stock Image 5760x5760
+![Wedding Party: Beautifully Arranged Buffet Table with Various Dishes, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/00_Event_types/Jpeg/20260515_00332_10_Wedding-Party_S_01_5760x5760_jpeg__preview.webp)
 
 a beautifully arranged buffet table with various dishes and floral decorations
 
-### 10 Wedding Party 02
-![10 Wedding Party 02](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/00_Event_types/Jpeg/20260515_00333_10_Wedding-Party_S_02_5760x5760_jpeg__preview.webp)
+### Wedding Party: Elegantly Arranged Dessert Table at a Wedding Reception, Square Stock Image 5760x5760
+![Wedding Party: Elegantly Arranged Dessert Table at a Wedding Reception, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/00_Event_types/Jpeg/20260515_00333_10_Wedding-Party_S_02_5760x5760_jpeg__preview.webp)
 
 elegantly arranged dessert table at a wedding reception
 
-### 10 Wedding Party 03
-![10 Wedding Party 03](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/00_Event_types/Jpeg/20260515_00334_10_Wedding-Party_S_03_5760x5760_jpeg__preview.webp)
+### Wedding Party: Elegantly Arranged Dessert Table with Floral Centerpieces, Square Stock Image 5760x5760
+![Wedding Party: Elegantly Arranged Dessert Table with Floral Centerpieces, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/00_Event_types/Jpeg/20260515_00334_10_Wedding-Party_S_03_5760x5760_jpeg__preview.webp)
 
 elegantly arranged dessert table with floral centerpieces at a wedding reception
 
 ## Why Wedding Party Visuals Are in Demand
 
-High-quality wedding party footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality wedding party footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **48 assets** in this collection are:
+All **96 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

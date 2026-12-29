@@ -15,32 +15,32 @@ description: "**Curries Rice Dish** assets are versatile visual tools for conten
 
 **Curries Rice Dish** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Curries Rice Dish** collection — 24 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Curries Rice Dish** collection, 48 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 10 Curries rice dish S 01 a 00
-![10 Curries rice dish S 01 a 00](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00250_10_Curries-rice-dish_S_01_a_5760x5760_jpeg__preview.webp)
+### Curries Rice Dish: Variety of Traditional Dishes Served in Black Bowls, Square Stock Image 5760x5760
+![Curries Rice Dish: Variety of Traditional Dishes Served in Black Bowls, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00250_10_Curries-rice-dish_S_01_a_5760x5760_jpeg__preview.webp)
 
 variety of traditional dishes served in black bowls on a wooden table
 
-### 10 Curries rice dish S 01 d 00
-![10 Curries rice dish S 01 d 00](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00251_10_Curries-rice-dish_S_01_d_5760x5760_jpeg__preview.webp)
+### Curries Rice Dish: Variety of Traditional Indian Dishes Served in Metal Bowls, Square Stock Image 5760x5760
+![Curries Rice Dish: Variety of Traditional Indian Dishes Served in Metal Bowls, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00251_10_Curries-rice-dish_S_01_d_5760x5760_jpeg__preview.webp)
 
 a variety of traditional Indian dishes served in metal bowls on a wooden table
 
-### 10 Curries rice dish S 02 a 00
-![10 Curries rice dish S 02 a 00](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00252_10_Curries-rice-dish_S_02_a_5760x5760_jpeg__preview.webp)
+### Curries Rice Dish: Variety of Traditional Dishes Served in Large Bowls, Square Stock Image 5760x5760
+![Curries Rice Dish: Variety of Traditional Dishes Served in Large Bowls, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00252_10_Curries-rice-dish_S_02_a_5760x5760_jpeg__preview.webp)
 
 variety of traditional dishes served in large bowls on a buffet table
 
 ## Why Curries Rice Dish Visuals Are in Demand
 
-High-quality curries rice dish footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality curries rice dish footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **24 assets** in this collection are:
+All **48 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

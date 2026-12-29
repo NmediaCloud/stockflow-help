@@ -15,32 +15,32 @@ description: "**Antipasto Plates** assets are versatile visual tools for content
 
 **Antipasto Plates** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Antipasto Plates** collection — 48 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Antipasto Plates** collection, 144 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 04 Antipasto plates 01
-![04 Antipasto plates 01](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/08_Wedding-italian/Jpeg/20260515_00129_04_Antipasto-plates_S_01_5760x5760_jpeg__preview.webp)
+### Antipasto Plates: Wooden Platter Filled with Assorted Meats, Cheeses, Square Stock Image 5760x5760
+![Antipasto Plates: Wooden Platter Filled with Assorted Meats, Cheeses, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/08_Wedding-italian/Jpeg/20260515_00129_04_Antipasto-plates_S_01_5760x5760_jpeg__preview.webp)
 
 a wooden platter filled with assorted meats, cheeses, olives, and bread
 
-### 04 Antipasto plates 02
-![04 Antipasto plates 02](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/08_Wedding-italian/Jpeg/20260515_00130_04_Antipasto-plates_S_02_5760x5760_jpeg__preview.webp)
+### Antipasto Plates: Wooden Platter Filled with Assorted Meats, Cheeses, Olives, and Bread in a Rustic Setting, Square Stock Image 5760x5760
+![Antipasto Plates: Wooden Platter Filled with Assorted Meats, Cheeses, Olives, and Bread in a Rustic Setting, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/08_Wedding-italian/Jpeg/20260515_00130_04_Antipasto-plates_S_02_5760x5760_jpeg__preview.webp)
 
 a wooden platter filled with assorted meats, cheeses, olives, and bread in a rustic setting
 
-### 04 Antipasto plates 03
-![04 Antipasto plates 03](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/08_Wedding-italian/Jpeg/20260515_00131_04_Antipasto-plates_S_03_5760x5760_jpeg__preview.webp)
+### Antipasto Plates: Wooden Platter Filled with Assorted Meats Cheeses and Olives, Square Stock Image 5760x5760
+![Antipasto Plates: Wooden Platter Filled with Assorted Meats Cheeses and Olives, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/08_Wedding-italian/Jpeg/20260515_00131_04_Antipasto-plates_S_03_5760x5760_jpeg__preview.webp)
 
 a wooden platter filled with assorted meats cheeses and olives
 
 ## Why Antipasto Plates Visuals Are in Demand
 
-High-quality antipasto plates footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality antipasto plates footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **48 assets** in this collection are:
+All **144 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

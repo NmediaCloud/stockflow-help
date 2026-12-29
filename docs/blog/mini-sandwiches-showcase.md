@@ -15,32 +15,32 @@ description: "**Mini Sandwiches** assets are versatile visual tools for content 
 
 **Mini Sandwiches** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Mini Sandwiches** collection — 36 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Mini Sandwiches** collection, 72 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 21 Mini sandwiches 01
-![21 Mini sandwiches 01](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00556_21_Mini-sandwiches_S_01_5760x5760_jpeg__preview.webp)
+### Mini Sandwiches: Variety of Gourmet Sliders Arranged on a Glass Platter, Square Stock Image 5760x5760
+![Mini Sandwiches: Variety of Gourmet Sliders Arranged on a Glass Platter, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00556_21_Mini-sandwiches_S_01_5760x5760_jpeg__preview.webp)
 
 a variety of gourmet sliders arranged on a glass platter
 
-### 21 Mini sandwiches 02
-![21 Mini sandwiches 02](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00557_21_Mini-sandwiches_S_02_5760x5760_jpeg__preview.webp)
+### Mini Sandwiches: Platter of Assorted Gourmet Sliders with Various Fillings, Square Stock Image 5760x5760
+![Mini Sandwiches: Platter of Assorted Gourmet Sliders with Various Fillings, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00557_21_Mini-sandwiches_S_02_5760x5760_jpeg__preview.webp)
 
 a platter of assorted gourmet sliders with various fillings and toppings
 
-### 21 Mini sandwiches 03
-![21 Mini sandwiches 03](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00558_21_Mini-sandwiches_S_03_5760x5760_jpeg__preview.webp)
+### Mini Sandwiches: Variety of Gourmet Sliders on a Black Serving Platter, Square Stock Image 5760x5760
+![Mini Sandwiches: Variety of Gourmet Sliders on a Black Serving Platter, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00558_21_Mini-sandwiches_S_03_5760x5760_jpeg__preview.webp)
 
 a variety of gourmet sliders on a black serving platter
 
 ## Why Mini Sandwiches Visuals Are in Demand
 
-High-quality mini sandwiches footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality mini sandwiches footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **36 assets** in this collection are:
+All **72 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

@@ -15,32 +15,32 @@ description: "**Geometric Square Tiles** assets are versatile visual tools for c
 
 **Geometric Square Tiles** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Geometric Square Tiles** collection — 32 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Geometric Square Tiles** collection, 64 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 13 Geometric Square tiles 01
-![13 Geometric Square tiles 01](https://storage.googleapis.com/stockflow-previews/02_BG_Background/04_Abstract_Shapes/Jpeg/20260624_00403_13_Geometric_Square_tiles_S_01_8192x8192_jpeg__preview.webp)
+### Abstract Orange Geometric Pattern with 3D Cubes and Squares, Square Stock Image 8192x8192
+![Abstract Orange Geometric Pattern with 3D Cubes and Squares, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/02_BG_Background/04_Abstract_Shapes/Jpeg/20260624_00403_13_Geometric_Square_tiles_S_01_8192x8192_jpeg__preview.webp)
 
 abstract orange geometric pattern with 3D cubes and squares
 
-### 13 Geometric Square tiles 03
-![13 Geometric Square tiles 03](https://storage.googleapis.com/stockflow-previews/02_BG_Background/04_Abstract_Shapes/Jpeg/20260624_00405_13_Geometric_Square_tiles_S_03_8192x8192_jpeg__preview.webp)
+### Abstract Geometric Pattern with Gradient Colors and Textured Tiles, Square Stock Image 8192x8192
+![Abstract Geometric Pattern with Gradient Colors and Textured Tiles, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/02_BG_Background/04_Abstract_Shapes/Jpeg/20260624_00405_13_Geometric_Square_tiles_S_03_8192x8192_jpeg__preview.webp)
 
 abstract geometric pattern with gradient colors and textured tiles
 
-### 13 Geometric Square tiles 05
-![13 Geometric Square tiles 05](https://storage.googleapis.com/stockflow-previews/02_BG_Background/04_Abstract_Shapes/Jpeg/20260624_00407_13_Geometric_Square_tiles_S_05_8192x8192_jpeg__preview.webp)
+### Geometric Square Tiles: Abstract Geometric Background with Gradient Colors, Square Stock Image 8192x8192
+![Geometric Square Tiles: Abstract Geometric Background with Gradient Colors, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/02_BG_Background/04_Abstract_Shapes/Jpeg/20260624_00407_13_Geometric_Square_tiles_S_05_8192x8192_jpeg__preview.webp)
 
 abstract geometric background with gradient colors and soft lighting
 
 ## Why Geometric Square Tiles Visuals Are in Demand
 
-High-quality geometric square tiles footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality geometric square tiles footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **32 assets** in this collection are:
+All **64 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

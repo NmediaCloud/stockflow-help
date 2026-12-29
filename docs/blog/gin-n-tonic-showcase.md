@@ -1,6 +1,6 @@
 ---
 title: "How to Use Gin N Tonic Footage in Creative Projects | Stockflow.media"
-description: "**Gin N Tonic** footage captures food at its most cinematic — ideal for restaurant brands, food bloggers, delivery apps, and culinary content creators."
+description: "**Gin N Tonic** footage captures food at its most cinematic, ideal for restaurant brands, food bloggers, delivery apps, and culinary content creators."
 ---
 
 # How to Use Gin N Tonic Visuals in Your Creative Projects
@@ -13,34 +13,34 @@ description: "**Gin N Tonic** footage captures food at its most cinematic — id
 
 ## Introduction
 
-**Gin N Tonic** footage captures food at its most cinematic — ideal for restaurant brands, food bloggers, delivery apps, and culinary content creators.
+**Gin N Tonic** footage captures food at its most cinematic, ideal for restaurant brands, food bloggers, delivery apps, and culinary content creators.
 
-This guide explores how to use the **Gin N Tonic** collection — 36 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Gin N Tonic** collection, 70 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 11 Gin n tonic 01
-![11 Gin n tonic 01](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/03_Beverages_Alc_Cocktails/Jpeg/20260512_00283_11_Gin-n-tonic_S_01_1280x1280_jpeg__preview.webp)
+### Gin N Tonic: Refreshing Cocktail with Lime and Cucumber Slices in a Glass, Square Stock Image 1280x1280
+![Gin N Tonic: Refreshing Cocktail with Lime and Cucumber Slices in a Glass, Square Stock Image 1280x1280](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/03_Beverages_Alc_Cocktails/Jpeg/20260512_00283_11_Gin-n-tonic_S_01_1280x1280_jpeg__preview.webp)
 
 a refreshing cocktail with lime and cucumber slices in a glass
 
-### 11 Gin n tonic 02
-![11 Gin n tonic 02](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/03_Beverages_Alc_Cocktails/Jpeg/20260512_00284_11_Gin-n-tonic_S_02_1280x1280_jpeg__preview.webp)
+### Gin N Tonic: Refreshing Cucumber and Lime Drink in a Glass with Ice, Square Stock Image 1280x1280
+![Gin N Tonic: Refreshing Cucumber and Lime Drink in a Glass with Ice, Square Stock Image 1280x1280](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/03_Beverages_Alc_Cocktails/Jpeg/20260512_00284_11_Gin-n-tonic_S_02_1280x1280_jpeg__preview.webp)
 
 refreshing cucumber and lime drink in a glass with ice
 
-### 11 Gin n tonic 03
-![11 Gin n tonic 03](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/03_Beverages_Alc_Cocktails/Jpeg/20260512_00285_11_Gin-n-tonic_S_03_1280x1280_jpeg__preview.webp)
+### Gin N Tonic: Refreshing Cocktail with Cucumber Blueberries and Lime Garnish, Square Stock Image 1280x1280
+![Gin N Tonic: Refreshing Cocktail with Cucumber Blueberries and Lime Garnish, Square Stock Image 1280x1280](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/03_Beverages_Alc_Cocktails/Jpeg/20260512_00285_11_Gin-n-tonic_S_03_1280x1280_jpeg__preview.webp)
 
 refreshing cocktail with cucumber blueberries and lime garnish
 
 ## Why Gin N Tonic Visuals Are in Demand
 
-High-quality gin n tonic footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality gin n tonic footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **36 assets** in this collection are:
+All **70 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

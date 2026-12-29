@@ -15,32 +15,32 @@ description: "**Samosas Pattis** assets are versatile visual tools for content c
 
 **Samosas Pattis** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Samosas Pattis** collection — 24 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Samosas Pattis** collection, 48 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 17 Samosas pattis S 01 a 00
-![17 Samosas pattis S 01 a 00](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00438_17_Samosas-pattis_S_01_a_5760x5760_jpeg__preview.webp)
+### Samosas Pattis: Wooden Platter Filled with Golden Fried Pastries, Square Stock Image 5760x5760
+![Samosas Pattis: Wooden Platter Filled with Golden Fried Pastries, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00438_17_Samosas-pattis_S_01_a_5760x5760_jpeg__preview.webp)
 
 a wooden platter filled with golden fried pastries and dipping sauces
 
-### 17 Samosas pattis S 01 b 00
-![17 Samosas pattis S 01 b 00](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00439_17_Samosas-pattis_S_01_b_5760x5760_jpeg__preview.webp)
+### Samosas Pattis: Wooden Platter with Assorted Savory Pastries and Dips, Square Stock Image 5760x5760
+![Samosas Pattis: Wooden Platter with Assorted Savory Pastries and Dips, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00439_17_Samosas-pattis_S_01_b_5760x5760_jpeg__preview.webp)
 
 a wooden platter with assorted savory pastries and dips
 
-### 17 Samosas pattis 02
-![17 Samosas pattis 02](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00440_17_Samosas-pattis_S_02_5760x5760_jpeg__preview.webp)
+### Samosas Pattis: Assorted Fried Pastries Served on a Wooden Board with Sauces, Square Stock Image 5760x5760
+![Samosas Pattis: Assorted Fried Pastries Served on a Wooden Board with Sauces, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00440_17_Samosas-pattis_S_02_5760x5760_jpeg__preview.webp)
 
 assorted fried pastries served on a wooden board with sauces
 
 ## Why Samosas Pattis Visuals Are in Demand
 
-High-quality samosas pattis footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality samosas pattis footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **24 assets** in this collection are:
+All **48 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

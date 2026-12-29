@@ -15,32 +15,32 @@ description: "**Metal Rusted Texture** assets are versatile visual tools for con
 
 **Metal Rusted Texture** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Metal Rusted Texture** collection — 21 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Metal Rusted Texture** collection, 42 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 15 Metal Rusted texture 01
-![15 Metal Rusted texture 01](https://storage.googleapis.com/stockflow-previews/02_BG_Background/02_Abstract_Industrial/Jpeg/20260621_00799_15_Metal_Rusted_texture_S_01_8192x8192_jpeg__preview.webp)
+### Metal Rusted Texture: Close-up of a Textured Surface with Dark and Warm Tones, Square Stock Image 8192x8192
+![Metal Rusted Texture: Close-up of a Textured Surface with Dark and Warm Tones, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/02_BG_Background/02_Abstract_Industrial/Jpeg/20260621_00799_15_Metal_Rusted_texture_S_01_8192x8192_jpeg__preview.webp)
 
 close-up of a textured surface with dark and warm tones
 
-### 15 Metal Rusted texture 02
-![15 Metal Rusted texture 02](https://storage.googleapis.com/stockflow-previews/02_BG_Background/02_Abstract_Industrial/Jpeg/20260621_00800_15_Metal_Rusted_texture_S_02_8192x8192_jpeg__preview.webp)
+### Close-up of a Textured Rusty Metal Surface with Orange, Square Stock Image 8192x8192
+![Close-up of a Textured Rusty Metal Surface with Orange, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/02_BG_Background/02_Abstract_Industrial/Jpeg/20260621_00800_15_Metal_Rusted_texture_S_02_8192x8192_jpeg__preview.webp)
 
 close-up of a textured rusty metal surface with orange and brown hues
 
-### 15 Metal Rusted texture 03
-![15 Metal Rusted texture 03](https://storage.googleapis.com/stockflow-previews/02_BG_Background/02_Abstract_Industrial/Jpeg/20260621_00801_15_Metal_Rusted_texture_S_03_8192x8192_jpeg__preview.webp)
+### Close-up of Rusted Metal Sheets with Geometric Patterns, Square Stock Image 8192x8192
+![Close-up of Rusted Metal Sheets with Geometric Patterns, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/02_BG_Background/02_Abstract_Industrial/Jpeg/20260621_00801_15_Metal_Rusted_texture_S_03_8192x8192_jpeg__preview.webp)
 
 close-up of rusted metal sheets with geometric patterns and textures
 
 ## Why Metal Rusted Texture Visuals Are in Demand
 
-High-quality metal rusted texture footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality metal rusted texture footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **21 assets** in this collection are:
+All **42 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

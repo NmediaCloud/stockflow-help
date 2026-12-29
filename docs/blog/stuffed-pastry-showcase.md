@@ -15,32 +15,32 @@ description: "**Stuffed Pastry** assets are versatile visual tools for content c
 
 **Stuffed Pastry** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Stuffed Pastry** collection — 35 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Stuffed Pastry** collection, 70 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 18 Stuffed pastry S 01 a 00
-![18 Stuffed pastry S 01 a 00](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00462_18_Stuffed-pastry_S_01_a_5760x5760_jpeg__preview.webp)
+### Stuffed Pastry: Platter of Golden-brown Pastries Filled with Vegetables, Square Stock Image 5760x5760
+![Stuffed Pastry: Platter of Golden-brown Pastries Filled with Vegetables, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00462_18_Stuffed-pastry_S_01_a_5760x5760_jpeg__preview.webp)
 
 a platter of golden-brown pastries filled with vegetables and herbs
 
-### 18 Stuffed pastry S 01 b 00
-![18 Stuffed pastry S 01 b 00](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00463_18_Stuffed-pastry_S_01_b_5760x5760_jpeg__preview.webp)
+### Stuffed Pastry: Assorted Savory Pastries on a Black Plate with Herbs, Square Stock Image 5760x5760
+![Stuffed Pastry: Assorted Savory Pastries on a Black Plate with Herbs, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00463_18_Stuffed-pastry_S_01_b_5760x5760_jpeg__preview.webp)
 
 assorted savory pastries on a black plate with herbs and garnishes
 
-### 18 Stuffed pastry 02
-![18 Stuffed pastry 02](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00464_18_Stuffed-pastry_S_02_5760x5760_jpeg__preview.webp)
+### Stuffed Pastry: Platter of Assorted Pastries Including Croissants, Square Stock Image 5760x5760
+![Stuffed Pastry: Platter of Assorted Pastries Including Croissants, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00464_18_Stuffed-pastry_S_02_5760x5760_jpeg__preview.webp)
 
 a platter of assorted pastries including croissants and savory bites
 
 ## Why Stuffed Pastry Visuals Are in Demand
 
-High-quality stuffed pastry footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality stuffed pastry footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **35 assets** in this collection are:
+All **70 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

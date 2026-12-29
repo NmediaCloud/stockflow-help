@@ -15,32 +15,32 @@ description: "**Private Party** assets are versatile visual tools for content cr
 
 **Private Party** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Private Party** collection — 12 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Private Party** collection, 24 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 08 Private Party 01
-![08 Private Party 01](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/00_Event_types/Jpeg/20260515_00284_08_Private-Party_S_01_5760x5760_jpeg__preview.webp)
+### Private Party: Intimate Dinner Setting with Elegant Table Decor, Square Stock Image 5760x5760
+![Private Party: Intimate Dinner Setting with Elegant Table Decor, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/00_Event_types/Jpeg/20260515_00284_08_Private-Party_S_01_5760x5760_jpeg__preview.webp)
 
 intimate dinner setting with elegant table decor and candlelight
 
-### 08 Private Party 02
-![08 Private Party 02](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/00_Event_types/Jpeg/20260515_00285_08_Private-Party_S_02_5760x5760_jpeg__preview.webp)
+### Private Party: Elegantly Set Dining Table with Gourmet Dishes and Candlelight, Square Stock Image 5760x5760
+![Private Party: Elegantly Set Dining Table with Gourmet Dishes and Candlelight, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/00_Event_types/Jpeg/20260515_00285_08_Private-Party_S_02_5760x5760_jpeg__preview.webp)
 
 elegantly set dining table with gourmet dishes and candlelight
 
-### 08 Private Party 03
-![08 Private Party 03](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/00_Event_types/Jpeg/20260515_00286_08_Private-Party_S_03_5760x5760_jpeg__preview.webp)
+### Private Party: Intimate Dining Setting with Elegantly Set Tables, Square Stock Image 5760x5760
+![Private Party: Intimate Dining Setting with Elegantly Set Tables, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/00_Event_types/Jpeg/20260515_00286_08_Private-Party_S_03_5760x5760_jpeg__preview.webp)
 
 intimate dining setting with elegantly set tables and soft candlelight
 
 ## Why Private Party Visuals Are in Demand
 
-High-quality private party footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality private party footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **12 assets** in this collection are:
+All **24 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

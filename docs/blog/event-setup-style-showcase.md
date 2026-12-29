@@ -15,32 +15,32 @@ description: "**Event Setup Style** assets are versatile visual tools for conten
 
 **Event Setup Style** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Event Setup Style** collection — 48 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Event Setup Style** collection, 136 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 05 Event setup style 01
-![05 Event setup style 01](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/04_Wedding-chinese/Jpeg/20260515_00233_05_Event-setup-style_S_01_5760x5760_jpeg__preview.webp)
+### Event Setup Style: Elegantly Set Dining Table for a Festive Celebration, Square Stock Image 5760x5760
+![Event Setup Style: Elegantly Set Dining Table for a Festive Celebration, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/04_Wedding-chinese/Jpeg/20260515_00233_05_Event-setup-style_S_01_5760x5760_jpeg__preview.webp)
 
 elegantly set dining table for a festive celebration with traditional chinese decor
 
-### 05 Event setup style 02
-![05 Event setup style 02](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/04_Wedding-chinese/Jpeg/20260515_00234_05_Event-setup-style_S_02_5760x5760_jpeg__preview.webp)
+### Event Setup Style: Beautifully Arranged Banquet Table, Square Stock Image 5760x5760
+![Event Setup Style: Beautifully Arranged Banquet Table, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/04_Wedding-chinese/Jpeg/20260515_00234_05_Event-setup-style_S_02_5760x5760_jpeg__preview.webp)
 
 a beautifully arranged banquet table with traditional chinese dishes and decorations
 
-### 05 Event setup style 03
-![05 Event setup style 03](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/04_Wedding-chinese/Jpeg/20260515_00235_05_Event-setup-style_S_03_5760x5760_jpeg__preview.webp)
+### Event Setup Style: Elegantly Decorated Banquet Hall for a Traditional Celebration, Square Stock Image 5760x5760
+![Event Setup Style: Elegantly Decorated Banquet Hall for a Traditional Celebration, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/04_Wedding-chinese/Jpeg/20260515_00235_05_Event-setup-style_S_03_5760x5760_jpeg__preview.webp)
 
 elegantly decorated banquet hall for a traditional celebration
 
 ## Why Event Setup Style Visuals Are in Demand
 
-High-quality event setup style footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality event setup style footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **48 assets** in this collection are:
+All **136 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

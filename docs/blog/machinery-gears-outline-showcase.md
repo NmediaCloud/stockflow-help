@@ -15,32 +15,32 @@ description: "**Machinery Gears Outline** assets are versatile visual tools for 
 
 **Machinery Gears Outline** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Machinery Gears Outline** collection — 21 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Machinery Gears Outline** collection, 42 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 06 Machinery Gears outline 01
-![06 Machinery Gears outline 01](https://storage.googleapis.com/stockflow-previews/02_BG_Background/02_Abstract_Industrial/Jpeg/20260621_00602_06_Machinery_Gears_outline_S_01_8192x8192_jpeg__preview.webp)
+### Machinery Gears Outline: Abstract Background of Metallic Gears, Square Stock Image 8192x8192
+![Machinery Gears Outline: Abstract Background of Metallic Gears, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/02_BG_Background/02_Abstract_Industrial/Jpeg/20260621_00602_06_Machinery_Gears_outline_S_01_8192x8192_jpeg__preview.webp)
 
 abstract background of metallic gears arranged on a dark surface
 
-### 06 Machinery Gears outline 02
-![06 Machinery Gears outline 02](https://storage.googleapis.com/stockflow-previews/02_BG_Background/02_Abstract_Industrial/Jpeg/20260621_00603_06_Machinery_Gears_outline_S_02_8192x8192_jpeg__preview.webp)
+### Machinery Gears Outline: Close-up of Black Gears on a Dark Background, Square Stock Image 8192x8192
+![Machinery Gears Outline: Close-up of Black Gears on a Dark Background, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/02_BG_Background/02_Abstract_Industrial/Jpeg/20260621_00603_06_Machinery_Gears_outline_S_02_8192x8192_jpeg__preview.webp)
 
 close-up of black gears on a dark background
 
-### 06 Machinery Gears outline 03
-![06 Machinery Gears outline 03](https://storage.googleapis.com/stockflow-previews/02_BG_Background/02_Abstract_Industrial/Jpeg/20260621_00604_06_Machinery_Gears_outline_S_03_8192x8192_jpeg__preview.webp)
+### Machinery Gears Outline: Close-up of Rusty Gears in Low Light with a Warm Glow, Square Stock Image 8192x8192
+![Machinery Gears Outline: Close-up of Rusty Gears in Low Light with a Warm Glow, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/02_BG_Background/02_Abstract_Industrial/Jpeg/20260621_00604_06_Machinery_Gears_outline_S_03_8192x8192_jpeg__preview.webp)
 
 close-up of rusty gears in low light with a warm glow
 
 ## Why Machinery Gears Outline Visuals Are in Demand
 
-High-quality machinery gears outline footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality machinery gears outline footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **21 assets** in this collection are:
+All **42 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

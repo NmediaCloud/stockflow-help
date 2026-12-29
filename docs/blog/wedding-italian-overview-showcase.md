@@ -15,32 +15,32 @@ description: "**Wedding Italian Overview** assets are versatile visual tools for
 
 **Wedding Italian Overview** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Wedding Italian Overview** collection — 36 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Wedding Italian Overview** collection, 106 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 01 Wedding italian overview 01
-![01 Wedding italian overview 01](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/08_Wedding-italian/Jpeg/20260515_00001_01_Wedding-italian-overview_S_01_5760x5760_jpeg__preview.webp)
+### Wedding Italian Overview: Outdoor Wedding Reception at a Rustic Villa During Sunset, Square Stock Image 5760x5760
+![Wedding Italian Overview: Outdoor Wedding Reception at a Rustic Villa During Sunset, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/08_Wedding-italian/Jpeg/20260515_00001_01_Wedding-italian-overview_S_01_5760x5760_jpeg__preview.webp)
 
 outdoor wedding reception at a rustic villa during sunset
 
-### 01 Wedding italian overview 02
-![01 Wedding italian overview 02](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/08_Wedding-italian/Jpeg/20260515_00002_01_Wedding-italian-overview_S_02_5760x5760_jpeg__preview.webp)
+### Wedding Italian Overview: Outdoor Dinner Party with String Lights, Square Stock Image 5760x5760
+![Wedding Italian Overview: Outdoor Dinner Party with String Lights, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/08_Wedding-italian/Jpeg/20260515_00002_01_Wedding-italian-overview_S_02_5760x5760_jpeg__preview.webp)
 
 outdoor dinner party with string lights and guests enjoying a meal
 
-### 01 Wedding italian overview 03
-![01 Wedding italian overview 03](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/08_Wedding-italian/Jpeg/20260515_00003_01_Wedding-italian-overview_S_03_5760x5760_jpeg__preview.webp)
+### Wedding Italian Overview: Elegantly Set Dining Table with Various Gourmet Dishes, Square Stock Image 5760x5760
+![Wedding Italian Overview: Elegantly Set Dining Table with Various Gourmet Dishes, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/08_Wedding-italian/Jpeg/20260515_00003_01_Wedding-italian-overview_S_03_5760x5760_jpeg__preview.webp)
 
 elegantly set dining table with various gourmet dishes and wine bottles
 
 ## Why Wedding Italian Overview Visuals Are in Demand
 
-High-quality wedding italian overview footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality wedding italian overview footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **36 assets** in this collection are:
+All **106 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

@@ -15,32 +15,32 @@ description: "**Coffee Espresso** assets are versatile visual tools for content 
 
 **Coffee Espresso** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Coffee Espresso** collection — 73 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Coffee Espresso** collection, 191 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 10 Coffee espresso 01
-![10 Coffee espresso 01](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/06_Beverages_Regular/Jpeg/20260514_00257_10_Coffee-espresso_S_01_5760x5760_jpeg__preview.webp)
+### Coffee Espresso: Steaming Cup of Coffee on a Wooden Table, Square Stock Image 5760x5760
+![Coffee Espresso: Steaming Cup of Coffee on a Wooden Table, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/06_Beverages_Regular/Jpeg/20260514_00257_10_Coffee-espresso_S_01_5760x5760_jpeg__preview.webp)
 
 a steaming cup of coffee on a wooden table in a cozy caf�� setting
 
-### 10 Coffee espresso 02
-![10 Coffee espresso 02](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/06_Beverages_Regular/Jpeg/20260514_00258_10_Coffee-espresso_S_02_5760x5760_jpeg__preview.webp)
+### Coffee Espresso: Steaming Cup of Coffee on a Wooden Table with a Menu in a Cafe, Square Stock Image 5760x5760
+![Coffee Espresso: Steaming Cup of Coffee on a Wooden Table with a Menu in a Cafe, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/06_Beverages_Regular/Jpeg/20260514_00258_10_Coffee-espresso_S_02_5760x5760_jpeg__preview.webp)
 
 steaming cup of coffee on a wooden table with a menu in a cafe
 
-### 10 Coffee espresso 03
-![10 Coffee espresso 03](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/06_Beverages_Regular/Jpeg/20260514_00259_10_Coffee-espresso_S_03_5760x5760_jpeg__preview.webp)
+### Coffee Espresso: Steaming Cup of Coffee on a Wooden Table with a Menu, Square Stock Image 5760x5760
+![Coffee Espresso: Steaming Cup of Coffee on a Wooden Table with a Menu, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/06_Beverages_Regular/Jpeg/20260514_00259_10_Coffee-espresso_S_03_5760x5760_jpeg__preview.webp)
 
 a steaming cup of coffee on a wooden table with a menu in the background
 
 ## Why Coffee Espresso Visuals Are in Demand
 
-High-quality coffee espresso footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality coffee espresso footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **73 assets** in this collection are:
+All **191 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

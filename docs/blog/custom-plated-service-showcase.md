@@ -15,32 +15,32 @@ description: "**Custom Plated Service** assets are versatile visual tools for co
 
 **Custom Plated Service** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Custom Plated Service** collection — 24 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Custom Plated Service** collection, 47 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 09 Custom plated service 01
-![09 Custom plated service 01](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/11_Wedding-themed/Jpeg/20260517_00237_09_Custom-plated-service_S_01_5760x5760_jpeg__preview.webp)
+### Custom Plated Service: Beautifully Plated Steak on an Elegant Dining Table, Square Stock Image 5760x5760
+![Custom Plated Service: Beautifully Plated Steak on an Elegant Dining Table, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/11_Wedding-themed/Jpeg/20260517_00237_09_Custom-plated-service_S_01_5760x5760_jpeg__preview.webp)
 
 a beautifully plated steak on an elegant dining table with candlelight
 
-### 09 Custom plated service 02
-![09 Custom plated service 02](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/11_Wedding-themed/Jpeg/20260517_00238_09_Custom-plated-service_S_02_5760x5760_jpeg__preview.webp)
+### Custom Plated Service: Elegantly Set Dining Table with Gourmet Steak and Wine Glasses, Square Stock Image 5760x5760
+![Custom Plated Service: Elegantly Set Dining Table with Gourmet Steak and Wine Glasses, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/11_Wedding-themed/Jpeg/20260517_00238_09_Custom-plated-service_S_02_5760x5760_jpeg__preview.webp)
 
 elegantly set dining table with gourmet steak and wine glasses
 
-### 09 Custom plated service 03
-![09 Custom plated service 03](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/11_Wedding-themed/Jpeg/20260517_00239_09_Custom-plated-service_S_03_5760x5760_jpeg__preview.webp)
+### Custom Plated Service: Beautifully Arranged Dinner Plate with Steak and Menu, Square Stock Image 5760x5760
+![Custom Plated Service: Beautifully Arranged Dinner Plate with Steak and Menu, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/11_Wedding-themed/Jpeg/20260517_00239_09_Custom-plated-service_S_03_5760x5760_jpeg__preview.webp)
 
 a beautifully arranged dinner plate with steak and menu on a festive table
 
 ## Why Custom Plated Service Visuals Are in Demand
 
-High-quality custom plated service footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality custom plated service footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **24 assets** in this collection are:
+All **47 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

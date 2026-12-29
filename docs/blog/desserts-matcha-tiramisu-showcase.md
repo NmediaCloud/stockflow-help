@@ -15,32 +15,32 @@ description: "**Desserts Matcha Tiramisu** assets are versatile visual tools for
 
 **Desserts Matcha Tiramisu** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Desserts Matcha Tiramisu** collection — 24 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Desserts Matcha Tiramisu** collection, 48 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 04 Desserts matcha tiramisu 01
-![04 Desserts matcha tiramisu 01](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/05_Wedding-fusion/Jpeg/20260515_00073_04_Desserts-matcha-tiramisu_S_01_5760x5760_jpeg__preview.webp)
+### Layered Dessert in a Glass with Matcha and Cream, Square Stock Image 5760x5760
+![Layered Dessert in a Glass with Matcha and Cream, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/05_Wedding-fusion/Jpeg/20260515_00073_04_Desserts-matcha-tiramisu_S_01_5760x5760_jpeg__preview.webp)
 
 a layered dessert in a glass with matcha and cream
 
-### 04 Desserts matcha tiramisu 02
-![04 Desserts matcha tiramisu 02](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/05_Wedding-fusion/Jpeg/20260515_00074_04_Desserts-matcha-tiramisu_S_02_5760x5760_jpeg__preview.webp)
+### Layered Dessert with Matcha Green Tea and Cream in a Glass, Square Stock Image 5760x5760
+![Layered Dessert with Matcha Green Tea and Cream in a Glass, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/05_Wedding-fusion/Jpeg/20260515_00074_04_Desserts-matcha-tiramisu_S_02_5760x5760_jpeg__preview.webp)
 
 a layered dessert with matcha green tea and cream in a glass
 
-### 04 Desserts matcha tiramisu 03
-![04 Desserts matcha tiramisu 03](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/05_Wedding-fusion/Jpeg/20260515_00075_04_Desserts-matcha-tiramisu_S_03_5760x5760_jpeg__preview.webp)
+### Layered Dessert with Matcha Green Tea and Cream in a Glass Dish, Square Stock Image 5760x5760
+![Layered Dessert with Matcha Green Tea and Cream in a Glass Dish, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/05_Wedding-fusion/Jpeg/20260515_00075_04_Desserts-matcha-tiramisu_S_03_5760x5760_jpeg__preview.webp)
 
 a layered dessert with matcha green tea and cream in a glass dish
 
 ## Why Desserts Matcha Tiramisu Visuals Are in Demand
 
-High-quality desserts matcha tiramisu footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality desserts matcha tiramisu footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **24 assets** in this collection are:
+All **48 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

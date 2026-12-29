@@ -15,32 +15,32 @@ description: "**Light Glass Refractions** assets are versatile visual tools for 
 
 **Light Glass Refractions** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Light Glass Refractions** collection — 27 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Light Glass Refractions** collection, 53 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 12 Light Glass refractions 01
-![12 Light Glass refractions 01](https://storage.googleapis.com/stockflow-previews/02_BG_Background/01_Abstract_Creative/Jpeg/20260621_00282_12_Light_Glass_refractions_S_01_8192x8192_jpeg__preview.webp)
+### Light Glass Refractions: Close-up of a Textured Surface with Reflections, Square Stock Image 8192x8192
+![Light Glass Refractions: Close-up of a Textured Surface with Reflections, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/02_BG_Background/01_Abstract_Creative/Jpeg/20260621_00282_12_Light_Glass_refractions_S_01_8192x8192_jpeg__preview.webp)
 
 close-up of a textured surface with reflections and light spots
 
-### 12 Light Glass refractions 02
-![12 Light Glass refractions 02](https://storage.googleapis.com/stockflow-previews/02_BG_Background/01_Abstract_Creative/Jpeg/20260621_00283_12_Light_Glass_refractions_S_02_8192x8192_jpeg__preview.webp)
+### Light Glass Refractions: Abstract Colorful Water Droplets on a Dark Background, Square Stock Image 8192x8192
+![Light Glass Refractions: Abstract Colorful Water Droplets on a Dark Background, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/02_BG_Background/01_Abstract_Creative/Jpeg/20260621_00283_12_Light_Glass_refractions_S_02_8192x8192_jpeg__preview.webp)
 
 abstract colorful water droplets on a dark background
 
-### 12 Light Glass refractions 03
-![12 Light Glass refractions 03](https://storage.googleapis.com/stockflow-previews/02_BG_Background/01_Abstract_Creative/Jpeg/20260621_00284_12_Light_Glass_refractions_S_03_8192x8192_jpeg__preview.webp)
+### Light Glass Refractions: Abstract Blue and Pink Light Rays Radiating, Square Stock Image 8192x8192
+![Light Glass Refractions: Abstract Blue and Pink Light Rays Radiating, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/02_BG_Background/01_Abstract_Creative/Jpeg/20260621_00284_12_Light_Glass_refractions_S_03_8192x8192_jpeg__preview.webp)
 
 abstract blue and pink light rays radiating from a central point
 
 ## Why Light Glass Refractions Visuals Are in Demand
 
-High-quality light glass refractions footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality light glass refractions footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **27 assets** in this collection are:
+All **53 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

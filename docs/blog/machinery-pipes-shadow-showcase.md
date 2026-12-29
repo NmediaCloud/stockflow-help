@@ -15,32 +15,32 @@ description: "**Machinery Pipes Shadow** assets are versatile visual tools for c
 
 **Machinery Pipes Shadow** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Machinery Pipes Shadow** collection — 21 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Machinery Pipes Shadow** collection, 42 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 07 Machinery Pipes shadow 01
-![07 Machinery Pipes shadow 01](https://storage.googleapis.com/stockflow-previews/02_BG_Background/02_Abstract_Industrial/Jpeg/20260621_00623_07_Machinery_Pipes_shadow_S_01_8192x8192_jpeg__preview.webp)
+### Machinery Pipes Shadow: Industrial Pipes and Valves, Square Stock Image 8192x8192
+![Machinery Pipes Shadow: Industrial Pipes and Valves, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/02_BG_Background/02_Abstract_Industrial/Jpeg/20260621_00623_07_Machinery_Pipes_shadow_S_01_8192x8192_jpeg__preview.webp)
 
 industrial pipes and valves silhouetted against a dimly lit background
 
-### 07 Machinery Pipes shadow 02
-![07 Machinery Pipes shadow 02](https://storage.googleapis.com/stockflow-previews/02_BG_Background/02_Abstract_Industrial/Jpeg/20260621_00624_07_Machinery_Pipes_shadow_S_02_8192x8192_jpeg__preview.webp)
+### Industrial Interior with Pipes and Machinery in Low Light, Square Stock Image 8192x8192
+![Industrial Interior with Pipes and Machinery in Low Light, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/02_BG_Background/02_Abstract_Industrial/Jpeg/20260621_00624_07_Machinery_Pipes_shadow_S_02_8192x8192_jpeg__preview.webp)
 
 industrial interior with pipes and machinery in low light
 
-### 07 Machinery Pipes shadow 03
-![07 Machinery Pipes shadow 03](https://storage.googleapis.com/stockflow-previews/02_BG_Background/02_Abstract_Industrial/Jpeg/20260621_00625_07_Machinery_Pipes_shadow_S_03_8192x8192_jpeg__preview.webp)
+### Industrial Pipes and Machinery in a Dark Factory Setting, Square Stock Image 8192x8192
+![Industrial Pipes and Machinery in a Dark Factory Setting, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/02_BG_Background/02_Abstract_Industrial/Jpeg/20260621_00625_07_Machinery_Pipes_shadow_S_03_8192x8192_jpeg__preview.webp)
 
 industrial pipes and machinery in a dark factory setting
 
 ## Why Machinery Pipes Shadow Visuals Are in Demand
 
-High-quality machinery pipes shadow footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality machinery pipes shadow footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **21 assets** in this collection are:
+All **42 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

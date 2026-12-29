@@ -15,32 +15,32 @@ description: "**Minimal Wavy Lines** assets are versatile visual tools for conte
 
 **Minimal Wavy Lines** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Minimal Wavy Lines** collection — 25 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Minimal Wavy Lines** collection, 50 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 19 Minimal Wavy lines 01
-![19 Minimal Wavy lines 01](https://storage.googleapis.com/stockflow-previews/02_BG_Background/04_Abstract_Shapes/Jpeg/20260624_00620_19_Minimal_Wavy_lines_S_01_8192x8192_jpeg__preview.webp)
+### Minimal Wavy Lines: Abstract Blue Background with Wavy Shapes, Square Stock Image 8192x8192
+![Minimal Wavy Lines: Abstract Blue Background with Wavy Shapes, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/02_BG_Background/04_Abstract_Shapes/Jpeg/20260624_00620_19_Minimal_Wavy_lines_S_01_8192x8192_jpeg__preview.webp)
 
 abstract blue background with wavy shapes and geometric elements
 
-### 19 Minimal Wavy lines 03
-![19 Minimal Wavy lines 03](https://storage.googleapis.com/stockflow-previews/02_BG_Background/04_Abstract_Shapes/Jpeg/20260624_00622_19_Minimal_Wavy_lines_S_03_8192x8192_jpeg__preview.webp)
+### Minimal Wavy Lines: Abstract Blue Wave Background with Geometric Shapes and Lines, Square Stock Image 8192x8192
+![Minimal Wavy Lines: Abstract Blue Wave Background with Geometric Shapes and Lines, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/02_BG_Background/04_Abstract_Shapes/Jpeg/20260624_00622_19_Minimal_Wavy_lines_S_03_8192x8192_jpeg__preview.webp)
 
 abstract blue wave background with geometric shapes and lines
 
-### 19 Minimal Wavy lines 05
-![19 Minimal Wavy lines 05](https://storage.googleapis.com/stockflow-previews/02_BG_Background/04_Abstract_Shapes/Jpeg/20260624_00624_19_Minimal_Wavy_lines_S_05_8192x8192_jpeg__preview.webp)
+### Minimal Wavy Lines: Abstract Blue Background with Smooth Curves and Gradients, Square Stock Image 8192x8192
+![Minimal Wavy Lines: Abstract Blue Background with Smooth Curves and Gradients, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/02_BG_Background/04_Abstract_Shapes/Jpeg/20260624_00624_19_Minimal_Wavy_lines_S_05_8192x8192_jpeg__preview.webp)
 
 abstract blue background with smooth curves and gradients
 
 ## Why Minimal Wavy Lines Visuals Are in Demand
 
-High-quality minimal wavy lines footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality minimal wavy lines footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **25 assets** in this collection are:
+All **50 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

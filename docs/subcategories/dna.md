@@ -1,6 +1,6 @@
 ---
 title: "Dna Stock Footage and Images | Stockflow.media"
-description: "Browse 9 professional 4K/8K Dna assets from the Microscopic library — royalty-free footage and images for creators, educators, and designers."
+description: "Browse 9 professional Dna assets from the Microscopic library: royalty-free footage and images for creators, educators, and designers."
 ---
 
 # Dna
@@ -11,4 +11,4 @@ description: "Browse 9 professional 4K/8K Dna assets from the Microscopic librar
 
 Explore the **1 collections** in this subcategory:
 
-* **[Helix](../collections/helix.md)** — 9 assets
+* **[Helix](../collections/helix.md)**: 9 assets

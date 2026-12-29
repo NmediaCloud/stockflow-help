@@ -1,6 +1,6 @@
 ---
 title: "How to Use Biriyani Footage in Creative Projects | Stockflow.media"
-description: "**Biriyani** footage captures food at its most cinematic — ideal for restaurant brands, food bloggers, delivery apps, and culinary content creators."
+description: "**Biriyani** footage captures food at its most cinematic, ideal for restaurant brands, food bloggers, delivery apps, and culinary content creators."
 ---
 
 # How to Use Biriyani Visuals in Your Creative Projects
@@ -13,34 +13,34 @@ description: "**Biriyani** footage captures food at its most cinematic — ideal
 
 ## Introduction
 
-**Biriyani** footage captures food at its most cinematic — ideal for restaurant brands, food bloggers, delivery apps, and culinary content creators.
+**Biriyani** footage captures food at its most cinematic, ideal for restaurant brands, food bloggers, delivery apps, and culinary content creators.
 
-This guide explores how to use the **Biriyani** collection — 44 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Biriyani** collection, 44 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 04 Indian Biriyani 01 
-![04 Indian Biriyani 01 ](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/01_Food_Menu/Jpeg/20260309_00088_04_Indian_Biriyani_S_01_Previews.webp)
+### Biriyani: Chicken Biryani in a Clay Pot, Square Stock Image 5760x5760
+![Biriyani: Chicken Biryani in a Clay Pot, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/01_Food_Menu/Jpeg/20260309_00088_04_Indian_Biriyani_S_01_Previews.webp)
 
 Chicken biryani in a clay pot with crispy fried onions, saffron-tlecked rice, and mint garnish, served with yogurt-mrawn chutney on the side.
 
-### 04 Indian Biriyani 02 
-![04 Indian Biriyani 02 ](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/01_Food_Menu/Jpeg/20260309_00089_04_Indian_Biriyani_S_02_Previews.webp)
+### Biriyani: Clay-pot Indian Chicken Biryani, Square Stock Image 5760x5760
+![Biriyani: Clay-pot Indian Chicken Biryani, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/01_Food_Menu/Jpeg/20260309_00089_04_Indian_Biriyani_S_02_Previews.webp)
 
 Clay-pot Indian chicken biryani with fried onions, saffron-infused rice, and fresh mint garnish.
 
-### 04 Indian Biriyani 03 
-![04 Indian Biriyani 03 ](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/01_Food_Menu/Jpeg/20260309_00090_04_Indian_Biriyani_S_03_Previews.webp)
+### Biriyani: Indian Biryani with Saffron Rice and Spiced Meat, Square Stock Image 5760x5760
+![Biriyani: Indian Biryani with Saffron Rice and Spiced Meat, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/01_Food_Menu/Jpeg/20260309_00090_04_Indian_Biriyani_S_03_Previews.webp)
 
 Indian biryani with saffron rice and spiced meat, topped with fried onions and fresh mint.
 
 ## Why Biriyani Visuals Are in Demand
 
-High-quality biriyani footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality biriyani footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
 All **44 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

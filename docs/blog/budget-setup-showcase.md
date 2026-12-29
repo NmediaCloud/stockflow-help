@@ -15,32 +15,32 @@ description: "**Budget Setup** assets are versatile visual tools for content cre
 
 **Budget Setup** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Budget Setup** collection — 47 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Budget Setup** collection, 94 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 03 Budget setup 01
-![03 Budget setup 01](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/03_Wedding-budget/Jpeg/20260515_00061_03_Budget_setup_S_01_5760x5760_jpeg__preview.webp)
+### Budget Setup: Rustic Buffet Table Filled with Various Dishes, Square Stock Image 5760x5760
+![Budget Setup: Rustic Buffet Table Filled with Various Dishes, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/03_Wedding-budget/Jpeg/20260515_00061_03_Budget_setup_S_01_5760x5760_jpeg__preview.webp)
 
 a rustic buffet table filled with various dishes and salads under warm lighting
 
-### 03 Budget setup 02
-![03 Budget setup 02](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/03_Wedding-budget/Jpeg/20260515_00062_03_Budget_setup_S_02_5760x5760_jpeg__preview.webp)
+### Budget Setup: Rustic Buffet Table Filled with Various Salads and Toppings, Square Stock Image 5760x5760
+![Budget Setup: Rustic Buffet Table Filled with Various Salads and Toppings, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/03_Wedding-budget/Jpeg/20260515_00062_03_Budget_setup_S_02_5760x5760_jpeg__preview.webp)
 
 a rustic buffet table filled with various salads and toppings in wooden containers
 
-### 03 Budget setup 03
-![03 Budget setup 03](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/03_Wedding-budget/Jpeg/20260515_00063_03_Budget_setup_S_03_5760x5760_jpeg__preview.webp)
+### Budget Setup: Rustic Buffet Table Filled with Various Dishes and Appetizers, Square Stock Image 5760x5760
+![Budget Setup: Rustic Buffet Table Filled with Various Dishes and Appetizers, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/03_Wedding-budget/Jpeg/20260515_00063_03_Budget_setup_S_03_5760x5760_jpeg__preview.webp)
 
 a rustic buffet table filled with various dishes and appetizers
 
 ## Why Budget Setup Visuals Are in Demand
 
-High-quality budget setup footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality budget setup footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **47 assets** in this collection are:
+All **94 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

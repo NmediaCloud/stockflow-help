@@ -15,32 +15,32 @@ description: "**Leaf Dried Lines** assets are versatile visual tools for content
 
 **Leaf Dried Lines** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Leaf Dried Lines** collection — 27 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Leaf Dried Lines** collection, 54 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 09 Leaf Dried lines 01
-![09 Leaf Dried lines 01](https://storage.googleapis.com/stockflow-previews/02_BG_Background/03_Abstract_Nature/Jpeg/20260622_01219_09_Leaf_Dried_lines_S_01_8192x8192_jpeg__preview.webp)
+### Leaf Dried Lines: Translucent Leaf Backlit by Sunlight in a Forest Setting, Square Stock Image 8192x8192
+![Leaf Dried Lines: Translucent Leaf Backlit by Sunlight in a Forest Setting, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/02_BG_Background/03_Abstract_Nature/Jpeg/20260622_01219_09_Leaf_Dried_lines_S_01_8192x8192_jpeg__preview.webp)
 
 translucent leaf backlit by sunlight in a forest setting
 
-### 09 Leaf Dried lines 02
-![09 Leaf Dried lines 02](https://storage.googleapis.com/stockflow-previews/02_BG_Background/03_Abstract_Nature/Jpeg/20260622_01220_09_Leaf_Dried_lines_S_02_8192x8192_jpeg__preview.webp)
+### Leaf Dried Lines: Close-up of a Dry Brown Leaf Resting on Mossy Wood, Square Stock Image 8192x8192
+![Leaf Dried Lines: Close-up of a Dry Brown Leaf Resting on Mossy Wood, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/02_BG_Background/03_Abstract_Nature/Jpeg/20260622_01220_09_Leaf_Dried_lines_S_02_8192x8192_jpeg__preview.webp)
 
 close-up of a dry brown leaf resting on mossy wood
 
-### 09 Leaf Dried lines 03
-![09 Leaf Dried lines 03](https://storage.googleapis.com/stockflow-previews/02_BG_Background/03_Abstract_Nature/Jpeg/20260622_01221_09_Leaf_Dried_lines_S_03_8192x8192_jpeg__preview.webp)
+### Leaf Dried Lines: Close-up of a Dry Maple Leaf on Mossy Ground, Square Stock Image 8192x8192
+![Leaf Dried Lines: Close-up of a Dry Maple Leaf on Mossy Ground, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/02_BG_Background/03_Abstract_Nature/Jpeg/20260622_01221_09_Leaf_Dried_lines_S_03_8192x8192_jpeg__preview.webp)
 
 close-up of a dry maple leaf on mossy ground
 
 ## Why Leaf Dried Lines Visuals Are in Demand
 
-High-quality leaf dried lines footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality leaf dried lines footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **27 assets** in this collection are:
+All **54 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

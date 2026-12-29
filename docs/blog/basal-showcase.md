@@ -1,6 +1,6 @@
 ---
 title: "How to Use Basal Footage in Creative Projects | Stockflow.media"
-description: "**Basal** visuals bring the invisible world to life — ideal for science communicators, educators, documentary makers, and digital designers."
+description: "**Basal** visuals bring the invisible world to life, ideal for science communicators, educators, documentary makers, and digital designers."
 ---
 
 # How to Use Basal Visuals in Your Creative Projects
@@ -13,34 +13,34 @@ description: "**Basal** visuals bring the invisible world to life — ideal for 
 
 ## Introduction
 
-**Basal** visuals bring the invisible world to life — ideal for science communicators, educators, documentary makers, and digital designers.
+**Basal** visuals bring the invisible world to life, ideal for science communicators, educators, documentary makers, and digital designers.
 
-This guide explores how to use the **Basal** collection — 12 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Basal** collection, 11 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 1 Micro 12 Pathology 06 Dermatopathology Basal
-![1 Micro 12 Pathology 06 Dermatopathology Basal](https://storage.googleapis.com/stockflow-previews/01_Micro/Jpeg/20260310_1206_01_Micro_12_Pathology_06_Dermatopathology_Basal_W_01__Previews.webp)
+### Basal: Dermatopathology Skin Biopsy, Wide 8K Stock Image
+![Basal: Dermatopathology Skin Biopsy, Wide 8K Stock Image](https://storage.googleapis.com/stockflow-previews/01_Micro/Jpeg/20260310_1206_01_Micro_12_Pathology_06_Dermatopathology_Basal_W_01__Previews.webp)
 
 Dermatopathology skin biopsy showing sebaceous gland units with basal keratinocytes in a fibrous dermal stroma.
 
-### 2 Micro 12 Pathology 06 Dermatopathology Basal
-![2 Micro 12 Pathology 06 Dermatopathology Basal](https://storage.googleapis.com/stockflow-previews/01_Micro/Jpeg/20260310_1207_01_Micro_12_Pathology_06_Dermatopathology_Basal_W_01_Previews.webp)
+### Basal: Dermatopathology Skin Histology, Square Stock Image 8192x8192
+![Basal: Dermatopathology Skin Histology, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/01_Micro/Jpeg/20260310_1207_01_Micro_12_Pathology_06_Dermatopathology_Basal_W_01_Previews.webp)
 
 Dermatopathology skin histology showing eccrine sweat glands in the dermis with ductal structures and surrounding connective tissue.
 
-### 3 Micro 12 Pathology 06 Dermatopathology Basal
-![3 Micro 12 Pathology 06 Dermatopathology Basal](https://storage.googleapis.com/stockflow-previews/01_Micro/Jpeg/20260310_1208_01_Micro_12_Pathology_06_Dermatopathology_Basal_W_02__Previews.webp)
+### Basal: Dermatopathology Image of Human Skin, Wide 8K Stock Image
+![Basal: Dermatopathology Image of Human Skin, Wide 8K Stock Image](https://storage.googleapis.com/stockflow-previews/01_Micro/Jpeg/20260310_1208_01_Micro_12_Pathology_06_Dermatopathology_Basal_W_02__Previews.webp)
 
 Dermatopathology image of human skin showing features consistent with basal cell carcinoma in the dermis.
 
 ## Why Basal Visuals Are in Demand
 
-High-quality basal footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality basal footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **12 assets** in this collection are:
+All **11 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

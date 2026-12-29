@@ -11,4 +11,4 @@ Explore the subcategories below:
 * **[Beverages_regular](../subcategories/beverages-regular.md)** - Contains 41 collections.
 * **[Cafes](../subcategories/cafes.md)** - Contains 8 collections.
 * **[Food Menu](../subcategories/food-menu.md)** - Contains 18 collections.
-* **[Restaurants](../subcategories/restaurants.md)** - Contains 21 collections.
+* **[Restaurants](../subcategories/restaurants.md)** - Contains 20 collections.

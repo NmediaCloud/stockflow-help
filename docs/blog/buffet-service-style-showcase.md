@@ -15,32 +15,32 @@ description: "**Buffet Service Style** assets are versatile visual tools for con
 
 **Buffet Service Style** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Buffet Service Style** collection — 48 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Buffet Service Style** collection, 96 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 09 Buffet service style 01
-![09 Buffet service style 01](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/10_Wedding-regular/Jpeg/20260517_00405_09_Buffet-service-style_S_01_5760x5760_jpeg__preview.webp)
+### Buffet Service Style: Beautifully Arranged Buffet Table with Various Dishes, Square Stock Image 5760x5760
+![Buffet Service Style: Beautifully Arranged Buffet Table with Various Dishes, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/10_Wedding-regular/Jpeg/20260517_00405_09_Buffet-service-style_S_01_5760x5760_jpeg__preview.webp)
 
 a beautifully arranged buffet table with various dishes and candles
 
-### 09 Buffet service style 02
-![09 Buffet service style 02](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/10_Wedding-regular/Jpeg/20260517_00406_09_Buffet-service-style_S_02_5760x5760_jpeg__preview.webp)
+### Buffet Service Style: Beautifully Arranged Buffet Table with Grilled Meats, Square Stock Image 5760x5760
+![Buffet Service Style: Beautifully Arranged Buffet Table with Grilled Meats, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/10_Wedding-regular/Jpeg/20260517_00406_09_Buffet-service-style_S_02_5760x5760_jpeg__preview.webp)
 
 a beautifully arranged buffet table with grilled meats and fresh salads
 
-### 09 Buffet service style 03
-![09 Buffet service style 03](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/10_Wedding-regular/Jpeg/20260517_00407_09_Buffet-service-style_S_03_5760x5760_jpeg__preview.webp)
+### Buffet Service Style: Beautifully Arranged Buffet Table with Various Dishes and Candles, Square Stock Image 5760x5760
+![Buffet Service Style: Beautifully Arranged Buffet Table with Various Dishes and Candles, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/10_Wedding-regular/Jpeg/20260517_00407_09_Buffet-service-style_S_03_5760x5760_jpeg__preview.webp)
 
 a beautifully arranged buffet table with various dishes and candles
 
 ## Why Buffet Service Style Visuals Are in Demand
 
-High-quality buffet service style footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality buffet service style footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **48 assets** in this collection are:
+All **96 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

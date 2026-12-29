@@ -1,6 +1,6 @@
 ---
 title: "Cafes Stock Footage and Images | Stockflow.media"
-description: "Browse 226 professional 4K/8K Cafes assets from the Food & Beverage library — royalty-free footage and images for creators, educators, and designers."
+description: "Browse 441 professional Cafes assets from the Food & Beverage library: royalty-free footage and images for creators, educators, and designers."
 ---
 
 # Cafes
@@ -11,11 +11,11 @@ description: "Browse 226 professional 4K/8K Cafes assets from the Food & Beverag
 
 Explore the **8 collections** in this subcategory:
 
-* **[Bubble Tea](../collections/bubble-tea.md)** — 10 assets
-* **[Coffee Shops](../collections/coffee-shops.md)** — 24 assets
-* **[Dessert](../collections/dessert.md)** — 31 assets
-* **[Garden](../collections/garden.md)** — 24 assets
-* **[Ice Cream](../collections/ice-cream.md)** — 24 assets
-* **[Organic](../collections/organic.md)** — 53 assets
-* **[Tea Houses](../collections/tea-houses.md)** — 24 assets
-* **[Vegan](../collections/vegan.md)** — 36 assets
+* **[Bubble Tea](../collections/bubble-tea.md)**: 20 assets
+* **[Coffee Shops](../collections/coffee-shops.md)**: 48 assets
+* **[Dessert](../collections/dessert.md)**: 62 assets
+* **[Garden](../collections/garden.md)**: 48 assets
+* **[Ice Cream](../collections/ice-cream.md)**: 48 assets
+* **[Organic](../collections/organic.md)**: 106 assets
+* **[Tea Houses](../collections/tea-houses.md)**: 48 assets
+* **[Vegan](../collections/vegan.md)**: 61 assets

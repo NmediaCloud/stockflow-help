@@ -15,32 +15,32 @@ description: "**Starters Dim Sum Rolls** assets are versatile visual tools for c
 
 **Starters Dim Sum Rolls** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Starters Dim Sum Rolls** collection — 79 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Starters Dim Sum Rolls** collection, 158 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 10 Starters dim sum rolls 01
-![10 Starters dim sum rolls 01](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/04_Wedding-chinese/Jpeg/20260515_00509_10_Starters-dim-sum-rolls_S_01_5760x5760_jpeg__preview.webp)
+### Starters Dim Sum Rolls: Steaming Bowls of Gourmet Soup with Fresh Herbs, Square Stock Image 5760x5760
+![Starters Dim Sum Rolls: Steaming Bowls of Gourmet Soup with Fresh Herbs, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/04_Wedding-chinese/Jpeg/20260515_00509_10_Starters-dim-sum-rolls_S_01_5760x5760_jpeg__preview.webp)
 
 steaming bowls of gourmet soup with fresh herbs on a dining table
 
-### 10 Starters dim sum rolls 02
-![10 Starters dim sum rolls 02](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/04_Wedding-chinese/Jpeg/20260515_00510_10_Starters-dim-sum-rolls_S_02_5760x5760_jpeg__preview.webp)
+### Starters Dim Sum Rolls: Variety of Steaming Dishes Served on Wooden Tables, Square Stock Image 5760x5760
+![Starters Dim Sum Rolls: Variety of Steaming Dishes Served on Wooden Tables, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/04_Wedding-chinese/Jpeg/20260515_00510_10_Starters-dim-sum-rolls_S_02_5760x5760_jpeg__preview.webp)
 
 a variety of steaming dishes served on wooden tables in a warm setting
 
-### 10 Starters dim sum rolls 03
-![10 Starters dim sum rolls 03](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/04_Wedding-chinese/Jpeg/20260515_00511_10_Starters-dim-sum-rolls_S_03_5760x5760_jpeg__preview.webp)
+### Starters Dim Sum Rolls: Steaming Bowls of Soup with Fresh Herbs on a Dining Table, Square Stock Image 5760x5760
+![Starters Dim Sum Rolls: Steaming Bowls of Soup with Fresh Herbs on a Dining Table, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/04_Wedding-chinese/Jpeg/20260515_00511_10_Starters-dim-sum-rolls_S_03_5760x5760_jpeg__preview.webp)
 
 steaming bowls of soup with fresh herbs on a dining table
 
 ## Why Starters Dim Sum Rolls Visuals Are in Demand
 
-High-quality starters dim sum rolls footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality starters dim sum rolls footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **79 assets** in this collection are:
+All **158 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

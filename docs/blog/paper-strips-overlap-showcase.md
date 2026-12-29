@@ -15,32 +15,32 @@ description: "**Paper Strips Overlap** assets are versatile visual tools for con
 
 **Paper Strips Overlap** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Paper Strips Overlap** collection — 24 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Paper Strips Overlap** collection, 48 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 17 Paper Strips overlap 01
-![17 Paper Strips overlap 01](https://storage.googleapis.com/stockflow-previews/02_BG_Background/01_Abstract_Creative/Jpeg/20260621_00417_17_Paper_Strips_overlap_S_01_8192x8192_jpeg__preview.webp)
+### Paper Strips Overlap: Abstract Composition of Colored Paper Sheets in Soft Lighting, Square Stock Image 8192x8192
+![Paper Strips Overlap: Abstract Composition of Colored Paper Sheets in Soft Lighting, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/02_BG_Background/01_Abstract_Creative/Jpeg/20260621_00417_17_Paper_Strips_overlap_S_01_8192x8192_jpeg__preview.webp)
 
 abstract composition of colored paper sheets in soft lighting
 
-### 17 Paper Strips overlap 02
-![17 Paper Strips overlap 02](https://storage.googleapis.com/stockflow-previews/02_BG_Background/01_Abstract_Creative/Jpeg/20260621_00418_17_Paper_Strips_overlap_S_02_8192x8192_jpeg__preview.webp)
+### Paper Strips Overlap: Stack of Pastel Colored Paper Sheets, Square Stock Image 8192x8192
+![Paper Strips Overlap: Stack of Pastel Colored Paper Sheets, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/02_BG_Background/01_Abstract_Creative/Jpeg/20260621_00418_17_Paper_Strips_overlap_S_02_8192x8192_jpeg__preview.webp)
 
 stack of pastel colored paper sheets arranged in a diagonal pattern
 
-### 17 Paper Strips overlap 03
-![17 Paper Strips overlap 03](https://storage.googleapis.com/stockflow-previews/02_BG_Background/01_Abstract_Creative/Jpeg/20260621_00419_17_Paper_Strips_overlap_S_03_8192x8192_jpeg__preview.webp)
+### Abstract Composition of Layered Pastel Colored Paper Strips, Square Stock Image 8192x8192
+![Abstract Composition of Layered Pastel Colored Paper Strips, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/02_BG_Background/01_Abstract_Creative/Jpeg/20260621_00419_17_Paper_Strips_overlap_S_03_8192x8192_jpeg__preview.webp)
 
 abstract composition of layered pastel colored paper strips
 
 ## Why Paper Strips Overlap Visuals Are in Demand
 
-High-quality paper strips overlap footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality paper strips overlap footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **24 assets** in this collection are:
+All **48 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

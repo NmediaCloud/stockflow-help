@@ -15,32 +15,32 @@ description: "**Machinery Parts Shadows** assets are versatile visual tools for 
 
 **Machinery Parts Shadows** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Machinery Parts Shadows** collection — 21 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Machinery Parts Shadows** collection, 42 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 09 Machinery Parts shadows 01
-![09 Machinery Parts shadows 01](https://storage.googleapis.com/stockflow-previews/02_BG_Background/02_Abstract_Industrial/Jpeg/20260621_00665_09_Machinery_Parts_shadows_S_01_8192x8192_jpeg__preview.webp)
+### Machinery Parts Shadows: Silhouetted Gears in a Dimly Lit Industrial Setting, Square Stock Image 8192x8192
+![Machinery Parts Shadows: Silhouetted Gears in a Dimly Lit Industrial Setting, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/02_BG_Background/02_Abstract_Industrial/Jpeg/20260621_00665_09_Machinery_Parts_shadows_S_01_8192x8192_jpeg__preview.webp)
 
 silhouetted gears in a dimly lit industrial setting
 
-### 09 Machinery Parts shadows 02
-![09 Machinery Parts shadows 02](https://storage.googleapis.com/stockflow-previews/02_BG_Background/02_Abstract_Industrial/Jpeg/20260621_00666_09_Machinery_Parts_shadows_S_02_8192x8192_jpeg__preview.webp)
+### Machinery Parts Shadows: Silhouetted Industrial Machinery with Dramatic Lighting, Square Stock Image 8192x8192
+![Machinery Parts Shadows: Silhouetted Industrial Machinery with Dramatic Lighting, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/02_BG_Background/02_Abstract_Industrial/Jpeg/20260621_00666_09_Machinery_Parts_shadows_S_02_8192x8192_jpeg__preview.webp)
 
 silhouetted industrial machinery with dramatic lighting and shadows
 
-### 09 Machinery Parts shadows 03
-![09 Machinery Parts shadows 03](https://storage.googleapis.com/stockflow-previews/02_BG_Background/02_Abstract_Industrial/Jpeg/20260621_00667_09_Machinery_Parts_shadows_S_03_8192x8192_jpeg__preview.webp)
+### Machinery Parts Shadows: Silhouetted Industrial Machinery, Square Stock Image 8192x8192
+![Machinery Parts Shadows: Silhouetted Industrial Machinery, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/02_BG_Background/02_Abstract_Industrial/Jpeg/20260621_00667_09_Machinery_Parts_shadows_S_03_8192x8192_jpeg__preview.webp)
 
 silhouetted industrial machinery in a dimly lit factory setting
 
 ## Why Machinery Parts Shadows Visuals Are in Demand
 
-High-quality machinery parts shadows footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality machinery parts shadows footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **21 assets** in this collection are:
+All **42 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

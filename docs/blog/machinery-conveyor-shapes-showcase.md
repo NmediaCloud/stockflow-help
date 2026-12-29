@@ -15,32 +15,32 @@ description: "**Machinery Conveyor Shapes** assets are versatile visual tools fo
 
 **Machinery Conveyor Shapes** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Machinery Conveyor Shapes** collection — 21 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Machinery Conveyor Shapes** collection, 42 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 08 Machinery Conveyor shapes 01
-![08 Machinery Conveyor shapes 01](https://storage.googleapis.com/stockflow-previews/02_BG_Background/02_Abstract_Industrial/Jpeg/20260621_00644_08_Machinery_Conveyor_shapes_S_01_8192x8192_jpeg__preview.webp)
+### Machinery Conveyor Shapes: Industrial Setting with Machinery, Square Stock Image 8192x8192
+![Machinery Conveyor Shapes: Industrial Setting with Machinery, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/02_BG_Background/02_Abstract_Industrial/Jpeg/20260621_00644_08_Machinery_Conveyor_shapes_S_01_8192x8192_jpeg__preview.webp)
 
 industrial setting with machinery and dramatic lighting effects
 
-### 08 Machinery Conveyor shapes 02
-![08 Machinery Conveyor shapes 02](https://storage.googleapis.com/stockflow-previews/02_BG_Background/02_Abstract_Industrial/Jpeg/20260621_00645_08_Machinery_Conveyor_shapes_S_02_8192x8192_jpeg__preview.webp)
+### Machinery Conveyor Shapes: Abstract Industrial Machinery in Low Light, Square Stock Image 8192x8192
+![Machinery Conveyor Shapes: Abstract Industrial Machinery in Low Light, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/02_BG_Background/02_Abstract_Industrial/Jpeg/20260621_00645_08_Machinery_Conveyor_shapes_S_02_8192x8192_jpeg__preview.webp)
 
 abstract industrial machinery in low light with dramatic shadows
 
-### 08 Machinery Conveyor shapes 03
-![08 Machinery Conveyor shapes 03](https://storage.googleapis.com/stockflow-previews/02_BG_Background/02_Abstract_Industrial/Jpeg/20260621_00646_08_Machinery_Conveyor_shapes_S_03_8192x8192_jpeg__preview.webp)
+### Machinery Conveyor Shapes: Silhouette of Industrial Machinery in Low Light, Square Stock Image 8192x8192
+![Machinery Conveyor Shapes: Silhouette of Industrial Machinery in Low Light, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/02_BG_Background/02_Abstract_Industrial/Jpeg/20260621_00646_08_Machinery_Conveyor_shapes_S_03_8192x8192_jpeg__preview.webp)
 
 silhouette of industrial machinery in low light with dramatic shadows
 
 ## Why Machinery Conveyor Shapes Visuals Are in Demand
 
-High-quality machinery conveyor shapes footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality machinery conveyor shapes footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **21 assets** in this collection are:
+All **42 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

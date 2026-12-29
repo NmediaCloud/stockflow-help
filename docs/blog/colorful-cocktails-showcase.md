@@ -15,32 +15,32 @@ description: "**Colorful Cocktails** assets are versatile visual tools for conte
 
 **Colorful Cocktails** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Colorful Cocktails** collection — 24 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Colorful Cocktails** collection, 46 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 02 Colorful cocktails 01
-![02 Colorful cocktails 01](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/11_Wedding-themed/Jpeg/20260517_00053_02_Colorful-cocktails_S_01_5760x5760_jpeg__preview.webp)
+### Colorful Cocktails Garnished with Flowers and Gold Flakes on a Bar, Square Stock Image 5760x5760
+![Colorful Cocktails Garnished with Flowers and Gold Flakes on a Bar, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/11_Wedding-themed/Jpeg/20260517_00053_02_Colorful-cocktails_S_01_5760x5760_jpeg__preview.webp)
 
 colorful cocktails garnished with flowers and gold flakes on a bar
 
-### 02 Colorful cocktails 02
-![02 Colorful cocktails 02](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/11_Wedding-themed/Jpeg/20260517_00054_02_Colorful-cocktails_S_02_5760x5760_jpeg__preview.webp)
+### Colorful Cocktails with Edible Flowers and Gold Flakes on a Table, Square Stock Image 5760x5760
+![Colorful Cocktails with Edible Flowers and Gold Flakes on a Table, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/11_Wedding-themed/Jpeg/20260517_00054_02_Colorful-cocktails_S_02_5760x5760_jpeg__preview.webp)
 
 colorful cocktails with edible flowers and gold flakes on a table
 
-### 02 Colorful cocktails 03
-![02 Colorful cocktails 03](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/11_Wedding-themed/Jpeg/20260517_00055_02_Colorful-cocktails_S_03_5760x5760_jpeg__preview.webp)
+### Colorful Cocktails: Colorful Layered Drinks with Edible Flowers and Gold Flakes, Square Stock Image 5760x5760
+![Colorful Cocktails: Colorful Layered Drinks with Edible Flowers and Gold Flakes, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/11_Wedding-themed/Jpeg/20260517_00055_02_Colorful-cocktails_S_03_5760x5760_jpeg__preview.webp)
 
 colorful layered drinks with edible flowers and gold flakes on a festive table
 
 ## Why Colorful Cocktails Visuals Are in Demand
 
-High-quality colorful cocktails footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality colorful cocktails footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **24 assets** in this collection are:
+All **46 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

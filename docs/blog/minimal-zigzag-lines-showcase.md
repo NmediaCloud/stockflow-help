@@ -15,32 +15,32 @@ description: "**Minimal Zigzag Lines** assets are versatile visual tools for con
 
 **Minimal Zigzag Lines** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Minimal Zigzag Lines** collection — 25 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Minimal Zigzag Lines** collection, 48 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 17 Minimal Zigzag lines 01
-![17 Minimal Zigzag lines 01](https://storage.googleapis.com/stockflow-previews/02_BG_Background/04_Abstract_Shapes/Jpeg/20260624_00559_17_Minimal_Zigzag_lines_S_01_8192x8192_jpeg__preview.webp)
+### Minimal Zigzag Lines: Abstract Chevron Pattern with Soft Pastel Colors, Square Stock Image 8192x8192
+![Minimal Zigzag Lines: Abstract Chevron Pattern with Soft Pastel Colors, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/02_BG_Background/04_Abstract_Shapes/Jpeg/20260624_00559_17_Minimal_Zigzag_lines_S_01_8192x8192_jpeg__preview.webp)
 
 abstract chevron pattern with soft pastel colors and gradient effect
 
-### 17 Minimal Zigzag lines 03
-![17 Minimal Zigzag lines 03](https://storage.googleapis.com/stockflow-previews/02_BG_Background/04_Abstract_Shapes/Jpeg/20260624_00561_17_Minimal_Zigzag_lines_S_03_8192x8192_jpeg__preview.webp)
+### Minimal Zigzag Lines: Abstract Geometric Pattern with Zigzag Shapes in Pastel Colors, Square Stock Image 8192x8192
+![Minimal Zigzag Lines: Abstract Geometric Pattern with Zigzag Shapes in Pastel Colors, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/02_BG_Background/04_Abstract_Shapes/Jpeg/20260624_00561_17_Minimal_Zigzag_lines_S_03_8192x8192_jpeg__preview.webp)
 
 abstract geometric pattern with zigzag shapes in pastel colors
 
-### 17 Minimal Zigzag lines 05
-![17 Minimal Zigzag lines 05](https://storage.googleapis.com/stockflow-previews/02_BG_Background/04_Abstract_Shapes/Jpeg/20260624_00563_17_Minimal_Zigzag_lines_S_05_8192x8192_jpeg__preview.webp)
+### Minimal Zigzag Lines: Soft Pastel Chevron Pattern with Pink and Blue Colors, Square Stock Image 8192x8192
+![Minimal Zigzag Lines: Soft Pastel Chevron Pattern with Pink and Blue Colors, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/02_BG_Background/04_Abstract_Shapes/Jpeg/20260624_00563_17_Minimal_Zigzag_lines_S_05_8192x8192_jpeg__preview.webp)
 
 soft pastel chevron pattern with pink and blue colors
 
 ## Why Minimal Zigzag Lines Visuals Are in Demand
 
-High-quality minimal zigzag lines footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality minimal zigzag lines footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **25 assets** in this collection are:
+All **48 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

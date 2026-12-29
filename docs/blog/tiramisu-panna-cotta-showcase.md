@@ -15,32 +15,32 @@ description: "**Tiramisu Panna Cotta** assets are versatile visual tools for con
 
 **Tiramisu Panna Cotta** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Tiramisu Panna Cotta** collection — 56 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Tiramisu Panna Cotta** collection, 112 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 11 Tiramisu panna cotta 01
-![11 Tiramisu panna cotta 01](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/08_Wedding-italian/Jpeg/20260515_00525_11_Tiramisu-panna-cotta_S_01_5760x5760_jpeg__preview.webp)
+### Tiramisu Panna Cotta: Beautifully Arranged Dessert Table, Square Stock Image 5760x5760
+![Tiramisu Panna Cotta: Beautifully Arranged Dessert Table, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/08_Wedding-italian/Jpeg/20260515_00525_11_Tiramisu-panna-cotta_S_01_5760x5760_jpeg__preview.webp)
 
 a beautifully arranged dessert table featuring various fruit parfaits
 
-### 11 Tiramisu panna cotta 02
-![11 Tiramisu panna cotta 02](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/08_Wedding-italian/Jpeg/20260515_00526_11_Tiramisu-panna-cotta_S_02_5760x5760_jpeg__preview.webp)
+### Tiramisu Panna Cotta: Elegant Display of Assorted Desserts on a Marble Table, Square Stock Image 5760x5760
+![Tiramisu Panna Cotta: Elegant Display of Assorted Desserts on a Marble Table, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/08_Wedding-italian/Jpeg/20260515_00526_11_Tiramisu-panna-cotta_S_02_5760x5760_jpeg__preview.webp)
 
 an elegant display of assorted desserts on a marble table
 
-### 11 Tiramisu panna cotta 03
-![11 Tiramisu panna cotta 03](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/08_Wedding-italian/Jpeg/20260515_00527_11_Tiramisu-panna-cotta_S_03_5760x5760_jpeg__preview.webp)
+### Tiramisu Panna Cotta: Elegantly Arranged Dessert Cups with Floral Decorations, Square Stock Image 5760x5760
+![Tiramisu Panna Cotta: Elegantly Arranged Dessert Cups with Floral Decorations, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/08_Wedding-italian/Jpeg/20260515_00527_11_Tiramisu-panna-cotta_S_03_5760x5760_jpeg__preview.webp)
 
 elegantly arranged dessert cups with floral decorations in a festive setting
 
 ## Why Tiramisu Panna Cotta Visuals Are in Demand
 
-High-quality tiramisu panna cotta footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality tiramisu panna cotta footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **56 assets** in this collection are:
+All **112 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

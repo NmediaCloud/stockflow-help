@@ -15,32 +15,32 @@ description: "**Service Plated Tasting** assets are versatile visual tools for c
 
 **Service Plated Tasting** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Service Plated Tasting** collection — 24 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Service Plated Tasting** collection, 48 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 09 Service plated tasting 01
-![09 Service plated tasting 01](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/05_Wedding-fusion/Jpeg/20260515_00216_09_Service-plated-tasting_S_01_5760x5760_jpeg__preview.webp)
+### Service Plated Tasting: Gourmet Dish Featuring a Poached Egg with Herbs, Square Stock Image 5760x5760
+![Service Plated Tasting: Gourmet Dish Featuring a Poached Egg with Herbs, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/05_Wedding-fusion/Jpeg/20260515_00216_09_Service-plated-tasting_S_01_5760x5760_jpeg__preview.webp)
 
 a gourmet dish featuring a poached egg with herbs and edible flowers
 
-### 09 Service plated tasting 02
-![09 Service plated tasting 02](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/05_Wedding-fusion/Jpeg/20260515_00217_09_Service-plated-tasting_S_02_5760x5760_jpeg__preview.webp)
+### Service Plated Tasting: Gourmet Dish Featuring Scallops with Green Sauce, Square Stock Image 5760x5760
+![Service Plated Tasting: Gourmet Dish Featuring Scallops with Green Sauce, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/05_Wedding-fusion/Jpeg/20260515_00217_09_Service-plated-tasting_S_02_5760x5760_jpeg__preview.webp)
 
 a gourmet dish featuring scallops with green sauce and microgreens
 
-### 09 Service plated tasting 03
-![09 Service plated tasting 03](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/05_Wedding-fusion/Jpeg/20260515_00218_09_Service-plated-tasting_S_03_5760x5760_jpeg__preview.webp)
+### Service Plated Tasting: Gourmet Dish Featuring a Round White Element, Square Stock Image 5760x5760
+![Service Plated Tasting: Gourmet Dish Featuring a Round White Element, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/05_Wedding-fusion/Jpeg/20260515_00218_09_Service-plated-tasting_S_03_5760x5760_jpeg__preview.webp)
 
 a gourmet dish featuring a round white element on a minimalist plate
 
 ## Why Service Plated Tasting Visuals Are in Demand
 
-High-quality service plated tasting footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality service plated tasting footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **24 assets** in this collection are:
+All **48 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

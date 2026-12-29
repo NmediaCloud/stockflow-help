@@ -1,6 +1,6 @@
 ---
 title: "How to Use Tuberculosis Footage in Creative Projects | Stockflow.media"
-description: "**Tuberculosis** visuals bring the invisible world to life — ideal for science communicators, educators, documentary makers, and digital designers."
+description: "**Tuberculosis** visuals bring the invisible world to life, ideal for science communicators, educators, documentary makers, and digital designers."
 ---
 
 # How to Use Tuberculosis Visuals in Your Creative Projects
@@ -13,34 +13,34 @@ description: "**Tuberculosis** visuals bring the invisible world to life — ide
 
 ## Introduction
 
-**Tuberculosis** visuals bring the invisible world to life — ideal for science communicators, educators, documentary makers, and digital designers.
+**Tuberculosis** visuals bring the invisible world to life, ideal for science communicators, educators, documentary makers, and digital designers.
 
-This guide explores how to use the **Tuberculosis** collection — 11 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Tuberculosis** collection, 11 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 1 Micro 12 Pathology 20 Infectious Tuberculosis
-![1 Micro 12 Pathology 20 Infectious Tuberculosis](https://storage.googleapis.com/stockflow-previews/01_Micro/Jpeg/20260310_1314_01_Micro_12_Pathology_20_Infectious_Tuberculosis_W_01__Previews.webp)
+### Histology of Infectious Tuberculosis Showing a Lung Granuloma, Wide 8K Stock Image
+![Histology of Infectious Tuberculosis Showing a Lung Granuloma, Wide 8K Stock Image](https://storage.googleapis.com/stockflow-previews/01_Micro/Jpeg/20260310_1314_01_Micro_12_Pathology_20_Infectious_Tuberculosis_W_01__Previews.webp)
 
 Histology of infectious tuberculosis showing a lung granuloma with epithelioid histiocytes and central caseation.
 
-### 2 Micro 12 Pathology 20 Infectious Tuberculosis
-![2 Micro 12 Pathology 20 Infectious Tuberculosis](https://storage.googleapis.com/stockflow-previews/01_Micro/Jpeg/20260310_1315_01_Micro_12_Pathology_20_Infectious_Tuberculosis_W_01_Previews.webp)
+### Tuberculosis Granuloma with Caseating Necrosis in Tissue, Square Stock Image 8192x8192
+![Tuberculosis Granuloma with Caseating Necrosis in Tissue, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/01_Micro/Jpeg/20260310_1315_01_Micro_12_Pathology_20_Infectious_Tuberculosis_W_01_Previews.webp)
 
 Tuberculosis granuloma with caseating necrosis in tissue.
 
-### 3 Micro 12 Pathology 20 Infectious Tuberculosis
-![3 Micro 12 Pathology 20 Infectious Tuberculosis](https://storage.googleapis.com/stockflow-previews/01_Micro/Jpeg/20260310_1316_01_Micro_12_Pathology_20_Infectious_Tuberculosis_W_02__Previews.webp)
+### Histopathology of Tuberculosis, Wide 8K Stock Image
+![Histopathology of Tuberculosis, Wide 8K Stock Image](https://storage.googleapis.com/stockflow-previews/01_Micro/Jpeg/20260310_1316_01_Micro_12_Pathology_20_Infectious_Tuberculosis_W_02__Previews.webp)
 
 Histopathology of tuberculosis showing granulomatous inflammation with epithelioid histiocytes, Langhans-type giant cells, and caseating necrosis.
 
 ## Why Tuberculosis Visuals Are in Demand
 
-High-quality tuberculosis footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality tuberculosis footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
 All **11 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

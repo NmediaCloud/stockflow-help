@@ -1,6 +1,6 @@
 ---
 title: "How to Use Smoothies Berry Blend Footage in Creative Projects | Stockflow.media"
-description: "**Smoothies Berry Blend** footage captures food at its most cinematic — ideal for restaurant brands, food bloggers, delivery apps, and culinary content creators"
+description: "**Smoothies Berry Blend** footage captures food at its most cinematic, ideal for restaurant brands, food bloggers, delivery apps, and culinary content creators"
 ---
 
 # How to Use Smoothies Berry Blend Visuals in Your Creative Projects
@@ -13,34 +13,34 @@ description: "**Smoothies Berry Blend** footage captures food at its most cinema
 
 ## Introduction
 
-**Smoothies Berry Blend** footage captures food at its most cinematic — ideal for restaurant brands, food bloggers, delivery apps, and culinary content creators.
+**Smoothies Berry Blend** footage captures food at its most cinematic, ideal for restaurant brands, food bloggers, delivery apps, and culinary content creators.
 
-This guide explores how to use the **Smoothies Berry Blend** collection — 23 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Smoothies Berry Blend** collection, 46 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 25 Smoothies berry blend 01
-![25 Smoothies berry blend 01](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/05_Beverages_All_Time/Jpeg/20260514_00640_25_Smoothies-berry-blend_S_01_1280x1280_jpeg__preview.webp)
+### Refreshing Berry Smoothie Topped with Fresh Raspberries, Square Stock Image 1280x1280
+![Refreshing Berry Smoothie Topped with Fresh Raspberries, Square Stock Image 1280x1280](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/05_Beverages_All_Time/Jpeg/20260514_00640_25_Smoothies-berry-blend_S_01_1280x1280_jpeg__preview.webp)
 
 a refreshing berry smoothie topped with fresh raspberries and blueberries
 
-### 25 Smoothies berry blend 02
-![25 Smoothies berry blend 02](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/05_Beverages_All_Time/Jpeg/20260514_00641_25_Smoothies-berry-blend_S_02_1280x1280_jpeg__preview.webp)
+### Refreshing Berry Smoothie in a Glass Jar, Square Stock Image 1280x1280
+![Refreshing Berry Smoothie in a Glass Jar, Square Stock Image 1280x1280](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/05_Beverages_All_Time/Jpeg/20260514_00641_25_Smoothies-berry-blend_S_02_1280x1280_jpeg__preview.webp)
 
 a refreshing berry smoothie in a glass jar topped with blueberries and raspberries
 
-### 25 Smoothies berry blend 03
-![25 Smoothies berry blend 03](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/05_Beverages_All_Time/Jpeg/20260514_00642_25_Smoothies-berry-blend_S_03_1280x1280_jpeg__preview.webp)
+### Vibrant Berry Smoothie in a Mason Jar Surrounded by Fresh Berries, Square Stock Image 1280x1280
+![Vibrant Berry Smoothie in a Mason Jar Surrounded by Fresh Berries, Square Stock Image 1280x1280](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/05_Beverages_All_Time/Jpeg/20260514_00642_25_Smoothies-berry-blend_S_03_1280x1280_jpeg__preview.webp)
 
 a vibrant berry smoothie in a mason jar surrounded by fresh berries
 
 ## Why Smoothies Berry Blend Visuals Are in Demand
 
-High-quality smoothies berry blend footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality smoothies berry blend footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **23 assets** in this collection are:
+All **46 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

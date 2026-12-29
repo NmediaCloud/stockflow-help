@@ -1,6 +1,6 @@
 ---
 title: "How to Use Paloma Footage in Creative Projects | Stockflow.media"
-description: "**Paloma** footage captures food at its most cinematic — ideal for restaurant brands, food bloggers, delivery apps, and culinary content creators."
+description: "**Paloma** footage captures food at its most cinematic, ideal for restaurant brands, food bloggers, delivery apps, and culinary content creators."
 ---
 
 # How to Use Paloma Visuals in Your Creative Projects
@@ -13,34 +13,34 @@ description: "**Paloma** footage captures food at its most cinematic — ideal f
 
 ## Introduction
 
-**Paloma** footage captures food at its most cinematic — ideal for restaurant brands, food bloggers, delivery apps, and culinary content creators.
+**Paloma** footage captures food at its most cinematic, ideal for restaurant brands, food bloggers, delivery apps, and culinary content creators.
 
-This guide explores how to use the **Paloma** collection — 36 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Paloma** collection, 72 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 22 Paloma 01
-![22 Paloma 01](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/03_Beverages_Alc_Cocktails/Jpeg/20260512_00651_22_Paloma_S_01_5760x5760_jpeg__preview.webp)
+### Paloma: Refreshing Pink Grapefruit Cocktail with Ice and Citrus Slices, Square Stock Image 5760x5760
+![Paloma: Refreshing Pink Grapefruit Cocktail with Ice and Citrus Slices, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/03_Beverages_Alc_Cocktails/Jpeg/20260512_00651_22_Paloma_S_01_5760x5760_jpeg__preview.webp)
 
 refreshing pink grapefruit cocktail with ice and citrus slices
 
-### 22 Paloma 02
-![22 Paloma 02](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/03_Beverages_Alc_Cocktails/Jpeg/20260512_00652_22_Paloma_S_02_5760x5760_jpeg__preview.webp)
+### Paloma: Refreshing Grapefruit Cocktail with Ice and a Slice, Square Stock Image 5760x5760
+![Paloma: Refreshing Grapefruit Cocktail with Ice and a Slice, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/03_Beverages_Alc_Cocktails/Jpeg/20260512_00652_22_Paloma_S_02_5760x5760_jpeg__preview.webp)
 
 refreshing grapefruit cocktail with ice and a slice on a pink background
 
-### 22 Paloma 03
-![22 Paloma 03](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/03_Beverages_Alc_Cocktails/Jpeg/20260512_00653_22_Paloma_S_03_5760x5760_jpeg__preview.webp)
+### Paloma: Refreshing Pink Grapefruit Cocktail with Citrus Garnish, Square Stock Image 5760x5760
+![Paloma: Refreshing Pink Grapefruit Cocktail with Citrus Garnish, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/03_Beverages_Alc_Cocktails/Jpeg/20260512_00653_22_Paloma_S_03_5760x5760_jpeg__preview.webp)
 
 refreshing pink grapefruit cocktail with citrus garnish on vibrant background
 
 ## Why Paloma Visuals Are in Demand
 
-High-quality paloma footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality paloma footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **36 assets** in this collection are:
+All **72 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

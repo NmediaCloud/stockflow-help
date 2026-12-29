@@ -1,6 +1,6 @@
 ---
 title: "In Compost Stock Footage and Images | Worms | Stockflow.media"
-description: "Download 1 professional In Compost assets — 4K MP4 video and 8K JPEG images. Royalty-free, no attribution required. Part of the Worms collection."
+description: "Browse 1 professional In Compost images in up to 8K. Royalty-free, no attribution required. Part of the Worms collection."
 ---
 
 # In Compost
@@ -13,10 +13,10 @@ This collection contains **1 assets** available in multiple resolutions and aspe
 
 ---
 
-## 1 Micro 05 Worms 08 In Compost
+## Close-up of Pink Earthworms Wriggling in Dark Compost, Vertical 8K Stock Image
 **Resolution:** 6050x11092 | **Format:** 9:16
 
-[![1 Micro 05 Worms 08 In Compost](https://storage.googleapis.com/stockflow-previews/01_Micro/Jpeg/20260310_0477_01_Micro_05_Worms_08_In_Compost_V_04__Previews.webp)](https://stockflow.media/?v=20260310_0477)
+[![Close-up of Pink Earthworms Wriggling in Dark Compost, Vertical 8K Stock Image](https://storage.googleapis.com/stockflow-previews/01_Micro/Jpeg/20260310_0477_01_Micro_05_Worms_08_In_Compost_V_04__Previews.webp)](https://stockflow.media/?v=20260310_0477)
 
 Close-up of pink earthworms wriggling in dark compost among decomposing plant material and tiny colorful micro-organisms.
 
@@ -26,5 +26,5 @@ Close-up of pink earthworms wriggling in dark compost among decomposing plant ma
 
 
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@graph": [{"@type": "ImageObject", "name": "1 Micro 05 Worms 08 In Compost", "description": "Close-up of pink earthworms wriggling in dark compost among decomposing plant material and tiny colorful micro-organisms.", "contentUrl": "https://storage.googleapis.com/stockflow-previews/01_Micro/Jpeg/20260310_0477_01_Micro_05_Worms_08_In_Compost_V_04__Previews.webp", "thumbnailUrl": "https://storage.googleapis.com/stockflow-thumbnails/01_Micro/Jpeg/20260310_0477_01_Micro_05_Worms_08_In_Compost_V_04__Thumbnails.webp", "url": "https://stockflow.media/?v=20260310_0477", "acquireLicensePage": "https://stockflow.media/?v=20260310_0477", "license": "https://help.stockflow.media/license/", "copyrightNotice": "© NMedia Services & Stockflow.media — All rights reserved.", "creditText": "Stockflow.media", "creator": {"@type": "Organization", "name": "Stockflow.media"}, "keywords": "worms, earthworms, pink earthworms, close-up, wriggling, compost, decomposing plant material, soil, microorganisms, microbes, macro, nature, gardening, mulch, organic matter"}]}
+{"@context": "https://schema.org", "@graph": [{"@type": "ImageObject", "name": "Close-up of Pink Earthworms Wriggling in Dark Compost, Vertical 8K Stock Image", "description": "Close-up of pink earthworms wriggling in dark compost among decomposing plant material and tiny colorful micro-organisms.", "contentUrl": "https://storage.googleapis.com/stockflow-previews/01_Micro/Jpeg/20260310_0477_01_Micro_05_Worms_08_In_Compost_V_04__Previews.webp", "thumbnailUrl": "https://storage.googleapis.com/stockflow-thumbnails/01_Micro/Jpeg/20260310_0477_01_Micro_05_Worms_08_In_Compost_V_04__Thumbnails.webp", "url": "https://stockflow.media/?v=20260310_0477", "acquireLicensePage": "https://stockflow.media/?v=20260310_0477", "license": "https://help.stockflow.media/license/", "copyrightNotice": "© NMedia Services & Stockflow.media — All rights reserved.", "creditText": "Stockflow.media", "creator": {"@type": "Organization", "name": "Stockflow.media"}, "keywords": "worms, earthworms, pink earthworms, close-up, wriggling, compost, decomposing plant material, soil, microorganisms, microbes, macro, nature, gardening, mulch, organic matter"}]}
 </script>

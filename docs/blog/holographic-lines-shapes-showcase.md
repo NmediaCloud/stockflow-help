@@ -15,32 +15,32 @@ description: "**Holographic Lines Shapes** assets are versatile visual tools for
 
 **Holographic Lines Shapes** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Holographic Lines Shapes** collection — 24 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Holographic Lines Shapes** collection, 115 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 19 Holographic Lines shapes 01
-![19 Holographic Lines shapes 01](https://storage.googleapis.com/stockflow-previews/02_BG_Background/04_Abstract_Tech/Jpeg/20260628_00447_19_Holographic_Lines_shapes_S_01_8192x8192_jpeg__preview.webp)
+### Holographic Lines Shapes: Abstract Waves of Blue and Pink Light on a Dark Background, Square Stock Image 8192x8192
+![Holographic Lines Shapes: Abstract Waves of Blue and Pink Light on a Dark Background, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/02_BG_Background/04_Abstract_Tech/Jpeg/20260628_00447_19_Holographic_Lines_shapes_S_01_8192x8192_jpeg__preview.webp)
 
 abstract waves of blue and pink light on a dark background
 
-### 19 Holographic Lines shapes 02
-![19 Holographic Lines shapes 02](https://storage.googleapis.com/stockflow-previews/02_BG_Background/04_Abstract_Tech/Jpeg/20260628_00448_19_Holographic_Lines_shapes_S_02_8192x8192_jpeg__preview.webp)
+### Holographic Lines Shapes: Abstract Waves of Blue and Purple Light on a Dark Background, Square Stock Image 8192x8192
+![Holographic Lines Shapes: Abstract Waves of Blue and Purple Light on a Dark Background, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/02_BG_Background/04_Abstract_Tech/Jpeg/20260628_00448_19_Holographic_Lines_shapes_S_02_8192x8192_jpeg__preview.webp)
 
 abstract waves of blue and purple light on a dark background
 
-### 19 Holographic Lines shapes 03
-![19 Holographic Lines shapes 03](https://storage.googleapis.com/stockflow-previews/02_BG_Background/04_Abstract_Tech/Jpeg/20260628_00449_19_Holographic_Lines_shapes_S_03_8192x8192_jpeg__preview.webp)
+### Holographic Lines Shapes: Abstract Colorful Waves with Smooth Curves, Square Stock Image 8192x8192
+![Holographic Lines Shapes: Abstract Colorful Waves with Smooth Curves, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/02_BG_Background/04_Abstract_Tech/Jpeg/20260628_00449_19_Holographic_Lines_shapes_S_03_8192x8192_jpeg__preview.webp)
 
 abstract colorful waves with smooth curves on a black background
 
 ## Why Holographic Lines Shapes Visuals Are in Demand
 
-High-quality holographic lines shapes footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality holographic lines shapes footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **24 assets** in this collection are:
+All **115 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

@@ -15,32 +15,32 @@ description: "**Smoothies Specialty** assets are versatile visual tools for cont
 
 **Smoothies Specialty** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Smoothies Specialty** collection — 23 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Smoothies Specialty** collection, 46 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 02 Smoothies specialty S 01 a 00
-![02 Smoothies specialty S 01 a 00](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00057_02_Smoothies-specialty_S_01_a_5760x5760_jpeg__preview.webp)
+### Smoothies Specialty: Variety of Colorful Beverages, Square Stock Image 5760x5760
+![Smoothies Specialty: Variety of Colorful Beverages, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00057_02_Smoothies-specialty_S_01_a_5760x5760_jpeg__preview.webp)
 
 variety of colorful beverages displayed on a kitchen countertop
 
-### 02 Smoothies specialty S 01 b 00
-![02 Smoothies specialty S 01 b 00](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00058_02_Smoothies-specialty_S_01_b_5760x5760_jpeg__preview.webp)
+### Smoothies Specialty: Variety of Colorful Cocktails and Smoothies, Square Stock Image 5760x5760
+![Smoothies Specialty: Variety of Colorful Cocktails and Smoothies, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00058_02_Smoothies-specialty_S_01_b_5760x5760_jpeg__preview.webp)
 
 A variety of colorful cocktails and smoothies arranged on a table
 
-### 02 Smoothies specialty S 02 a 00
-![02 Smoothies specialty S 02 a 00](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00059_02_Smoothies-specialty_S_02_a_5760x5760_jpeg__preview.webp)
+### Smoothies Specialty: Variety of Colorful Fruit and Vegetable Smoothies, Square Stock Image 5760x5760
+![Smoothies Specialty: Variety of Colorful Fruit and Vegetable Smoothies, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00059_02_Smoothies-specialty_S_02_a_5760x5760_jpeg__preview.webp)
 
 A variety of colorful fruit and vegetable smoothies arranged on a wooden table
 
 ## Why Smoothies Specialty Visuals Are in Demand
 
-High-quality smoothies specialty footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality smoothies specialty footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **23 assets** in this collection are:
+All **46 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

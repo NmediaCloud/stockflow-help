@@ -15,32 +15,32 @@ description: "**Pasta Selection** assets are versatile visual tools for content 
 
 **Pasta Selection** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Pasta Selection** collection — 52 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Pasta Selection** collection, 129 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 06 Pasta selection 01
-![06 Pasta selection 01](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/08_Wedding-italian/Jpeg/20260515_00229_06_Pasta-selection_S_01_5760x5760_jpeg__preview.webp)
+### Pasta Selection: Beautifully Arranged Buffet Featuring Lasagna, Square Stock Image 5760x5760
+![Pasta Selection: Beautifully Arranged Buffet Featuring Lasagna, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/08_Wedding-italian/Jpeg/20260515_00229_06_Pasta-selection_S_01_5760x5760_jpeg__preview.webp)
 
 a beautifully arranged buffet featuring lasagna and appetizers on silver platters
 
-### 06 Pasta selection 02
-![06 Pasta selection 02](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/08_Wedding-italian/Jpeg/20260515_00230_06_Pasta-selection_S_02_5760x5760_jpeg__preview.webp)
+### Pasta Selection: Close-up View of Lasagna Dishes Garnished with Herbs, Square Stock Image 5760x5760
+![Pasta Selection: Close-up View of Lasagna Dishes Garnished with Herbs, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/08_Wedding-italian/Jpeg/20260515_00230_06_Pasta-selection_S_02_5760x5760_jpeg__preview.webp)
 
 a close-up view of lasagna dishes garnished with herbs on a buffet table
 
-### 06 Pasta selection 03
-![06 Pasta selection 03](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/08_Wedding-italian/Jpeg/20260515_00231_06_Pasta-selection_S_03_5760x5760_jpeg__preview.webp)
+### Pasta Selection: Close-up of Lasagna with Meat Sauce and Cheese, Square Stock Image 5760x5760
+![Pasta Selection: Close-up of Lasagna with Meat Sauce and Cheese, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/08_Wedding-italian/Jpeg/20260515_00231_06_Pasta-selection_S_03_5760x5760_jpeg__preview.webp)
 
 a close-up of lasagna with meat sauce and cheese on a silver platter
 
 ## Why Pasta Selection Visuals Are in Demand
 
-High-quality pasta selection footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality pasta selection footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **52 assets** in this collection are:
+All **129 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

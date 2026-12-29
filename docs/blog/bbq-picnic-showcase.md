@@ -15,32 +15,32 @@ description: "**Bbq Picnic** assets are versatile visual tools for content creat
 
 **Bbq Picnic** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Bbq Picnic** collection — 36 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Bbq Picnic** collection, 72 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 01 Bbq Picnic 01
-![01 Bbq Picnic 01](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/00_Event_types/Jpeg/20260515_00001_01_Bbq-Picnic_S_01_5760x5760_jpeg__preview.webp)
+### Bbq Picnic: Rustic Outdoor Picnic Spread with Grilled Chicken, Corn, Square Stock Image 5760x5760
+![Bbq Picnic: Rustic Outdoor Picnic Spread with Grilled Chicken, Corn, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/00_Event_types/Jpeg/20260515_00001_01_Bbq-Picnic_S_01_5760x5760_jpeg__preview.webp)
 
 a rustic outdoor picnic spread with grilled chicken, corn, and bread
 
-### 01 Bbq Picnic 02
-![01 Bbq Picnic 02](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/00_Event_types/Jpeg/20260515_00002_01_Bbq-Picnic_S_02_5760x5760_jpeg__preview.webp)
+### Bbq Picnic: Grilled Meat and Vegetables Served on a Wooden Table, Square Stock Image 5760x5760
+![Bbq Picnic: Grilled Meat and Vegetables Served on a Wooden Table, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/00_Event_types/Jpeg/20260515_00002_01_Bbq-Picnic_S_02_5760x5760_jpeg__preview.webp)
 
 grilled meat and vegetables served on a wooden table in a sunny outdoor setting
 
-### 01 Bbq Picnic 03
-![01 Bbq Picnic 03](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/00_Event_types/Jpeg/20260515_00003_01_Bbq-Picnic_S_03_5760x5760_jpeg__preview.webp)
+### Bbq Picnic: Grilled Meats and Vegetables, Square Stock Image 5760x5760
+![Bbq Picnic: Grilled Meats and Vegetables, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/00_Event_types/Jpeg/20260515_00003_01_Bbq-Picnic_S_03_5760x5760_jpeg__preview.webp)
 
 grilled meats and vegetables arranged on a wooden table outdoors
 
 ## Why Bbq Picnic Visuals Are in Demand
 
-High-quality bbq picnic footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality bbq picnic footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **36 assets** in this collection are:
+All **72 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

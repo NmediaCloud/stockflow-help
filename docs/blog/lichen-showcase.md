@@ -1,6 +1,6 @@
 ---
 title: "How to Use Lichen Footage in Creative Projects | Stockflow.media"
-description: "**Lichen** visuals bring the invisible world to life — ideal for science communicators, educators, documentary makers, and digital designers."
+description: "**Lichen** visuals bring the invisible world to life, ideal for science communicators, educators, documentary makers, and digital designers."
 ---
 
 # How to Use Lichen Visuals in Your Creative Projects
@@ -13,34 +13,34 @@ description: "**Lichen** visuals bring the invisible world to life — ideal for
 
 ## Introduction
 
-**Lichen** visuals bring the invisible world to life — ideal for science communicators, educators, documentary makers, and digital designers.
+**Lichen** visuals bring the invisible world to life, ideal for science communicators, educators, documentary makers, and digital designers.
 
-This guide explores how to use the **Lichen** collection — 24 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Lichen** collection, 24 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 1 Micro 08 Fungi 07 Lichen
-![1 Micro 08 Fungi 07 Lichen](https://storage.googleapis.com/stockflow-previews/01_Micro/Jpeg/20260310_0796_01_Micro_08_Fungi_07_Lichen_W_01__Previews.webp)
+### Lichen: Macro View of Orange, Rounded-topped Fungi, Vertical 8K Stock Image
+![Lichen: Macro View of Orange, Rounded-topped Fungi, Vertical 8K Stock Image](https://storage.googleapis.com/stockflow-previews/01_Micro/Jpeg/20260310_0796_01_Micro_08_Fungi_07_Lichen_W_01__Previews.webp)
 
 Macro view of orange, rounded-topped fungi with long slender stalks growing on a mossy, rocky surface.
 
-### 2 Micro 08 Fungi 07 Lichen
-![2 Micro 08 Fungi 07 Lichen](https://storage.googleapis.com/stockflow-previews/01_Micro/Jpeg/20260310_0797_01_Micro_08_Fungi_07_Lichen_W_02__Previews.webp)
+### Lichen: Macro View of Small Fungi with Slender Stems, Vertical 8K Stock Image
+![Lichen: Macro View of Small Fungi with Slender Stems, Vertical 8K Stock Image](https://storage.googleapis.com/stockflow-previews/01_Micro/Jpeg/20260310_0797_01_Micro_08_Fungi_07_Lichen_W_02__Previews.webp)
 
 Macro view of small fungi with slender stems and rounded caps growing from mossy ground, illuminated by soft, golden light.
 
-### 3 Micro 08 Fungi 07 Lichen
-![3 Micro 08 Fungi 07 Lichen](https://storage.googleapis.com/stockflow-previews/01_Micro/Jpeg/20260310_0798_01_Micro_08_Fungi_07_Lichen_W_03__Previews.webp)
+### Lichen: Macro Close-up of Fungal Fruiting Bodies, Wide 8K Stock Image
+![Lichen: Macro Close-up of Fungal Fruiting Bodies, Wide 8K Stock Image](https://storage.googleapis.com/stockflow-previews/01_Micro/Jpeg/20260310_0798_01_Micro_08_Fungi_07_Lichen_W_03__Previews.webp)
 
 Macro close-up of fungal fruiting bodies on a bark-like surface.
 
 ## Why Lichen Visuals Are in Demand
 
-High-quality lichen footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality lichen footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
 All **24 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

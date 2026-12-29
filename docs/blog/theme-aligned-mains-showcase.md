@@ -15,32 +15,32 @@ description: "**Theme Aligned Mains** assets are versatile visual tools for cont
 
 **Theme Aligned Mains** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Theme Aligned Mains** collection — 24 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Theme Aligned Mains** collection, 46 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 08 Theme aligned mains 01
-![08 Theme aligned mains 01](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/11_Wedding-themed/Jpeg/20260517_00213_08_Theme-aligned-mains_S_01_5760x5760_jpeg__preview.webp)
+### Theme Aligned Mains: Beautifully Plated Dish of Pan-seared Fish, Square Stock Image 5760x5760
+![Theme Aligned Mains: Beautifully Plated Dish of Pan-seared Fish, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/11_Wedding-themed/Jpeg/20260517_00213_08_Theme-aligned-mains_S_01_5760x5760_jpeg__preview.webp)
 
 a beautifully plated dish of pan-seared fish with microgreens and vegetables
 
-### 08 Theme aligned mains 02
-![08 Theme aligned mains 02](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/11_Wedding-themed/Jpeg/20260517_00214_08_Theme-aligned-mains_S_02_5760x5760_jpeg__preview.webp)
+### Theme Aligned Mains: Beautifully Plated Fish Dish with Greens, Square Stock Image 5760x5760
+![Theme Aligned Mains: Beautifully Plated Fish Dish with Greens, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/11_Wedding-themed/Jpeg/20260517_00214_08_Theme-aligned-mains_S_02_5760x5760_jpeg__preview.webp)
 
 a beautifully plated fish dish with greens on an elegantly set dining table
 
-### 08 Theme aligned mains 03
-![08 Theme aligned mains 03](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/11_Wedding-themed/Jpeg/20260517_00215_08_Theme-aligned-mains_S_03_5760x5760_jpeg__preview.webp)
+### Theme Aligned Mains: Beautifully Plated Fish Dish Garnished with Fresh Herbs, Square Stock Image 5760x5760
+![Theme Aligned Mains: Beautifully Plated Fish Dish Garnished with Fresh Herbs, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/11_Wedding-themed/Jpeg/20260517_00215_08_Theme-aligned-mains_S_03_5760x5760_jpeg__preview.webp)
 
 a beautifully plated fish dish garnished with fresh herbs and flowers
 
 ## Why Theme Aligned Mains Visuals Are in Demand
 
-High-quality theme aligned mains footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality theme aligned mains footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **24 assets** in this collection are:
+All **46 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

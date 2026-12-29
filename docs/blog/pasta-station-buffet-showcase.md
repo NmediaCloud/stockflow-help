@@ -15,32 +15,32 @@ description: "**Pasta Station Buffet** assets are versatile visual tools for con
 
 **Pasta Station Buffet** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Pasta Station Buffet** collection — 52 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Pasta Station Buffet** collection, 104 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 09 Pasta station buffet 01
-![09 Pasta station buffet 01](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/08_Wedding-italian/Jpeg/20260515_00413_09_Pasta-station-buffet_S_01_5760x5760_jpeg__preview.webp)
+### Pasta Station Buffet: Variety of Pasta Dishes Elegantly Displayed on a Dining Table, Square Stock Image 5760x5760
+![Pasta Station Buffet: Variety of Pasta Dishes Elegantly Displayed on a Dining Table, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/08_Wedding-italian/Jpeg/20260515_00413_09_Pasta-station-buffet_S_01_5760x5760_jpeg__preview.webp)
 
 a variety of pasta dishes elegantly displayed on a dining table
 
-### 09 Pasta station buffet 02
-![09 Pasta station buffet 02](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/08_Wedding-italian/Jpeg/20260515_00414_09_Pasta-station-buffet_S_02_5760x5760_jpeg__preview.webp)
+### Pasta Station Buffet: Buffet Table Filled with Various Dishes and Salads, Square Stock Image 5760x5760
+![Pasta Station Buffet: Buffet Table Filled with Various Dishes and Salads, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/08_Wedding-italian/Jpeg/20260515_00414_09_Pasta-station-buffet_S_02_5760x5760_jpeg__preview.webp)
 
 a buffet table filled with various dishes and salads in elegant serving trays
 
-### 09 Pasta station buffet 03
-![09 Pasta station buffet 03](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/08_Wedding-italian/Jpeg/20260515_00415_09_Pasta-station-buffet_S_03_5760x5760_jpeg__preview.webp)
+### Buffet Table Filled with Various Pasta Dishes and Garnishes, Square Stock Image 5760x5760
+![Buffet Table Filled with Various Pasta Dishes and Garnishes, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/08_Wedding-italian/Jpeg/20260515_00415_09_Pasta-station-buffet_S_03_5760x5760_jpeg__preview.webp)
 
 a buffet table filled with various pasta dishes and garnishes
 
 ## Why Pasta Station Buffet Visuals Are in Demand
 
-High-quality pasta station buffet footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality pasta station buffet footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **52 assets** in this collection are:
+All **104 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

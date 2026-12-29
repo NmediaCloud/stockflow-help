@@ -15,32 +15,32 @@ description: "**Veg Pasta Risotto** assets are versatile visual tools for conten
 
 **Veg Pasta Risotto** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Veg Pasta Risotto** collection — 50 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Veg Pasta Risotto** collection, 100 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 07 Veg pasta risotto 01
-![07 Veg pasta risotto 01](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/10_Wedding-regular/Jpeg/20260517_00312_07_Veg-pasta-risotto_S_01_5760x5760_jpeg__preview.webp)
+### Veg Pasta Risotto: Beautifully Arranged Table Setting with Plates of Risotto, Square Stock Image 5760x5760
+![Veg Pasta Risotto: Beautifully Arranged Table Setting with Plates of Risotto, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/10_Wedding-regular/Jpeg/20260517_00312_07_Veg-pasta-risotto_S_01_5760x5760_jpeg__preview.webp)
 
 a beautifully arranged table setting with plates of risotto and flowers
 
-### 07 Veg pasta risotto 02
-![07 Veg pasta risotto 02](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/10_Wedding-regular/Jpeg/20260517_00313_07_Veg-pasta-risotto_S_02_5760x5760_jpeg__preview.webp)
+### Veg Pasta Risotto: Two Bowls of Mushroom Risotto Garnished with Herbs and Cheese, Square Stock Image 5760x5760
+![Veg Pasta Risotto: Two Bowls of Mushroom Risotto Garnished with Herbs and Cheese, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/10_Wedding-regular/Jpeg/20260517_00313_07_Veg-pasta-risotto_S_02_5760x5760_jpeg__preview.webp)
 
 two bowls of mushroom risotto garnished with herbs and cheese
 
-### 07 Veg pasta risotto 03
-![07 Veg pasta risotto 03](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/10_Wedding-regular/Jpeg/20260517_00314_07_Veg-pasta-risotto_S_03_5760x5760_jpeg__preview.webp)
+### Veg Pasta Risotto: Beautifully Arranged Table Setting, Square Stock Image 5760x5760
+![Veg Pasta Risotto: Beautifully Arranged Table Setting, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/10_Wedding-regular/Jpeg/20260517_00314_07_Veg-pasta-risotto_S_03_5760x5760_jpeg__preview.webp)
 
 a beautifully arranged table setting with creamy mushroom pasta and white wine
 
 ## Why Veg Pasta Risotto Visuals Are in Demand
 
-High-quality veg pasta risotto footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality veg pasta risotto footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **50 assets** in this collection are:
+All **100 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

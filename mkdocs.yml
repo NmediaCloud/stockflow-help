@@ -532,7 +532,6 @@ nav:
               - Seafood: collections/seafood.md
               - Steakhouses: collections/steakhouses.md
               - Vegan: collections/vegan.md
-              - Vegan & Vegetarian: collections/vegan-vegetarian.md
       - Microscopic:
           - Microscopic Overview: categories/microscopic.md
           - Actin:
@@ -772,8 +771,8 @@ nav:
               - Protozoa And Algae: collections/protozoa-and-algae.md
               - Rotifers: collections/rotifers.md
               - Seawater Droplet: collections/seawater-droplet.md
+              - Single Celled: collections/single-celled.md
               - Single Celled Organisms: collections/single-celled-organisms.md
-              - Single-celled: collections/single-celled.md
               - Tardigrade: collections/tardigrade.md
           - Virus:
               - Virus Overview: subcategories/virus.md
@@ -901,6 +900,7 @@ nav:
       - Bioluminescent Guide: blog/bioluminescent-showcase.md
       - Biriyani Guide: blog/biriyani-showcase.md
       - Birthday Party Guide: blog/birthday-party-showcase.md
+      - Biryani Curry Dishes Guide: blog/biryani-curry-dishes-showcase.md
       - Biryani Grilled Meats Guide: blog/biryani-grilled-meats-showcase.md
       - Black Russian Guide: blog/black-russian-showcase.md
       - Bloody Mary Guide: blog/bloody-mary-showcase.md
@@ -949,6 +949,7 @@ nav:
       - Celebration Cakes Guide: blog/celebration-cakes-showcase.md
       - Cellular Guide: blog/cellular-showcase.md
       - Cervical Cells Guide: blog/cervical-cells-showcase.md
+      - Chaat Street Snacks Guide: blog/chaat-street-snacks-showcase.md
       - Cheesecakes Guide: blog/cheesecakes-showcase.md
       - Chemotherapy Guide: blog/chemotherapy-showcase.md
       - Chicken Dinner Guide: blog/chicken-dinner-showcase.md
@@ -1114,7 +1115,9 @@ nav:
       - Green Guide: blog/green-showcase.md
       - Green Algae Guide: blog/green-algae-showcase.md
       - Grilled Meats Bbq Guide: blog/grilled-meats-bbq-showcase.md
+      - Gulab Jamun Rasgulla Guide: blog/gulab-jamun-rasgulla-showcase.md
       - Halal Wedding Overview Guide: blog/halal-wedding-overview-showcase.md
+      - Halwa Ice Cream Guide: blog/halwa-ice-cream-showcase.md
       - Healthy Cells Guide: blog/healthy-cells-showcase.md
       - Helix Guide: blog/helix-showcase.md
       - Hematology Guide: blog/hematology-showcase.md
@@ -1132,6 +1135,7 @@ nav:
       - Immune Guide: blog/immune-showcase.md
       - In Compost Guide: blog/in-compost-showcase.md
       - Indian Guide: blog/indian-showcase.md
+      - Indian Cocktails Guide: blog/indian-cocktails-showcase.md
       - Interactive Food Station Guide: blog/interactive-food-station-showcase.md
       - Intracellular Guide: blog/intracellular-showcase.md
       - Iron Deficieny Guide: blog/iron-deficieny-showcase.md
@@ -1176,6 +1180,7 @@ nav:
       - Kombucha Turmeric Ginger Guide: blog/kombucha-turmeric-ginger-showcase.md
       - Kombucha Vanilla Bean Guide: blog/kombucha-vanilla-bean-showcase.md
       - Large Event Guide: blog/large-event-showcase.md
+      - Lassi Jal Jeera Guide: blog/lassi-jal-jeera-showcase.md
       - Lavender Guide: blog/lavender-showcase.md
       - Lavender Dreamy Coating Guide: blog/lavender-dreamy-coating-showcase.md
       - Layer Cakes Guide: blog/layer-cakes-showcase.md
@@ -1193,6 +1198,7 @@ nav:
       - Light Refraction Blur Guide: blog/light-refraction-blur-showcase.md
       - Light Sunlight Glass Guide: blog/light-sunlight-glass-showcase.md
       - Live Cooking Guide: blog/live-cooking-showcase.md
+      - Live Tandoor Buffet Guide: blog/live-tandoor-buffet-showcase.md
       - Liver Cirrhosis Guide: blog/liver-cirrhosis-showcase.md
       - Long Island Guide: blog/long-island-showcase.md
       - Lotus Fluorescent Starbur St Guide: blog/lotus-fluorescent-starbur-st-showcase.md
@@ -1275,6 +1281,7 @@ nav:
       - Organisms Guide: blog/organisms-showcase.md
       - Pain Au Chocolat Guide: blog/pain-au-chocolat-showcase.md
       - Paloma Guide: blog/paloma-showcase.md
+      - Paneer Dal Dishes Guide: blog/paneer-dal-dishes-showcase.md
       - Paper Abstract Shapes Guide: blog/paper-abstract-shapes-showcase.md
       - Paper Cutout Design Guide: blog/paper-cutout-design-showcase.md
       - Paper Fold Texture Guide: blog/paper-fold-texture-showcase.md
@@ -1338,6 +1345,7 @@ nav:
       - Salad Bites Soups Guide: blog/salad-bites-soups-showcase.md
       - Salad Starters Guide: blog/salad-starters-showcase.md
       - Salmon Blinis Challah Guide: blog/salmon-blinis-challah-showcase.md
+      - Samosas Kebabs Guide: blog/samosas-kebabs-showcase.md
       - Samosas Pattis Guide: blog/samosas-pattis-showcase.md
       - Sand Desert Shadows Guide: blog/sand-desert-shadows-showcase.md
       - Sand Monochrome Guide: blog/sand-monochrome-showcase.md
@@ -1367,7 +1375,6 @@ nav:
       - Signature Cocktails Guide: blog/signature-cocktails-showcase.md
       - Single Celled Guide: blog/single-celled-showcase.md
       - Single Celled Organisms Guide: blog/single-celled-organisms-showcase.md
-      - Single-celled Guide: blog/single-celled-showcase.md
       - Skirts Guide: blog/skirts-showcase.md
       - Slushies Guide: blog/slushies-showcase.md
       - Slushy Blue Raspberry Guide: blog/slushy-blue-raspberry-showcase.md
@@ -1378,6 +1385,7 @@ nav:
       - Smoke Minimal Patterns Guide: blog/smoke-minimal-patterns-showcase.md
       - Smoke Soft Fog Guide: blog/smoke-soft-fog-showcase.md
       - Smoke Steam Clouds Guide: blog/smoke-steam-clouds-showcase.md
+      - Smoothie Fruit Juice Guide: blog/smoothie-fruit-juice-showcase.md
       - Smoothies Berry Blend Guide: blog/smoothies-berry-blend-showcase.md
       - Smoothies Mango Guide: blog/smoothies-mango-showcase.md
       - Smoothies Protein Guide: blog/smoothies-protein-showcase.md
@@ -1443,6 +1451,7 @@ nav:
       - Tetani Guide: blog/tetani-showcase.md
       - Thai Curry Guide: blog/thai-curry-showcase.md
       - Thai Noodle Soup Guide: blog/thai-noodle-soup-showcase.md
+      - Thali Banquet Tables Guide: blog/thali-banquet-tables-showcase.md
       - Theme Aligned Mains Guide: blog/theme-aligned-mains-showcase.md
       - Themed Dessert Table Guide: blog/themed-dessert-table-showcase.md
       - Themed Wedding Cake Guide: blog/themed-wedding-cake-showcase.md
@@ -1465,7 +1474,6 @@ nav:
       - Veg Pasta Risotto Guide: blog/veg-pasta-risotto-showcase.md
       - Veg Vegan Dish Guide: blog/veg-vegan-dish-showcase.md
       - Vegan Guide: blog/vegan-showcase.md
-      - Vegan & Vegetarian Guide: blog/vegan-vegetarian-showcase.md
       - Vegan Bake Guide: blog/vegan-bake-showcase.md
       - Vegetarian Dishes Guide: blog/vegetarian-dishes-showcase.md
       - Viruses Guide: blog/viruses-showcase.md
@@ -1486,11 +1494,13 @@ nav:
       - Wedding Cake Guide: blog/wedding-cake-showcase.md
       - Wedding Cakes Guide: blog/wedding-cakes-showcase.md
       - Wedding Dresses Guide: blog/wedding-dresses-showcase.md
+      - Wedding Indian Overview Guide: blog/wedding-indian-overview-showcase.md
       - Wedding Italian Overview Guide: blog/wedding-italian-overview-showcase.md
       - Wedding Kosher Overview Guide: blog/wedding-kosher-overview-showcase.md
       - Wedding Party Guide: blog/wedding-party-showcase.md
       - Wedding Regular Overview Guide: blog/wedding-regular-overview-showcase.md
       - Wedding Themed Overview Guide: blog/wedding-themed-overview-showcase.md
+      - Wedding Vegan Overview Guide: blog/wedding-vegan-overview-showcase.md
       - Whiskey Sour Guide: blog/whiskey-sour-showcase.md
       - White Russian Guide: blog/white-russian-showcase.md
       - Wine Champagne Guide: blog/wine-champagne-showcase.md

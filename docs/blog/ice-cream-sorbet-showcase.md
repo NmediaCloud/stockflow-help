@@ -15,32 +15,32 @@ description: "**Ice Cream Sorbet** assets are versatile visual tools for content
 
 **Ice Cream Sorbet** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Ice Cream Sorbet** collection — 49 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Ice Cream Sorbet** collection, 98 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 11 Ice cream sorbet 01
-![11 Ice cream sorbet 01](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/09_Wedding-kosher/Jpeg/20260516_00541_11_Ice-cream-sorbet_S_01_1280x1280_jpeg__preview.webp)
+### Variety of Colorful Ice Cream Flavors, Square Stock Image 1280x1280
+![Variety of Colorful Ice Cream Flavors, Square Stock Image 1280x1280](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/09_Wedding-kosher/Jpeg/20260516_00541_11_Ice-cream-sorbet_S_01_1280x1280_jpeg__preview.webp)
 
 variety of colorful ice cream flavors displayed in glass containers
 
-### 11 Ice cream sorbet 02
-![11 Ice cream sorbet 02](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/09_Wedding-kosher/Jpeg/20260516_00542_11_Ice-cream-sorbet_S_02_5760x5760_jpeg__preview.webp)
+### Colorful Assortment of Ice Cream Scoops in Glass Bowls, Square Stock Image 5760x5760
+![Colorful Assortment of Ice Cream Scoops in Glass Bowls, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/09_Wedding-kosher/Jpeg/20260516_00542_11_Ice-cream-sorbet_S_02_5760x5760_jpeg__preview.webp)
 
 colorful assortment of ice cream scoops in glass bowls
 
-### 11 Ice cream sorbet 03
-![11 Ice cream sorbet 03](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/09_Wedding-kosher/Jpeg/20260516_00543_11_Ice-cream-sorbet_S_03_5760x5760_jpeg__preview.webp)
+### Variety of Colorful Ice Cream Flavors Displayed in Metal Tubs, Square Stock Image 5760x5760
+![Variety of Colorful Ice Cream Flavors Displayed in Metal Tubs, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/09_Wedding-kosher/Jpeg/20260516_00543_11_Ice-cream-sorbet_S_03_5760x5760_jpeg__preview.webp)
 
 a variety of colorful ice cream flavors displayed in metal tubs
 
 ## Why Ice Cream Sorbet Visuals Are in Demand
 
-High-quality ice cream sorbet footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality ice cream sorbet footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **49 assets** in this collection are:
+All **98 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

@@ -15,32 +15,32 @@ description: "**Wedding Themed Overview** assets are versatile visual tools for 
 
 **Wedding Themed Overview** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Wedding Themed Overview** collection — 52 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Wedding Themed Overview** collection, 103 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 01 Wedding themed overview 01
-![01 Wedding themed overview 01](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/11_Wedding-themed/Jpeg/20260517_00001_01_Wedding-themed-overview_S_01_5760x5760_jpeg__preview.webp)
+### Wedding Themed Overview: Elegantly Set Dining Table with Gourmet Dishes, Square Stock Image 5760x5760
+![Wedding Themed Overview: Elegantly Set Dining Table with Gourmet Dishes, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/11_Wedding-themed/Jpeg/20260517_00001_01_Wedding-themed-overview_S_01_5760x5760_jpeg__preview.webp)
 
 elegantly set dining table with gourmet dishes and floral decorations
 
-### 01 Wedding themed overview 02
-![01 Wedding themed overview 02](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/11_Wedding-themed/Jpeg/20260517_00002_01_Wedding-themed-overview_S_02_5760x5760_jpeg__preview.webp)
+### Wedding Themed Overview: Outdoor Wedding Reception Setup with Rustic Decor, Square Stock Image 5760x5760
+![Wedding Themed Overview: Outdoor Wedding Reception Setup with Rustic Decor, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/11_Wedding-themed/Jpeg/20260517_00002_01_Wedding-themed-overview_S_02_5760x5760_jpeg__preview.webp)
 
 outdoor wedding reception setup with rustic decor and gourmet food
 
-### 01 Wedding themed overview 03
-![01 Wedding themed overview 03](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/11_Wedding-themed/Jpeg/20260517_00003_01_Wedding-themed-overview_S_03_5760x5760_jpeg__preview.webp)
+### Wedding Themed Overview: Elegantly Arranged Outdoor Dining Table, Square Stock Image 5760x5760
+![Wedding Themed Overview: Elegantly Arranged Outdoor Dining Table, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/11_Wedding-themed/Jpeg/20260517_00003_01_Wedding-themed-overview_S_03_5760x5760_jpeg__preview.webp)
 
 elegantly arranged outdoor dining table with gourmet dishes and floral centerpieces
 
 ## Why Wedding Themed Overview Visuals Are in Demand
 
-High-quality wedding themed overview footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality wedding themed overview footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **52 assets** in this collection are:
+All **103 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

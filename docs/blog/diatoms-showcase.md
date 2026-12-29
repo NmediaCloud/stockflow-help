@@ -1,6 +1,6 @@
 ---
 title: "How to Use Diatoms Footage in Creative Projects | Stockflow.media"
-description: "**Diatoms** visuals bring the invisible world to life — ideal for science communicators, educators, documentary makers, and digital designers."
+description: "**Diatoms** visuals bring the invisible world to life, ideal for science communicators, educators, documentary makers, and digital designers."
 ---
 
 # How to Use Diatoms Visuals in Your Creative Projects
@@ -13,34 +13,34 @@ description: "**Diatoms** visuals bring the invisible world to life — ideal fo
 
 ## Introduction
 
-**Diatoms** visuals bring the invisible world to life — ideal for science communicators, educators, documentary makers, and digital designers.
+**Diatoms** visuals bring the invisible world to life, ideal for science communicators, educators, documentary makers, and digital designers.
 
-This guide explores how to use the **Diatoms** collection — 17 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Diatoms** collection, 16 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 1 Micro 06 Algae 03 Diatoms 01 Copy
-![1 Micro 06 Algae 03 Diatoms 01 Copy](https://storage.googleapis.com/stockflow-previews/01_Micro/Jpeg/20260310_0517_01_Micro_06_Algae_03_Diatoms_W_01_Copy__Previews.webp)
+### Microscopic View of Diatoms, a Type of Microalgae, Wide 8K Stock Image
+![Microscopic View of Diatoms, a Type of Microalgae, Wide 8K Stock Image](https://storage.googleapis.com/stockflow-previews/01_Micro/Jpeg/20260310_0517_01_Micro_06_Algae_03_Diatoms_W_01_Copy__Previews.webp)
 
 Microscopic view of diatoms, a type of microalgae.
 
-### 2 Micro 06 Algae 03 Diatoms 01 Copy
-![2 Micro 06 Algae 03 Diatoms 01 Copy](https://storage.googleapis.com/stockflow-previews/01_Micro/Jpeg/20260310_0518_01_Micro_06_Algae_03_Diatoms_W_01_Copy_Previews.webp)
+### Microscopic View of Floating Diatoms, Square Stock Image 8192x8192
+![Microscopic View of Floating Diatoms, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/01_Micro/Jpeg/20260310_0518_01_Micro_06_Algae_03_Diatoms_W_01_Copy_Previews.webp)
 
 Microscopic view of floating diatoms with radiating silica shells in water.
 
-### 1 Micro 06 Algae 03 Diatoms
-![1 Micro 06 Algae 03 Diatoms](https://storage.googleapis.com/stockflow-previews/01_Micro/Jpeg/20260310_0519_01_Micro_06_Algae_03_Diatoms_W_02__Previews.webp)
+### Oval Diatoms (microalgae) with Intricate Silica Cell Walls, Vertical 8K Stock Image
+![Oval Diatoms (microalgae) with Intricate Silica Cell Walls, Vertical 8K Stock Image](https://storage.googleapis.com/stockflow-previews/01_Micro/Jpeg/20260310_0519_01_Micro_06_Algae_03_Diatoms_W_02__Previews.webp)
 
 Oval diatoms (microalgae) with intricate silica cell walls and internal golden-green chloroplasts.
 
 ## Why Diatoms Visuals Are in Demand
 
-High-quality diatoms footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality diatoms footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **17 assets** in this collection are:
+All **16 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

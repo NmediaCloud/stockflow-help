@@ -15,32 +15,32 @@ description: "**Wine Soft Drinks** assets are versatile visual tools for content
 
 **Wine Soft Drinks** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Wine Soft Drinks** collection — 48 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Wine Soft Drinks** collection, 96 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 02 Wine soft drinks 01
-![02 Wine soft drinks 01](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/10_Wedding-regular/Jpeg/20260517_00037_02_Wine-soft-drinks_S_01_5760x5760_jpeg__preview.webp)
+### Wine Soft Drinks: Variety of Colorful Cocktails and Drinks Arranged on a Table, Square Stock Image 5760x5760
+![Wine Soft Drinks: Variety of Colorful Cocktails and Drinks Arranged on a Table, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/10_Wedding-regular/Jpeg/20260517_00037_02_Wine-soft-drinks_S_01_5760x5760_jpeg__preview.webp)
 
 a variety of colorful cocktails and drinks arranged on a table
 
-### 02 Wine soft drinks 02
-![02 Wine soft drinks 02](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/10_Wedding-regular/Jpeg/20260517_00038_02_Wine-soft-drinks_S_02_5760x5760_jpeg__preview.webp)
+### Wine Soft Drinks: Beautifully Arranged Table with Various Cocktails, Square Stock Image 5760x5760
+![Wine Soft Drinks: Beautifully Arranged Table with Various Cocktails, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/10_Wedding-regular/Jpeg/20260517_00038_02_Wine-soft-drinks_S_02_5760x5760_jpeg__preview.webp)
 
 a beautifully arranged table with various cocktails and wine glasses at a festive event
 
-### 02 Wine soft drinks 03
-![02 Wine soft drinks 03](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/10_Wedding-regular/Jpeg/20260517_00039_02_Wine-soft-drinks_S_03_5760x5760_jpeg__preview.webp)
+### Wine Soft Drinks: Variety of Cocktails and Wines on a Bar Counter, Square Stock Image 5760x5760
+![Wine Soft Drinks: Variety of Cocktails and Wines on a Bar Counter, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/10_Wedding-regular/Jpeg/20260517_00039_02_Wine-soft-drinks_S_03_5760x5760_jpeg__preview.webp)
 
 variety of cocktails and wines on a bar counter with festive lighting
 
 ## Why Wine Soft Drinks Visuals Are in Demand
 
-High-quality wine soft drinks footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality wine soft drinks footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **48 assets** in this collection are:
+All **96 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

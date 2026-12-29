@@ -15,32 +15,32 @@ description: "**Live Cooking** assets are versatile visual tools for content cre
 
 **Live Cooking** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Live Cooking** collection — 36 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Live Cooking** collection, 71 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 04 Live cooking 01
-![04 Live cooking 01](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/01_Catering_Style/Jpeg/20260515_00107_04_Live-cooking_S_01_5760x5760_jpeg__preview.webp)
+### Live Cooking: Chef Cooking with Flames in a Modern Restaurant Setting, Square Stock Image 5760x5760
+![Live Cooking: Chef Cooking with Flames in a Modern Restaurant Setting, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/01_Catering_Style/Jpeg/20260515_00107_04_Live-cooking_S_01_5760x5760_jpeg__preview.webp)
 
 chef cooking with flames in a modern restaurant setting
 
-### 04 Live cooking 02
-![04 Live cooking 02](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/01_Catering_Style/Jpeg/20260515_00108_04_Live-cooking_S_02_5760x5760_jpeg__preview.webp)
+### Live Cooking: Chef Cooking with Flames in a Busy Restaurant Kitchen, Square Stock Image 5760x5760
+![Live Cooking: Chef Cooking with Flames in a Busy Restaurant Kitchen, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/01_Catering_Style/Jpeg/20260515_00108_04_Live-cooking_S_02_5760x5760_jpeg__preview.webp)
 
 chef cooking with flames in a busy restaurant kitchen
 
-### 04 Live cooking 03
-![04 Live cooking 03](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/01_Catering_Style/Jpeg/20260515_00109_04_Live-cooking_S_03_5760x5760_jpeg__preview.webp)
+### Live Cooking: Chef Cooking with Flames in a Busy Restaurant Kitchen, Action, Square Stock Image 5760x5760
+![Live Cooking: Chef Cooking with Flames in a Busy Restaurant Kitchen, Action, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/01_Catering_Style/Jpeg/20260515_00109_04_Live-cooking_S_03_5760x5760_jpeg__preview.webp)
 
 chef cooking with flames in a busy restaurant kitchen
 
 ## Why Live Cooking Visuals Are in Demand
 
-High-quality live cooking footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality live cooking footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **36 assets** in this collection are:
+All **71 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

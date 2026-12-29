@@ -15,32 +15,32 @@ description: "**Custom Cocktails** assets are versatile visual tools for content
 
 **Custom Cocktails** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Custom Cocktails** collection — 40 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Custom Cocktails** collection, 79 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 03 Custom cocktails 01
-![03 Custom cocktails 01](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/11_Wedding-themed/Jpeg/20260517_00077_03_Custom-cocktails_S_01_5760x5760_jpeg__preview.webp)
+### Custom Cocktails: Assorted Gourmet Appetizers, Square Stock Image 5760x5760
+![Custom Cocktails: Assorted Gourmet Appetizers, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/11_Wedding-themed/Jpeg/20260517_00077_03_Custom-cocktails_S_01_5760x5760_jpeg__preview.webp)
 
 assorted gourmet appetizers served on a decorative platter with ambient lighting
 
-### 03 Custom cocktails 02
-![03 Custom cocktails 02](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/11_Wedding-themed/Jpeg/20260517_00078_03_Custom-cocktails_S_02_5760x5760_jpeg__preview.webp)
+### Custom Cocktails: Beautifully Arranged Platter of Gourmet Appetizers, Square Stock Image 5760x5760
+![Custom Cocktails: Beautifully Arranged Platter of Gourmet Appetizers, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/11_Wedding-themed/Jpeg/20260517_00078_03_Custom-cocktails_S_02_5760x5760_jpeg__preview.webp)
 
 a beautifully arranged platter of gourmet appetizers on a wooden table
 
-### 03 Custom cocktails 03
-![03 Custom cocktails 03](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/11_Wedding-themed/Jpeg/20260517_00079_03_Custom-cocktails_S_03_5760x5760_jpeg__preview.webp)
+### Custom Cocktails: Beautifully Arranged Buffet Table with Various Dishes, Square Stock Image 5760x5760
+![Custom Cocktails: Beautifully Arranged Buffet Table with Various Dishes, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/11_Wedding-themed/Jpeg/20260517_00079_03_Custom-cocktails_S_03_5760x5760_jpeg__preview.webp)
 
 a beautifully arranged buffet table with various dishes and floral decorations
 
 ## Why Custom Cocktails Visuals Are in Demand
 
-High-quality custom cocktails footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality custom cocktails footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **40 assets** in this collection are:
+All **79 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

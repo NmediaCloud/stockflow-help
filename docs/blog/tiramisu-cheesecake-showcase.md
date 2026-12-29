@@ -15,32 +15,32 @@ description: "**Tiramisu Cheesecake** assets are versatile visual tools for cont
 
 **Tiramisu Cheesecake** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Tiramisu Cheesecake** collection — 23 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Tiramisu Cheesecake** collection, 46 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 07 Tiramisu cheesecake 01
-![07 Tiramisu cheesecake 01](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00179_07_Tiramisu-cheesecake_S_01_5760x5760_jpeg__preview.webp)
+### Assorted Desserts Including Tiramisu and Cheesecake, Square Stock Image 5760x5760
+![Assorted Desserts Including Tiramisu and Cheesecake, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00179_07_Tiramisu-cheesecake_S_01_5760x5760_jpeg__preview.webp)
 
 assorted desserts including tiramisu and cheesecake on a dark table
 
-### 07 Tiramisu cheesecake 02
-![07 Tiramisu cheesecake 02](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00180_07_Tiramisu-cheesecake_S_02_5760x5760_jpeg__preview.webp)
+### Variety of Cheesecakes and Tiramisu on a Dark Background, Square Stock Image 5760x5760
+![Variety of Cheesecakes and Tiramisu on a Dark Background, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00180_07_Tiramisu-cheesecake_S_02_5760x5760_jpeg__preview.webp)
 
 a variety of cheesecakes and tiramisu on a dark background
 
-### 07 Tiramisu cheesecake 04
-![07 Tiramisu cheesecake 04](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00181_07_Tiramisu-cheesecake_S_04_1024x1024_png__preview.webp)
+### Tiramisu Cheesecake: Assorted Desserts Displayed on Dark Plates, Square Stock Image 1024x1024
+![Tiramisu Cheesecake: Assorted Desserts Displayed on Dark Plates, Square Stock Image 1024x1024](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00181_07_Tiramisu-cheesecake_S_04_1024x1024_png__preview.webp)
 
 assorted desserts displayed on dark plates with a textured background
 
 ## Why Tiramisu Cheesecake Visuals Are in Demand
 
-High-quality tiramisu cheesecake footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality tiramisu cheesecake footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **23 assets** in this collection are:
+All **46 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

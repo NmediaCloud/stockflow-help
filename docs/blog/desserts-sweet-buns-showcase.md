@@ -15,32 +15,32 @@ description: "**Desserts Sweet Buns** assets are versatile visual tools for cont
 
 **Desserts Sweet Buns** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Desserts Sweet Buns** collection — 64 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Desserts Sweet Buns** collection, 191 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 04 Desserts sweet buns 01
-![04 Desserts sweet buns 01](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/04_Wedding-chinese/Jpeg/20260515_00169_04_Desserts-sweet-buns_S_01_5760x5760_jpeg__preview.webp)
+### Desserts Sweet Buns: Decorative Platter of Assorted Pastries and Tarts, Square Stock Image 5760x5760
+![Desserts Sweet Buns: Decorative Platter of Assorted Pastries and Tarts, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/04_Wedding-chinese/Jpeg/20260515_00169_04_Desserts-sweet-buns_S_01_5760x5760_jpeg__preview.webp)
 
 a decorative platter of assorted pastries and tarts surrounded by flowers
 
-### 04 Desserts sweet buns 02
-![04 Desserts sweet buns 02](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/04_Wedding-chinese/Jpeg/20260515_00170_04_Desserts-sweet-buns_S_02_5760x5760_jpeg__preview.webp)
+### Desserts Sweet Buns: Plate of Assorted Baked Pastries with Floral Decorations, Square Stock Image 5760x5760
+![Desserts Sweet Buns: Plate of Assorted Baked Pastries with Floral Decorations, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/04_Wedding-chinese/Jpeg/20260515_00170_04_Desserts-sweet-buns_S_02_5760x5760_jpeg__preview.webp)
 
 a plate of assorted baked pastries with floral decorations and tea set
 
-### 04 Desserts sweet buns 03
-![04 Desserts sweet buns 03](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/04_Wedding-chinese/Jpeg/20260515_00171_04_Desserts-sweet-buns_S_03_5760x5760_jpeg__preview.webp)
+### Desserts Sweet Buns: Beautifully Arranged Platter of Assorted Pastries and Desserts, Square Stock Image 5760x5760
+![Desserts Sweet Buns: Beautifully Arranged Platter of Assorted Pastries and Desserts, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/04_Wedding-chinese/Jpeg/20260515_00171_04_Desserts-sweet-buns_S_03_5760x5760_jpeg__preview.webp)
 
 a beautifully arranged platter of assorted pastries and desserts
 
 ## Why Desserts Sweet Buns Visuals Are in Demand
 
-High-quality desserts sweet buns footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality desserts sweet buns footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **64 assets** in this collection are:
+All **191 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

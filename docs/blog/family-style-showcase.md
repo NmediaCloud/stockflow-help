@@ -15,32 +15,32 @@ description: "**Family Style** assets are versatile visual tools for content cre
 
 **Family Style** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Family Style** collection — 49 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Family Style** collection, 76 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 05 Family Style 01
-![05 Family Style 01](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/02_Restaurants/Jpeg/20260511_00069_05_Family-Style_S_01_5760x5760_jpeg__preview.webp)
+### Family Style: Cozy Restaurant Interior with Wooden Tables and Various Dishes, Square Stock Image 5760x5760
+![Family Style: Cozy Restaurant Interior with Wooden Tables and Various Dishes, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/02_Restaurants/Jpeg/20260511_00069_05_Family-Style_S_01_5760x5760_jpeg__preview.webp)
 
 cozy restaurant interior with wooden tables and various dishes
 
-### 05 Family Style 02
-![05 Family Style 02](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/02_Restaurants/Jpeg/20260511_00070_05_Family-Style_S_02_5760x5760_jpeg__preview.webp)
+### Family Style: Rustic Dining Table Set with Various Dishes and Drinks, Square Stock Image 5760x5760
+![Family Style: Rustic Dining Table Set with Various Dishes and Drinks, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/02_Restaurants/Jpeg/20260511_00070_05_Family-Style_S_02_5760x5760_jpeg__preview.webp)
 
 rustic dining table set with various dishes and drinks in a cozy setting
 
-### 05 Family Style 04
-![05 Family Style 04](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/02_Restaurants/Jpeg/20260511_00071_05_Family-Style_S_04_5760x5760_jpeg__preview.webp)
+### Family Style: Beautifully Arranged Dining Table with Various Dishes, Square Stock Image 5760x5760
+![Family Style: Beautifully Arranged Dining Table with Various Dishes, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/02_Restaurants/Jpeg/20260511_00071_05_Family-Style_S_04_5760x5760_jpeg__preview.webp)
 
 a beautifully arranged dining table with various dishes in a cozy restaurant setting
 
 ## Why Family Style Visuals Are in Demand
 
-High-quality family style footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality family style footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **49 assets** in this collection are:
+All **76 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

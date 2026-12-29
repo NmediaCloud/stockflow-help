@@ -15,32 +15,32 @@ description: "**Color Coded Starters** assets are versatile visual tools for con
 
 **Color Coded Starters** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Color Coded Starters** collection — 24 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Color Coded Starters** collection, 47 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 05 Color coded starters 01
-![05 Color coded starters 01](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/11_Wedding-themed/Jpeg/20260517_00141_05_Color-coded-starters_S_01_5760x5760_jpeg__preview.webp)
+### Color Coded Starters: Waiter Serving Elegant Hors D'oeuvres on Decorative Plates, Square Stock Image 5760x5760
+![Color Coded Starters: Waiter Serving Elegant Hors D'oeuvres on Decorative Plates, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/11_Wedding-themed/Jpeg/20260517_00141_05_Color-coded-starters_S_01_5760x5760_jpeg__preview.webp)
 
 a waiter serving elegant hors d'oeuvres on decorative plates
 
-### 05 Color coded starters 02
-![05 Color coded starters 02](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/11_Wedding-themed/Jpeg/20260517_00142_05_Color-coded-starters_S_02_5760x5760_jpeg__preview.webp)
+### Color Coded Starters: Waiter Holding a Tray of Gourmet Appetizers, Square Stock Image 5760x5760
+![Color Coded Starters: Waiter Holding a Tray of Gourmet Appetizers, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/11_Wedding-themed/Jpeg/20260517_00142_05_Color-coded-starters_S_02_5760x5760_jpeg__preview.webp)
 
 a waiter holding a tray of gourmet appetizers at an outdoor event
 
-### 05 Color coded starters 03
-![05 Color coded starters 03](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/11_Wedding-themed/Jpeg/20260517_00143_05_Color-coded-starters_S_03_5760x5760_jpeg__preview.webp)
+### Color Coded Starters: Waiter Presenting an Elegant Platter of Gourmet Appetizers, Square Stock Image 5760x5760
+![Color Coded Starters: Waiter Presenting an Elegant Platter of Gourmet Appetizers, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/11_Wedding-themed/Jpeg/20260517_00143_05_Color-coded-starters_S_03_5760x5760_jpeg__preview.webp)
 
 a waiter presenting an elegant platter of gourmet appetizers at a formal event
 
 ## Why Color Coded Starters Visuals Are in Demand
 
-High-quality color coded starters footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality color coded starters footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **24 assets** in this collection are:
+All **47 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

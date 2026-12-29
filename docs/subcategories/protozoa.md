@@ -1,6 +1,6 @@
 ---
 title: "Protozoa Stock Footage and Images | Stockflow.media"
-description: "Browse 68 professional 4K/8K Protozoa assets from the Microscopic library — royalty-free footage and images for creators, educators, and designers."
+description: "Browse 68 professional Protozoa assets from the Microscopic library: royalty-free footage and images for creators, educators, and designers."
 ---
 
 # Protozoa
@@ -11,4 +11,4 @@ description: "Browse 68 professional 4K/8K Protozoa assets from the Microscopic 
 
 Explore the **1 collections** in this subcategory:
 
-* **[Protozoa](../collections/protozoa.md)** — 68 assets
+* **[Protozoa](../collections/protozoa.md)**: 68 assets

@@ -1,6 +1,6 @@
 ---
 title: "How to Use Coffee Pumpkin Spice Footage in Creative Projects | Stockflow.media"
-description: "**Coffee Pumpkin Spice** footage captures food at its most cinematic — ideal for restaurant brands, food bloggers, delivery apps, and culinary content creators."
+description: "**Coffee Pumpkin Spice** footage captures food at its most cinematic, ideal for restaurant brands, food bloggers, delivery apps, and culinary content creators."
 ---
 
 # How to Use Coffee Pumpkin Spice Visuals in Your Creative Projects
@@ -13,34 +13,34 @@ description: "**Coffee Pumpkin Spice** footage captures food at its most cinemat
 
 ## Introduction
 
-**Coffee Pumpkin Spice** footage captures food at its most cinematic — ideal for restaurant brands, food bloggers, delivery apps, and culinary content creators.
+**Coffee Pumpkin Spice** footage captures food at its most cinematic, ideal for restaurant brands, food bloggers, delivery apps, and culinary content creators.
 
-This guide explores how to use the **Coffee Pumpkin Spice** collection — 36 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Coffee Pumpkin Spice** collection, 71 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 18 Coffee pumpkin spice 01
-![18 Coffee pumpkin spice 01](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/06_Beverages_Regular/Jpeg/20260514_00436_18_Coffee-pumpkin-spice_S_01_5760x5760_jpeg__preview.webp)
+### Cozy Cup of Pumpkin Spice Latte Topped with Whipped Cream, Square Stock Image 5760x5760
+![Cozy Cup of Pumpkin Spice Latte Topped with Whipped Cream, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/06_Beverages_Regular/Jpeg/20260514_00436_18_Coffee-pumpkin-spice_S_01_5760x5760_jpeg__preview.webp)
 
 a cozy cup of pumpkin spice latte topped with whipped cream and cinnamon
 
-### 18 Coffee pumpkin spice 02
-![18 Coffee pumpkin spice 02](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/06_Beverages_Regular/Jpeg/20260514_00437_18_Coffee-pumpkin-spice_S_02_5760x5760_jpeg__preview.webp)
+### Coffee Pumpkin Spice: Cozy Cup of Whipped Cream Topped Hot Beverage, Square Stock Image 5760x5760
+![Coffee Pumpkin Spice: Cozy Cup of Whipped Cream Topped Hot Beverage, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/06_Beverages_Regular/Jpeg/20260514_00437_18_Coffee-pumpkin-spice_S_02_5760x5760_jpeg__preview.webp)
 
 a cozy cup of whipped cream topped hot beverage with autumn decorations
 
-### 18 Coffee pumpkin spice 03
-![18 Coffee pumpkin spice 03](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/06_Beverages_Regular/Jpeg/20260514_00438_18_Coffee-pumpkin-spice_S_03_5760x5760_jpeg__preview.webp)
+### Coffee Pumpkin Spice: Warm Cup of Coffee Topped with Whipped Cream and Cinnamon, Square Stock Image 5760x5760
+![Coffee Pumpkin Spice: Warm Cup of Coffee Topped with Whipped Cream and Cinnamon, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/06_Beverages_Regular/Jpeg/20260514_00438_18_Coffee-pumpkin-spice_S_03_5760x5760_jpeg__preview.webp)
 
 a warm cup of coffee topped with whipped cream and cinnamon in autumn setting
 
 ## Why Coffee Pumpkin Spice Visuals Are in Demand
 
-High-quality coffee pumpkin spice footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality coffee pumpkin spice footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **36 assets** in this collection are:
+All **71 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

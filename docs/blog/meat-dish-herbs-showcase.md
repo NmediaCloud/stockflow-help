@@ -15,32 +15,32 @@ description: "**Meat Dish Herbs** assets are versatile visual tools for content 
 
 **Meat Dish Herbs** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Meat Dish Herbs** collection — 92 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Meat Dish Herbs** collection, 184 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 07 Meat dish herbs 01
-![07 Meat dish herbs 01](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/08_Wedding-italian/Jpeg/20260515_00281_07_Meat-dish-herbs_S_01_5760x5760_jpeg__preview.webp)
+### Variety of Gourmet Dishes Served on White Plates with Fresh Herbs, Square Stock Image 5760x5760
+![Variety of Gourmet Dishes Served on White Plates with Fresh Herbs, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/08_Wedding-italian/Jpeg/20260515_00281_07_Meat-dish-herbs_S_01_5760x5760_jpeg__preview.webp)
 
 variety of gourmet dishes served on white plates with fresh herbs
 
-### 07 Meat dish herbs 02
-![07 Meat dish herbs 02](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/08_Wedding-italian/Jpeg/20260515_00282_07_Meat-dish-herbs_S_02_5760x5760_jpeg__preview.webp)
+### Meat Dish Herbs: Variety of Gourmet Dishes Served on Elegant Plates, Square Stock Image 5760x5760
+![Meat Dish Herbs: Variety of Gourmet Dishes Served on Elegant Plates, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/08_Wedding-italian/Jpeg/20260515_00282_07_Meat-dish-herbs_S_02_5760x5760_jpeg__preview.webp)
 
 variety of gourmet dishes served on elegant plates with fresh ingredients
 
-### 07 Meat dish herbs 03
-![07 Meat dish herbs 03](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/08_Wedding-italian/Jpeg/20260515_00283_07_Meat-dish-herbs_S_03_5760x5760_jpeg__preview.webp)
+### Variety of Gourmet Dishes Including Salmon, Shrimp, and Meats, Square Stock Image 5760x5760
+![Variety of Gourmet Dishes Including Salmon, Shrimp, and Meats, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/08_Wedding-italian/Jpeg/20260515_00283_07_Meat-dish-herbs_S_03_5760x5760_jpeg__preview.webp)
 
 a variety of gourmet dishes including salmon, shrimp, and meats on a banquet table
 
 ## Why Meat Dish Herbs Visuals Are in Demand
 
-High-quality meat dish herbs footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality meat dish herbs footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **92 assets** in this collection are:
+All **184 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

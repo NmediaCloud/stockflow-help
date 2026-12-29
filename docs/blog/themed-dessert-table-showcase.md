@@ -15,32 +15,32 @@ description: "**Themed Dessert Table** assets are versatile visual tools for con
 
 **Themed Dessert Table** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Themed Dessert Table** collection — 24 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Themed Dessert Table** collection, 48 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 12 Themed dessert table 01
-![12 Themed dessert table 01](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/11_Wedding-themed/Jpeg/20260517_00313_12_Themed-dessert-table_S_01_5760x5760_jpeg__preview.webp)
+### Beautifully Arranged Dessert Table with Macarons, Square Stock Image 5760x5760
+![Beautifully Arranged Dessert Table with Macarons, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/11_Wedding-themed/Jpeg/20260517_00313_12_Themed-dessert-table_S_01_5760x5760_jpeg__preview.webp)
 
 a beautifully arranged dessert table with macarons and floral decorations
 
-### 12 Themed dessert table 02
-![12 Themed dessert table 02](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/11_Wedding-themed/Jpeg/20260517_00314_12_Themed-dessert-table_S_02_5760x5760_jpeg__preview.webp)
+### Beautifully Arranged Dessert Table with Various Pastries, Square Stock Image 5760x5760
+![Beautifully Arranged Dessert Table with Various Pastries, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/11_Wedding-themed/Jpeg/20260517_00314_12_Themed-dessert-table_S_02_5760x5760_jpeg__preview.webp)
 
 a beautifully arranged dessert table with various pastries and floral decorations
 
-### 12 Themed dessert table 03
-![12 Themed dessert table 03](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/11_Wedding-themed/Jpeg/20260517_00315_12_Themed-dessert-table_S_03_5760x5760_jpeg__preview.webp)
+### Beautifully Arranged Dessert Table with Colorful Pastries, Square Stock Image 5760x5760
+![Beautifully Arranged Dessert Table with Colorful Pastries, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/11_Wedding-themed/Jpeg/20260517_00315_12_Themed-dessert-table_S_03_5760x5760_jpeg__preview.webp)
 
 a beautifully arranged dessert table with colorful pastries and floral decorations
 
 ## Why Themed Dessert Table Visuals Are in Demand
 
-High-quality themed dessert table footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality themed dessert table footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **24 assets** in this collection are:
+All **48 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

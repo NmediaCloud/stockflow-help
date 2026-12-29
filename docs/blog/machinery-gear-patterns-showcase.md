@@ -15,32 +15,32 @@ description: "**Machinery Gear Patterns** assets are versatile visual tools for 
 
 **Machinery Gear Patterns** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Machinery Gear Patterns** collection — 22 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Machinery Gear Patterns** collection, 44 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 10 Machinery Gear patterns 01
-![10 Machinery Gear patterns 01](https://storage.googleapis.com/stockflow-previews/02_BG_Background/02_Abstract_Industrial/Jpeg/20260621_00686_10_Machinery_Gear_patterns_S_01_8192x8192_jpeg__preview.webp)
+### Silhouette of Industrial Machinery with Gears, Square Stock Image 8192x8192
+![Silhouette of Industrial Machinery with Gears, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/02_BG_Background/02_Abstract_Industrial/Jpeg/20260621_00686_10_Machinery_Gear_patterns_S_01_8192x8192_jpeg__preview.webp)
 
 silhouette of industrial machinery with gears against a soft background
 
-### 10 Machinery Gear patterns 02
-![10 Machinery Gear patterns 02](https://storage.googleapis.com/stockflow-previews/02_BG_Background/02_Abstract_Industrial/Jpeg/20260621_00687_10_Machinery_Gear_patterns_S_02_8192x8192_jpeg__preview.webp)
+### Machinery Gear Patterns: Abstract Gears and Cogs Design with Muted Colors and Textures, Square Stock Image 8192x8192
+![Machinery Gear Patterns: Abstract Gears and Cogs Design with Muted Colors and Textures, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/02_BG_Background/02_Abstract_Industrial/Jpeg/20260621_00687_10_Machinery_Gear_patterns_S_02_8192x8192_jpeg__preview.webp)
 
 abstract gears and cogs design with muted colors and textures
 
-### 10 Machinery Gear patterns 03
-![10 Machinery Gear patterns 03](https://storage.googleapis.com/stockflow-previews/02_BG_Background/02_Abstract_Industrial/Jpeg/20260621_00688_10_Machinery_Gear_patterns_S_03_8192x8192_jpeg__preview.webp)
+### Machinery Gear Patterns: Abstract Composition of Overlapping Gears in Muted Colors, Square Stock Image 8192x8192
+![Machinery Gear Patterns: Abstract Composition of Overlapping Gears in Muted Colors, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/02_BG_Background/02_Abstract_Industrial/Jpeg/20260621_00688_10_Machinery_Gear_patterns_S_03_8192x8192_jpeg__preview.webp)
 
 abstract composition of overlapping gears in muted colors
 
 ## Why Machinery Gear Patterns Visuals Are in Demand
 
-High-quality machinery gear patterns footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality machinery gear patterns footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **22 assets** in this collection are:
+All **44 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

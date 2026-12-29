@@ -15,32 +15,32 @@ description: "**Cupcakes Pastries** assets are versatile visual tools for conten
 
 **Cupcakes Pastries** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Cupcakes Pastries** collection — 23 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Cupcakes Pastries** collection, 46 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 05 Cupcakes pastries 01
-![05 Cupcakes pastries 01](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00132_05_Cupcakes-pastries_S_01_5760x5760_jpeg__preview.webp)
+### Cupcakes Pastries: Beautifully Arranged Display of Assorted Cupcakes, Square Stock Image 5760x5760
+![Cupcakes Pastries: Beautifully Arranged Display of Assorted Cupcakes, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00132_05_Cupcakes-pastries_S_01_5760x5760_jpeg__preview.webp)
 
 a beautifully arranged display of assorted cupcakes on elegant stands
 
-### 05 Cupcakes pastries 02
-![05 Cupcakes pastries 02](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00133_05_Cupcakes-pastries_S_02_5760x5760_jpeg__preview.webp)
+### Cupcakes Pastries: Variety of Beautifully Decorated Cupcakes Displayed on a Table, Square Stock Image 5760x5760
+![Cupcakes Pastries: Variety of Beautifully Decorated Cupcakes Displayed on a Table, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00133_05_Cupcakes-pastries_S_02_5760x5760_jpeg__preview.webp)
 
 a variety of beautifully decorated cupcakes displayed on a table
 
-### 05 Cupcakes pastries 03
-![05 Cupcakes pastries 03](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00134_05_Cupcakes-pastries_S_03_5760x5760_jpeg__preview.webp)
+### Cupcakes Pastries: Tiered Display of Assorted Cupcakes in Pastel Colors, Square Stock Image 5760x5760
+![Cupcakes Pastries: Tiered Display of Assorted Cupcakes in Pastel Colors, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/02_Catering_Menu/Jpeg/20260515_00134_05_Cupcakes-pastries_S_03_5760x5760_jpeg__preview.webp)
 
 a tiered display of assorted cupcakes in pastel colors
 
 ## Why Cupcakes Pastries Visuals Are in Demand
 
-High-quality cupcakes pastries footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality cupcakes pastries footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **23 assets** in this collection are:
+All **46 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

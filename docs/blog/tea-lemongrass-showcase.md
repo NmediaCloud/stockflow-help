@@ -1,6 +1,6 @@
 ---
 title: "How to Use Tea Lemongrass Footage in Creative Projects | Stockflow.media"
-description: "**Tea Lemongrass** footage captures food at its most cinematic — ideal for restaurant brands, food bloggers, delivery apps, and culinary content creators."
+description: "**Tea Lemongrass** footage captures food at its most cinematic, ideal for restaurant brands, food bloggers, delivery apps, and culinary content creators."
 ---
 
 # How to Use Tea Lemongrass Visuals in Your Creative Projects
@@ -13,34 +13,34 @@ description: "**Tea Lemongrass** footage captures food at its most cinematic —
 
 ## Introduction
 
-**Tea Lemongrass** footage captures food at its most cinematic — ideal for restaurant brands, food bloggers, delivery apps, and culinary content creators.
+**Tea Lemongrass** footage captures food at its most cinematic, ideal for restaurant brands, food bloggers, delivery apps, and culinary content creators.
 
-This guide explores how to use the **Tea Lemongrass** collection — 36 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Tea Lemongrass** collection, 72 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 36 Tea lemongrass 01
-![36 Tea lemongrass 01](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/06_Beverages_Regular/Jpeg/20260514_00905_36_Tea-lemongrass_S_01_5760x5760_jpeg__preview.webp)
+### Glass Teapot and Cup Filled with Lemongrass Tea on a Wooden Table, Square Stock Image 5760x5760
+![Glass Teapot and Cup Filled with Lemongrass Tea on a Wooden Table, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/06_Beverages_Regular/Jpeg/20260514_00905_36_Tea-lemongrass_S_01_5760x5760_jpeg__preview.webp)
 
 a glass teapot and cup filled with lemongrass tea on a wooden table
 
-### 36 Tea lemongrass 02
-![36 Tea lemongrass 02](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/06_Beverages_Regular/Jpeg/20260514_00906_36_Tea-lemongrass_S_02_5760x5760_jpeg__preview.webp)
+### Glass Teapot with Lemongrass and a Cup of Herbal Tea, Square Stock Image 5760x5760
+![Glass Teapot with Lemongrass and a Cup of Herbal Tea, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/06_Beverages_Regular/Jpeg/20260514_00906_36_Tea-lemongrass_S_02_5760x5760_jpeg__preview.webp)
 
 glass teapot with lemongrass and a cup of herbal tea on a wooden table
 
-### 36 Tea lemongrass 03
-![36 Tea lemongrass 03](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/06_Beverages_Regular/Jpeg/20260514_00907_36_Tea-lemongrass_S_03_5760x5760_jpeg__preview.webp)
+### Glass Teapot with Lemongrass and a Cup of Green Tea, Square Stock Image 5760x5760
+![Glass Teapot with Lemongrass and a Cup of Green Tea, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/03_FnB_Catering_Events/06_Beverages_Regular/Jpeg/20260514_00907_36_Tea-lemongrass_S_03_5760x5760_jpeg__preview.webp)
 
 a glass teapot with lemongrass and a cup of green tea on a wooden table
 
 ## Why Tea Lemongrass Visuals Are in Demand
 
-High-quality tea lemongrass footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality tea lemongrass footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **36 assets** in this collection are:
+All **72 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

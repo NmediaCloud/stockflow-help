@@ -32,6 +32,7 @@ def progress(label, current, total, start_time=None):
 # Configuration
 SHEET_URL = "https://docs.google.com/spreadsheets/d/12eyXAI9-hT0TFSx2HhVDUWHXo4X9QVT-vSPmGQBx6c8/export?format=csv&gid=65282458"
 STOCKFLOW_BASE = "https://stockflow.media/"
+SHOP_ASSETS_URL = STOCKFLOW_BASE + "data/assets.json"
 HELP_BASE = "https://help.stockflow.media/"
 # Google image-license structured data: license = page describing the terms,
 # copyrightNotice = who holds the rights (kept identical to the IPTC embedded
@@ -49,6 +50,35 @@ YOUTUBE_TEMPLATE_FILE = (SCRIPT_DIR / "../templates/youtube_embed.md").resolve()
 def public_url(url):
     """storage.cloud.google.com asks visitors for a Google login; storage.googleapis.com is public."""
     return (url or "").strip().replace("https://storage.cloud.google.com/", "https://storage.googleapis.com/").replace(" ", "%20")
+
+def load_shop_assets():
+    """{File_ID: shop entry}. The shop has readable titles and still pictures; the Sheet Title is a file name.
+    Runs before anything is deleted: when the shop cannot be read, the sync stops and no page changes."""
+    req = urllib.request.Request(SHOP_ASSETS_URL, headers={'User-Agent': 'Mozilla/5.0'})
+    data = json.loads(urllib.request.urlopen(req, timeout=120).read().decode('utf-8'))
+    shop = {a["id"]: a for a in data if a.get("seo_title")}
+    if len(shop) < 1000:
+        raise RuntimeError(f"Only {len(shop)} titles found at {SHOP_ASSETS_URL}. Nothing was changed.")
+    return shop
+
+
+def readable_title(item, shop):
+    """Shop title. A file that is not in the shop yet: the start of its description, then the Sheet title."""
+    a = shop.get((item.get("File_ID") or "").strip())
+    if a:
+        return a["seo_title"]
+    desc = " ".join((item.get("Description") or "").split())
+    if desc:
+        if len(desc) > 80:
+            desc = desc[:80].rsplit(" ", 1)[0].rstrip(" ,.;:")
+        return desc[:1].upper() + desc[1:]
+    return (item.get("Title") or "Untitled").strip()
+
+
+def undash(text):
+    """No long dashes in published text."""
+    return re.sub(r"[ \t]*\u2014[ \t]*", ", ", text)
+
 
 def sanitize_slug(text):
     slug = text.lower()
@@ -222,8 +252,13 @@ def main():
     current_data = [row for row in reader if row.get("File_ID") and row.get("File_ID").strip()]
     print(f"Full sync: {len(current_data)} items")
 
+    shop = load_shop_assets()
+    known = sum(1 for r in current_data if r["File_ID"].strip() in shop)
+    print(f"Readable titles from the shop: {known} of {len(current_data)}")
+
     hierarchy = {}
     sub_groups = {}
+    page_names = {}
     
     montages = {}
     if MONTAGES_FILE.exists():
@@ -254,7 +289,8 @@ def main():
                             for w in s.split())
         cat = _canon(cat)
         cat_sub = _canon(cat_sub)
-        sub_name = _canon(sub_name)
+        # "Single Celled" and "Single-celled" share one address: one page with the files of both
+        sub_name = page_names.setdefault(sanitize_slug(sub_name), _canon(sub_name))
             
         if cat not in hierarchy:
             hierarchy[cat] = {}
@@ -331,7 +367,7 @@ def main():
             total_sub_assets = sum(len(sub_groups.get(s, [])) for s in subs)
             subcat_md  = f"---\n"
             subcat_md += f"title: \"{cat_sub_name} Stock Footage and Images | Stockflow.media\"\n"
-            subcat_md += f"description: \"Browse {total_sub_assets} professional 4K/8K {cat_sub_name} assets from the {cat_name} library — royalty-free footage and images for creators, educators, and designers.\"\n"
+            subcat_md += f"description: \"Browse {total_sub_assets} professional {cat_sub_name} assets from the {cat_name} library: royalty-free footage and images for creators, educators, and designers.\"\n"
             subcat_md += f"---\n\n"
             subcat_md += f"# {cat_sub_name}\n\n"
             if cat_sub_name in montages and montages[cat_sub_name]:
@@ -341,7 +377,7 @@ def main():
             for sub_name in sorted(list(subs)):
                 sub_slug = sanitize_slug(sub_name)
                 count = len(sub_groups[sub_name])
-                subcat_md += f"* **[{sub_name}](../collections/{sub_slug}.md)** — {count} assets\n"
+                subcat_md += f"* **[{sub_name}](../collections/{sub_slug}.md)**: {count} assets\n"
                 
             with open(DOCS_PATH / "subcategories" / f"{cat_sub_slug}.md", "w", encoding="utf-8") as f:
                 f.write(subcat_md)
@@ -382,10 +418,18 @@ def main():
         cat_sub_slug_for_link = sanitize_slug(parent_cat_sub)
         website_url = build_website_url(parent_cat, parent_cat_sub, sub_name)
 
+        # What the page really holds
+        n_vid = sum(1 for i in items if public_url(i.get("Preview_URL")).lower().endswith(".mp4"))
+        n_img = len(items) - n_vid
+        if n_vid and n_img:
+            holds = f"{len(items)} professional {sub_name} files: {n_vid} video {'clip' if n_vid == 1 else 'clips'} and {n_img} {'image' if n_img == 1 else 'images'}"
+        else:
+            holds = f"{len(items)} professional {sub_name} " + ("video clips in up to 4K" if n_vid else "images in up to 8K")
+
         # Collection with breadcrumb
         collection_md  = f"---\n"
         collection_md += f"title: \"{sub_name} Stock Footage and Images | {parent_cat_sub} | Stockflow.media\"\n"
-        collection_md += f"description: \"Download {len(items)} professional {sub_name} assets — 4K MP4 video and 8K JPEG images. Royalty-free, no attribution required. Part of the {parent_cat_sub} collection.\"\n"
+        collection_md += f"description: \"Browse {holds}. Royalty-free, no attribution required. Part of the {parent_cat_sub} collection.\"\n"
         collection_md += f"---\n\n"
         collection_md += f"# {sub_name}\n\n"
         collection_md += f"[Home](../index.md) / [{parent_cat}](../categories/{cat_slug_for_link}.md) / [{parent_cat_sub}](../subcategories/{cat_sub_slug_for_link}.md) / **{sub_name}**\n\n"
@@ -395,7 +439,7 @@ def main():
         page_assets = []        # for JSON-LD + image sitemap
         page_url = f"{HELP_BASE}collections/{slug}/"
         for item in items:
-            title = item.get("Title", "Untitled")
+            title = readable_title(item, shop)
             desc = item.get("Description", "")
             res = item.get("Resolution", "")
             fmt = item.get("Format", "")
@@ -416,7 +460,9 @@ def main():
                 if preview_url.lower().endswith(".mp4"):
                     # Video can't be wrapped in a markdown link (it would block playback);
                     # the Download/Buy button below carries the purchase link.
-                    collection_md += f'<video controls controlsList="nodownload" oncontextmenu="return false;" width="100%" style="max-width:720px;">\n'
+                    # The clip loads only when someone presses play; until then its still picture shows.
+                    still = _xml_escape((item.get("Thumbnail_URL") or "").strip())
+                    collection_md += f'<video controls preload="none" poster="{still}" controlsList="nodownload" oncontextmenu="return false;" width="100%" style="max-width:720px;">\n'
                     collection_md += f'  <source src="{preview_url}" type="video/mp4">\n'
                     collection_md += f'  <a href="{preview_url}">Preview video</a>\n'
                     collection_md += f'</video>\n\n'
@@ -428,6 +474,7 @@ def main():
             collection_md += f"[⬇ Download / Buy on Stockflow.media]({purchase_url}){{ .md-button .md-button--primary }}\n\n"
             collection_md += "---\n\n"
 
+        collection_md = undash(collection_md)
         # SEO: per-asset JSON-LD (Image/Video rich results) at the end of the page.
         collection_md += build_jsonld(page_assets)
         # Record embedded preview IMAGES (webp/jpg) for the image sitemap.
@@ -500,7 +547,7 @@ def main():
         if preview_items:
             blog_md += f"## Visual Highlights\n\n"
             for item in preview_items:
-                title = item.get("Title", "Untitled")
+                title = readable_title(item, shop)
                 preview_url = public_url(item.get("Preview_URL"))
                 desc = item.get("Description", "")
                 blog_md += f"### {title}\n"
@@ -560,7 +607,7 @@ def main():
         blog_md += f"[View Collection Details](../collections/{slug}.md){{ .md-button }}\n"
 
         with open(DOCS_PATH / "blog" / f"{slug}-showcase.md", "w", encoding="utf-8") as f:
-            f.write(blog_md)
+            f.write(undash(blog_md))
             
         blog_nav.append(f"      - {sub_name} Guide: blog/{slug}-showcase.md")
 

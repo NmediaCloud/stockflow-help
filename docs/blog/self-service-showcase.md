@@ -15,32 +15,32 @@ description: "**Self Service** assets are versatile visual tools for content cre
 
 **Self Service** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Self Service** collection — 28 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Self Service** collection, 56 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 06 Self service 01
-![06 Self service 01](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/03_Wedding-budget/Jpeg/20260515_00164_06_Self-service_S_01_5760x5760_jpeg__preview.webp)
+### Self Service: Rustic Buffet Table Filled with Various Dishes and Fresh Herbs, Square Stock Image 5760x5760
+![Self Service: Rustic Buffet Table Filled with Various Dishes and Fresh Herbs, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/03_Wedding-budget/Jpeg/20260515_00164_06_Self-service_S_01_5760x5760_jpeg__preview.webp)
 
 a rustic buffet table filled with various dishes and fresh herbs
 
-### 06 Self service 02
-![06 Self service 02](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/03_Wedding-budget/Jpeg/20260515_00165_06_Self-service_S_02_5760x5760_jpeg__preview.webp)
+### Self Service: Rustic Buffet Table with Wooden Crates, Square Stock Image 5760x5760
+![Self Service: Rustic Buffet Table with Wooden Crates, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/03_Wedding-budget/Jpeg/20260515_00165_06_Self-service_S_02_5760x5760_jpeg__preview.webp)
 
 a rustic buffet table with wooden crates filled with fresh food and greenery
 
-### 06 Self service 03
-![06 Self service 03](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/03_Wedding-budget/Jpeg/20260515_00166_06_Self-service_S_03_5760x5760_jpeg__preview.webp)
+### Self Service: Rustic Outdoor Buffet Table with Fresh Vegetables and Fruits, Square Stock Image 5760x5760
+![Self Service: Rustic Outdoor Buffet Table with Fresh Vegetables and Fruits, Square Stock Image 5760x5760](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/03_Wedding-budget/Jpeg/20260515_00166_06_Self-service_S_03_5760x5760_jpeg__preview.webp)
 
 rustic outdoor buffet table with fresh vegetables and fruits
 
 ## Why Self Service Visuals Are in Demand
 
-High-quality self service footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality self service footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **28 assets** in this collection are:
+All **56 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

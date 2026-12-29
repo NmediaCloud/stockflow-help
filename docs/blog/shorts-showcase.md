@@ -15,32 +15,32 @@ description: "**Shorts** assets are versatile visual tools for content creators,
 
 **Shorts** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Shorts** collection — 75 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Shorts** collection, 75 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 07 Shorts 01
-![07 Shorts 01](https://storage.googleapis.com/stockflow-previews/05_Retail_Items/01_Apparel_Fashion_1/Jpeg/20260702_00405_07_Shorts_S_01_8192x8192_jpeg__preview.webp)
+### Two Pairs of Shorts in Denim and Black Fabric, Square Stock Image 8192x8192
+![Two Pairs of Shorts in Denim and Black Fabric, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/05_Retail_Items/01_Apparel_Fashion_1/Jpeg/20260702_00405_07_Shorts_S_01_8192x8192_jpeg__preview.webp)
 
 two pairs of shorts in denim and black fabric on a neutral background
 
-### 07 Shorts 02
-![07 Shorts 02](https://storage.googleapis.com/stockflow-previews/05_Retail_Items/01_Apparel_Fashion_1/Jpeg/20260702_00406_07_Shorts_S_02_8192x8192_jpeg__preview.webp)
+### Collection of Men's Swim Shorts Displayed on a Mannequin, Square Stock Image 8192x8192
+![Collection of Men's Swim Shorts Displayed on a Mannequin, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/05_Retail_Items/01_Apparel_Fashion_1/Jpeg/20260702_00406_07_Shorts_S_02_8192x8192_jpeg__preview.webp)
 
 collection of men's swim shorts displayed on a mannequin
 
-### 07 Shorts 03
-![07 Shorts 03](https://storage.googleapis.com/stockflow-previews/05_Retail_Items/01_Apparel_Fashion_1/Jpeg/20260702_00407_07_Shorts_S_03_8192x8192_jpeg__preview.webp)
+### Black Swim Shorts with Sunglasses and Sandals, Square Stock Image 8192x8192
+![Black Swim Shorts with Sunglasses and Sandals, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/05_Retail_Items/01_Apparel_Fashion_1/Jpeg/20260702_00407_07_Shorts_S_03_8192x8192_jpeg__preview.webp)
 
 black swim shorts with sunglasses and sandals on a white background
 
 ## Why Shorts Visuals Are in Demand
 
-High-quality shorts footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality shorts footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
 All **75 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

@@ -15,32 +15,32 @@ description: "**Light Refraction Blur** assets are versatile visual tools for co
 
 **Light Refraction Blur** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Light Refraction Blur** collection — 27 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Light Refraction Blur** collection, 54 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 15 Light Refraction blur 01
-![15 Light Refraction blur 01](https://storage.googleapis.com/stockflow-previews/02_BG_Background/01_Abstract_Creative/Jpeg/20260621_00363_15_Light_Refraction_blur_S_01_8192x8192_jpeg__preview.webp)
+### Light Refraction Blur: Vibrant Rainbow Arching Across a Colorful Sky at Dusk, Square Stock Image 8192x8192
+![Light Refraction Blur: Vibrant Rainbow Arching Across a Colorful Sky at Dusk, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/02_BG_Background/01_Abstract_Creative/Jpeg/20260621_00363_15_Light_Refraction_blur_S_01_8192x8192_jpeg__preview.webp)
 
 a vibrant rainbow arching across a colorful sky at dusk
 
-### 15 Light Refraction blur 02
-![15 Light Refraction blur 02](https://storage.googleapis.com/stockflow-previews/02_BG_Background/01_Abstract_Creative/Jpeg/20260621_00364_15_Light_Refraction_blur_S_02_8192x8192_jpeg__preview.webp)
+### Light Refraction Blur: Abstract Blurred Background with Shades of Blue and Purple, Square Stock Image 8192x8192
+![Light Refraction Blur: Abstract Blurred Background with Shades of Blue and Purple, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/02_BG_Background/01_Abstract_Creative/Jpeg/20260621_00364_15_Light_Refraction_blur_S_02_8192x8192_jpeg__preview.webp)
 
 abstract blurred background with shades of blue and purple
 
-### 15 Light Refraction blur 03
-![15 Light Refraction blur 03](https://storage.googleapis.com/stockflow-previews/02_BG_Background/01_Abstract_Creative/Jpeg/20260621_00365_15_Light_Refraction_blur_S_03_8192x8192_jpeg__preview.webp)
+### Light Refraction Blur: Soft Gradient Background with Warm Pink and Yellow Hues, Square Stock Image 8192x8192
+![Light Refraction Blur: Soft Gradient Background with Warm Pink and Yellow Hues, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/02_BG_Background/01_Abstract_Creative/Jpeg/20260621_00365_15_Light_Refraction_blur_S_03_8192x8192_jpeg__preview.webp)
 
 soft gradient background with warm pink and yellow hues
 
 ## Why Light Refraction Blur Visuals Are in Demand
 
-High-quality light refraction blur footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality light refraction blur footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **27 assets** in this collection are:
+All **54 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

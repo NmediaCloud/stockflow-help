@@ -15,32 +15,32 @@ description: "**Minimal Parallel Lines** assets are versatile visual tools for c
 
 **Minimal Parallel Lines** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Minimal Parallel Lines** collection — 30 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Minimal Parallel Lines** collection, 59 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 16 Minimal Parallel lines 01
-![16 Minimal Parallel lines 01](https://storage.googleapis.com/stockflow-previews/02_BG_Background/04_Abstract_Shapes/Jpeg/20260624_00525_16_Minimal_Parallel_lines_S_01_8192x8192_jpeg__preview.webp)
+### Minimal Parallel Lines: Close-up of a Textured Beige Surface with Diagonal Lines, Square Stock Image 8192x8192
+![Minimal Parallel Lines: Close-up of a Textured Beige Surface with Diagonal Lines, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/02_BG_Background/04_Abstract_Shapes/Jpeg/20260624_00525_16_Minimal_Parallel_lines_S_01_8192x8192_jpeg__preview.webp)
 
 close-up of a textured beige surface with diagonal lines
 
-### 16 Minimal Parallel lines 03
-![16 Minimal Parallel lines 03](https://storage.googleapis.com/stockflow-previews/02_BG_Background/04_Abstract_Shapes/Jpeg/20260624_00527_16_Minimal_Parallel_lines_S_03_8192x8192_jpeg__preview.webp)
+### Minimal Parallel Lines: Geometric Pattern of Beige and White Diagonal Lines on a Wall, Square Stock Image 8192x8192
+![Minimal Parallel Lines: Geometric Pattern of Beige and White Diagonal Lines on a Wall, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/02_BG_Background/04_Abstract_Shapes/Jpeg/20260624_00527_16_Minimal_Parallel_lines_S_03_8192x8192_jpeg__preview.webp)
 
 geometric pattern of beige and white diagonal lines on a wall
 
-### 16 Minimal Parallel lines 05
-![16 Minimal Parallel lines 05](https://storage.googleapis.com/stockflow-previews/02_BG_Background/04_Abstract_Shapes/Jpeg/20260624_00529_16_Minimal_Parallel_lines_S_05_8192x8192_jpeg__preview.webp)
+### Minimal Parallel Lines: Smooth Beige Marble Texture Background with Subtle Veins, Square Stock Image 8192x8192
+![Minimal Parallel Lines: Smooth Beige Marble Texture Background with Subtle Veins, Square Stock Image 8192x8192](https://storage.googleapis.com/stockflow-previews/02_BG_Background/04_Abstract_Shapes/Jpeg/20260624_00529_16_Minimal_Parallel_lines_S_05_8192x8192_jpeg__preview.webp)
 
 smooth beige marble texture background with subtle veins
 
 ## Why Minimal Parallel Lines Visuals Are in Demand
 
-High-quality minimal parallel lines footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality minimal parallel lines footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **30 assets** in this collection are:
+All **59 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase

@@ -15,32 +15,32 @@ description: "**Private Home** assets are versatile visual tools for content cre
 
 **Private Home** assets are versatile visual tools for content creators, marketers, and designers across multiple platforms and project types.
 
-This guide explores how to use the **Private Home** collection — 60 premium assets available in 4K/8K — across real creative workflows.
+This guide explores how to use the **Private Home** collection, 120 premium assets available in 4K/8K, across real creative workflows.
 
 ## Visual Highlights
 
-### 07 Private Home 01
-![07 Private Home 01](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/00_Event_types/Jpeg/20260515_00224_07_Private-Home_S_01_1024x1024_png__preview.webp)
+### Private Home: Chef Serving a Gourmet Meal at an Elegantly Set Dining Table, Square Stock Image 1024x1024
+![Private Home: Chef Serving a Gourmet Meal at an Elegantly Set Dining Table, Square Stock Image 1024x1024](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/00_Event_types/Jpeg/20260515_00224_07_Private-Home_S_01_1024x1024_png__preview.webp)
 
 a chef serving a gourmet meal at an elegantly set dining table
 
-### 07 Private Home 02
-![07 Private Home 02](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/00_Event_types/Jpeg/20260515_00225_07_Private-Home_S_02_1024x1024_png__preview.webp)
+### Private Home: Chef Preparing a Gourmet Dinner in an Elegant Dining Setting, Square Stock Image 1024x1024
+![Private Home: Chef Preparing a Gourmet Dinner in an Elegant Dining Setting, Square Stock Image 1024x1024](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/00_Event_types/Jpeg/20260515_00225_07_Private-Home_S_02_1024x1024_png__preview.webp)
 
 a chef preparing a gourmet dinner in an elegant dining setting
 
-### 07 Private Home 03
-![07 Private Home 03](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/00_Event_types/Jpeg/20260515_00226_07_Private-Home_S_03_1024x1024_png__preview.webp)
+### Private Home: Chef Serving Gourmet Dishes at an Elegantly Set Dinner Table, Square Stock Image 1024x1024
+![Private Home: Chef Serving Gourmet Dishes at an Elegantly Set Dinner Table, Square Stock Image 1024x1024](https://storage.googleapis.com/stockflow-previews/04_Catering-Events/00_Event_types/Jpeg/20260515_00226_07_Private-Home_S_03_1024x1024_png__preview.webp)
 
 a chef serving gourmet dishes at an elegantly set dinner table
 
 ## Why Private Home Visuals Are in Demand
 
-High-quality private home footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets — saving hours of production time and thousands in equipment costs.
+High-quality private home footage is notoriously difficult to capture independently. Stock visuals from Stockflow.media give you instant access to professionally shot, royalty-free assets, saving hours of production time and thousands in equipment costs.
 
-All **60 assets** in this collection are:
+All **120 assets** in this collection are:
 
-- Royalty-free — no attribution required
+- Royalty-free, no attribution required
 - Available in multiple aspect ratios (16:9, 9:16, 1:1)
 - Up to 8K resolution for print and up to 4K for video
 - Instant download after purchase
