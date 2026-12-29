@@ -38,7 +38,7 @@ HELP_BASE = "https://help.stockflow.media/"
 # copyrightNotice = who holds the rights (kept identical to the IPTC embedded
 # by metadata_runner.py so page markup and file metadata agree).
 LICENSE_URL = HELP_BASE + "license/"
-COPYRIGHT_NOTICE = "© NMedia Services & Stockflow.media — All rights reserved."
+COPYRIGHT_NOTICE = "© Nmediaservices & Stockflow.media. All rights reserved."
 
 SCRIPT_DIR = Path(__file__).parent.resolve()
 DOCS_PATH = (SCRIPT_DIR / "../docs").resolve()

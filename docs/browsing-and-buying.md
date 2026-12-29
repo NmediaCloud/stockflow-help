@@ -4,7 +4,7 @@ Stockflow.media is built around a fast, visual **gallery** — browse thousands 
 previews, open any asset on its own page, and license the full-resolution file in
 a couple of clicks. No subscription, pay once, download instantly.
 
-**Copyright © NMedia Services & Stockflow.media — All rights reserved.**
+**Copyright © Nmediaservices & Stockflow.media. All rights reserved.**
 
 ---
 

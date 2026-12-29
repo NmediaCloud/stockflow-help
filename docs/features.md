@@ -4,7 +4,7 @@ Everything **Stockflow.media** offers in one place — a royalty-free library of
 **18,000+ premium 8K stock images and 4K video clips**, ready to license and
 download instantly.
 
-**Copyright © NMedia Services & Stockflow.media — All rights reserved.**
+**Copyright © Nmediaservices & Stockflow.media. All rights reserved.**
 
 ---
 

@@ -4,7 +4,9 @@ All media on **Stockflow.media** — video footage, photography, audio, and vect
 
 Last updated: December 27, 2026
 
-**Copyright © NMedia Services & Stockflow.media — All rights reserved.**
+**Copyright © Nmediaservices & Stockflow.media. All rights reserved.**
+
+Stockflow.media is a product of Nmediaservices, a trade name of Nmedia Inc, Toronto.
 
 ---
 
@@ -31,7 +33,7 @@ You pay once and use the asset in one project, forever. To use it in another pro
 
 ## Previews and Watermarked Files
 
-Preview and thumbnail images shown on this site (including watermarked files) remain the copyright of NMedia Services & Stockflow.media. They are displayed for browsing and evaluation only and may not be extracted or reused without a license.
+Preview and thumbnail images shown on this site (including watermarked files) remain the copyright of Nmediaservices & Stockflow.media. They are displayed for browsing and evaluation only and may not be extracted or reused without a license.
 
 To license the full-resolution original of any asset, follow the **Get this asset** link next to it — each asset page on [Stockflow.media](https://stockflow.media/) is its licensing page.
 
